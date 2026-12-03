@@ -1039,7 +1039,7 @@ date,bucket,momentum,defensive
 2023-09-30,transportation,XPO SAIA GXO ODFL UAL AAL,UNP CP CSX CHRW NSC CNI
 2023-10-31,transportation,XPO SAIA GXO ODFL FDX AAL,UNP CSX LUV NSC CP CNI
 2023-11-30,transportation,XPO SAIA GXO ODFL FDX AAL,CSX CHRW LUV CP NSC CNI
-2023-12-31,transportation,XPO SAIA GXO ODFL FDX UAL,UPS CHRW CSX NSC CP CNI
+2023-12-31,transportation,XPO SAIA GXO ODFL FDX UAL,UPS CSX CHRW NSC CP CNI
 2024-01-31,transportation,XPO SAIA GXO ODFL FDX AAL,UPS CSX NSC CNI CHRW CP
 2024-02-29,transportation,XPO SAIA GXO AAL ODFL DAL,UNP CNI CSX UPS CP CHRW
 2024-03-31,transportation,XPO SAIA AAL UAL ODFL DAL,EXPD UNP CNI CP CSX CHRW
@@ -1734,72 +1734,54 @@ date,bucket,momentum,defensive
 2026-09-30,electrical_equipment,BE VRT POWL NVT,AZZ AYI AME HUBB
 2026-10-31,electrical_equipment,BE GEV NVT POWL,ROK EMR HUBB AYI
 2026-11-30,electrical_equipment,BE VRT POWL GEV,ROK AME HUBB AYI
-1997-07-31,industrial_distribution,WSO MSM,GWW DSGR
-1997-08-31,industrial_distribution,WSO GWW,GPC DSGR
-1998-04-30,industrial_distribution,MSM POOL,GPC DSGR
-1998-12-31,industrial_distribution,URI MSM,DSGR AIT
-1999-01-31,industrial_distribution,URI MSM,DSGR AIT
-1999-02-28,industrial_distribution,URI MSM,GPC AIT
-1999-03-31,industrial_distribution,URI POOL,DSGR AIT
-1999-04-30,industrial_distribution,URI POOL,DSGR AIT
-1999-05-31,industrial_distribution,URI POOL,DSGR AIT
-1999-06-30,industrial_distribution,POOL GWW,MSM AIT
-1999-07-31,industrial_distribution,POOL FAST URI,GPC DSGR MSM
-1999-08-31,industrial_distribution,URI POOL,MSM AIT
-1999-09-30,industrial_distribution,POOL URI,AIT MSM
-1999-10-31,industrial_distribution,POOL AIT,DSGR MSM
-1999-11-30,industrial_distribution,POOL GWW,WSO MSM
-1999-12-31,industrial_distribution,POOL GWW,GPC MSM
-2000-01-31,industrial_distribution,POOL GWW,DSGR MSM
-2000-02-29,industrial_distribution,POOL GWW,URI MSM
-2000-03-31,industrial_distribution,POOL MSM,DSGR WSO
-2000-04-30,industrial_distribution,POOL GWW FAST,URI DSGR WSO
-2000-05-31,industrial_distribution,POOL FAST MSM,AIT WSO DSGR
-2000-06-30,industrial_distribution,MSM POOL WSO,GPC AIT DSGR
-2000-07-31,industrial_distribution,MSM FAST POOL,WCC GPC DSGR
-2000-08-31,industrial_distribution,MSM FAST POOL,WCC GPC DSGR
-2000-09-30,industrial_distribution,MSM FAST POOL,GPC AIT DSGR
-2000-10-31,industrial_distribution,FAST POOL MSM,AIT DSGR GPC
+1999-07-31,industrial_distribution,POOL FAST,GPC MSM
+2000-04-30,industrial_distribution,POOL FAST,AIT WSO
+2000-05-31,industrial_distribution,FAST POOL MSM,GPC WSO AIT
+2000-06-30,industrial_distribution,MSM POOL,GPC AIT
+2000-07-31,industrial_distribution,MSM FAST POOL,WCC AIT GPC
+2000-08-31,industrial_distribution,MSM FAST POOL,WCC AIT GPC
+2000-09-30,industrial_distribution,MSM FAST POOL,GWW GPC AIT
+2000-10-31,industrial_distribution,FAST POOL MSM,GWW AIT GPC
 2000-11-30,industrial_distribution,MSM FAST POOL,WSO GPC AIT
 2000-12-31,industrial_distribution,FAST MSM POOL,AIT WCC GPC
-2001-01-31,industrial_distribution,POOL FAST MSM,WCC GPC DSGR
-2001-02-28,industrial_distribution,POOL FAST URI,DSGR GPC AIT
+2001-01-31,industrial_distribution,POOL FAST MSM,WCC AIT GPC
+2001-02-28,industrial_distribution,POOL FAST URI,GWW GPC AIT
 2001-03-31,industrial_distribution,POOL FAST URI,AIT GPC GWW
 2001-04-30,industrial_distribution,URI POOL MSM,GPC GWW AIT
-2001-05-31,industrial_distribution,URI POOL FAST,WCC AIT MSM
+2001-05-31,industrial_distribution,URI POOL FAST,WCC MSM AIT
 2001-06-30,industrial_distribution,URI POOL GWW,WCC MSM AIT
 2001-07-31,industrial_distribution,URI GPC GWW,MSM WSO AIT
-2001-08-31,industrial_distribution,URI GWW GPC,WCC DSGR AIT
-2001-09-30,industrial_distribution,GWW URI POOL,WCC DSGR AIT
-2001-10-31,industrial_distribution,MSM GWW WSO,WCC DSGR AIT
-2001-11-30,industrial_distribution,URI GPC POOL,WCC DSGR AIT
-2001-12-31,industrial_distribution,URI MSM POOL,WCC DSGR AIT
-2002-01-31,industrial_distribution,URI MSM POOL,WCC DSGR AIT
-2002-02-28,industrial_distribution,GWW URI MSM,DSGR WCC AIT
-2002-03-31,industrial_distribution,URI MSM GWW,WCC DSGR AIT
-2002-04-30,industrial_distribution,URI MSM POOL,FAST AIT DSGR
-2002-05-31,industrial_distribution,MSM POOL WSO,FAST DSGR AIT
-2002-06-30,industrial_distribution,POOL WSO MSM,URI AIT DSGR
-2002-07-31,industrial_distribution,WSO MSM FAST,DSGR URI GPC
-2002-08-31,industrial_distribution,GWW WCC FAST,DSGR URI AIT
+2001-08-31,industrial_distribution,URI GWW GPC,WSO WCC AIT
+2001-09-30,industrial_distribution,GWW URI POOL,WSO WCC AIT
+2001-10-31,industrial_distribution,MSM GWW WSO,FAST WCC AIT
+2001-11-30,industrial_distribution,URI GPC POOL,FAST WCC AIT
+2001-12-31,industrial_distribution,URI MSM POOL,GPC WCC AIT
+2002-01-31,industrial_distribution,URI MSM POOL,WSO WCC AIT
+2002-02-28,industrial_distribution,URI MSM GWW,WSO WCC AIT
+2002-03-31,industrial_distribution,URI MSM GWW,GPC WCC AIT
+2002-04-30,industrial_distribution,URI MSM POOL,GPC FAST AIT
+2002-05-31,industrial_distribution,MSM POOL URI,GPC FAST AIT
+2002-06-30,industrial_distribution,POOL WSO MSM,URI GPC AIT
+2002-07-31,industrial_distribution,MSM WSO GWW,URI AIT GPC
+2002-08-31,industrial_distribution,GWW WCC FAST,GPC URI AIT
 2002-09-30,industrial_distribution,WCC POOL FAST,GPC AIT MSM
-2002-10-31,industrial_distribution,WCC POOL FAST,GPC MSM URI
+2002-10-31,industrial_distribution,WCC FAST POOL,GPC URI MSM
 2002-11-30,industrial_distribution,WCC FAST WSO,MSM GPC URI
 2002-12-31,industrial_distribution,WCC GWW FAST,MSM URI GPC
-2003-01-31,industrial_distribution,WCC WSO FAST,MSM URI GPC
+2003-01-31,industrial_distribution,WCC FAST WSO,MSM URI GPC
 2003-02-28,industrial_distribution,WCC WSO FAST,GWW GPC URI
-2003-03-31,industrial_distribution,FAST WCC POOL,DSGR GPC URI
-2003-04-30,industrial_distribution,POOL AIT WCC,WSO DSGR URI
-2003-05-31,industrial_distribution,POOL MSM FAST,GPC URI DSGR
-2003-06-30,industrial_distribution,POOL WCC AIT,URI WSO DSGR
-2003-07-31,industrial_distribution,WCC AIT POOL,DSGR FAST GWW
-2003-08-31,industrial_distribution,MSM WCC AIT,WSO DSGR GPC
-2003-09-30,industrial_distribution,URI WCC MSM,WSO GPC DSGR
-2003-10-31,industrial_distribution,URI WCC MSM,GWW DSGR GPC
-2003-11-30,industrial_distribution,URI WCC POOL,DSGR GPC GWW
-2003-12-31,industrial_distribution,WCC URI POOL,DSGR GWW GPC
-2004-01-31,industrial_distribution,WCC URI FAST,DSGR GWW GPC
-2004-02-29,industrial_distribution,WCC URI FAST,DSGR GWW GPC
+2003-03-31,industrial_distribution,FAST WCC POOL,WSO GPC URI
+2003-04-30,industrial_distribution,POOL WCC AIT,MSM WSO URI
+2003-05-31,industrial_distribution,POOL FAST WCC,WSO GPC URI
+2003-06-30,industrial_distribution,POOL WCC AIT,GPC URI WSO
+2003-07-31,industrial_distribution,WCC AIT POOL,GPC FAST GWW
+2003-08-31,industrial_distribution,MSM WCC AIT,GWW WSO GPC
+2003-09-30,industrial_distribution,URI WCC MSM,GWW WSO GPC
+2003-10-31,industrial_distribution,URI WCC MSM,WSO GWW GPC
+2003-11-30,industrial_distribution,URI WCC POOL,WSO GPC GWW
+2003-12-31,industrial_distribution,WCC URI POOL,AIT GWW GPC
+2004-01-31,industrial_distribution,WCC URI FAST,WSO GWW GPC
+2004-02-29,industrial_distribution,WCC URI FAST,MSM GWW GPC
 2004-03-31,industrial_distribution,WCC URI FAST,AIT GWW GPC
 2004-04-30,industrial_distribution,WCC URI FAST,AIT GWW GPC
 2004-05-31,industrial_distribution,WCC URI POOL,MSM GWW GPC
@@ -1807,11 +1789,11 @@ date,bucket,momentum,defensive
 2004-07-31,industrial_distribution,WCC URI POOL,MSM GWW GPC
 2004-08-31,industrial_distribution,WCC URI FAST,MSM GWW GPC
 2004-09-30,industrial_distribution,WCC URI POOL,MSM GWW GPC
-2004-10-31,industrial_distribution,WCC URI DSGR,RUSHA GWW GPC
+2004-10-31,industrial_distribution,WCC URI AIT,RUSHA GWW GPC
 2004-11-30,industrial_distribution,WCC URI AIT,MSM GWW GPC
 2004-12-31,industrial_distribution,WCC AIT URI,MSM GWW GPC
-2005-01-31,industrial_distribution,WCC AIT DSGR,MSM GWW GPC
-2005-02-28,industrial_distribution,WCC AIT DSGR,MSM RUSHA GPC
+2005-01-31,industrial_distribution,WCC AIT POOL,MSM GWW GPC
+2005-02-28,industrial_distribution,WCC AIT URI,MSM RUSHA GPC
 2005-03-31,industrial_distribution,WCC AIT URI,GWW MSM GPC
 2005-04-30,industrial_distribution,WCC AIT WSO,FAST GPC MSM
 2005-05-31,industrial_distribution,AIT WSO WCC,GPC GWW MSM
@@ -1820,259 +1802,259 @@ date,bucket,momentum,defensive
 2005-08-31,industrial_distribution,AIT WCC WSO,GWW GPC FAST
 2005-09-30,industrial_distribution,AIT WSO WCC,GWW FAST MSM
 2005-10-31,industrial_distribution,AIT WSO WCC,RUSHA MSM GPC
-2005-11-30,industrial_distribution,WSO AIT WCC,RUSHA DSGR GPC
-2005-12-31,industrial_distribution,WSO AIT WCC,DSGR RUSHA GPC
-2006-01-31,industrial_distribution,WSO AIT URI,DSGR RUSHA GPC
+2005-11-30,industrial_distribution,WSO AIT WCC,MSM RUSHA GPC
+2005-12-31,industrial_distribution,WSO AIT WCC,GWW RUSHA GPC
+2006-01-31,industrial_distribution,WSO AIT URI,GWW RUSHA GPC
 2006-02-28,industrial_distribution,AIT WSO URI,GWW RUSHA GPC
 2006-03-31,industrial_distribution,AIT WCC URI,RUSHA GWW GPC
 2006-04-30,industrial_distribution,WCC AIT URI,GWW POOL GPC
 2006-05-31,industrial_distribution,WCC AIT URI,GWW POOL GPC
-2006-06-30,industrial_distribution,WCC URI AIT BLDR,DSGR GWW POOL GPC
-2006-07-31,industrial_distribution,WCC URI AIT WSO,BLDR GWW POOL GPC
-2006-08-31,industrial_distribution,URI WCC AIT DSGR,BLDR POOL GWW GPC
-2006-09-30,industrial_distribution,WCC DSGR URI AIT,POOL BLDR GWW GPC
-2006-10-31,industrial_distribution,WCC DSGR URI AIT,WSO BLDR GWW GPC
-2006-11-30,industrial_distribution,WCC AIT DSGR RUSHA,POOL BLDR GWW GPC
-2006-12-31,industrial_distribution,WCC DSGR AIT RUSHA,POOL BLDR GWW GPC
-2007-01-31,industrial_distribution,WCC DSGR AIT RUSHA,GPC GWW BLDR WSO
-2007-02-28,industrial_distribution,DSGR WCC RUSHA AIT,GPC BLDR WSO POOL
-2007-03-31,industrial_distribution,DSGR RUSHA WCC AIT,BLDR FAST WSO POOL
-2007-04-30,industrial_distribution,RUSHA DSGR AIT GPC,WSO BLDR FAST POOL
-2007-05-31,industrial_distribution,RUSHA DSGR AIT URI,WSO GPC POOL BLDR
-2007-06-30,industrial_distribution,RUSHA AIT DSGR URI,GWW GPC BLDR POOL
-2007-07-31,industrial_distribution,AIT GWW RUSHA MSM,WCC GPC BLDR POOL
-2007-08-31,industrial_distribution,RUSHA AIT URI FAST,WCC BLDR GPC POOL
-2007-09-30,industrial_distribution,AIT RUSHA URI FAST,WCC GPC BLDR POOL
-2007-10-31,industrial_distribution,RUSHA AIT FAST URI,WSO WCC BLDR POOL
+2006-06-30,industrial_distribution,WCC URI AIT,GWW POOL GPC
+2006-07-31,industrial_distribution,WCC URI AIT,GWW POOL GPC
+2006-08-31,industrial_distribution,URI WCC AIT,POOL GWW GPC
+2006-09-30,industrial_distribution,WCC URI AIT,BLDR GWW GPC
+2006-10-31,industrial_distribution,WCC URI AIT,BLDR GWW GPC
+2006-11-30,industrial_distribution,WCC AIT RUSHA,BLDR GWW GPC
+2006-12-31,industrial_distribution,WCC AIT RUSHA,BLDR GWW GPC
+2007-01-31,industrial_distribution,WCC AIT RUSHA,GWW BLDR WSO
+2007-02-28,industrial_distribution,WCC RUSHA AIT,BLDR WSO POOL
+2007-03-31,industrial_distribution,RUSHA WCC AIT,FAST WSO POOL
+2007-04-30,industrial_distribution,RUSHA AIT WCC,BLDR FAST POOL
+2007-05-31,industrial_distribution,RUSHA AIT URI,GPC POOL BLDR
+2007-06-30,industrial_distribution,RUSHA AIT URI,GPC BLDR POOL
+2007-07-31,industrial_distribution,AIT GWW RUSHA,GPC BLDR POOL
+2007-08-31,industrial_distribution,RUSHA AIT URI,BLDR GPC POOL
+2007-09-30,industrial_distribution,AIT RUSHA URI,GPC BLDR POOL
+2007-10-31,industrial_distribution,AIT RUSHA FAST,WSO BLDR POOL
 2007-11-30,industrial_distribution,AIT RUSHA HRI URI,WSO GPC BLDR POOL
 2007-12-31,industrial_distribution,AIT RUSHA HRI FAST,WCC GPC BLDR POOL
-2008-01-31,industrial_distribution,AIT RUSHA DSGR FAST,MSM GPC BLDR POOL
-2008-02-29,industrial_distribution,AIT RUSHA FAST DSGR,WCC GPC BLDR POOL
-2008-03-31,industrial_distribution,AIT FAST RUSHA DSGR,URI BLDR GPC POOL
-2008-04-30,industrial_distribution,AIT RUSHA FAST DSGR,WCC GPC URI POOL
-2008-05-31,industrial_distribution,AIT FAST RUSHA DSGR,WCC GPC URI POOL
-2008-06-30,industrial_distribution,AIT FAST RUSHA DSGR,BLDR GPC URI POOL
-2008-07-31,industrial_distribution,AIT FAST DSGR WSO,GPC BLDR URI POOL
-2008-08-31,industrial_distribution,AIT FAST DSGR WSO,BLDR POOL GPC URI
-2008-09-30,industrial_distribution,AIT WSO FAST DSGR,HRI GWW GPC URI
-2008-10-31,industrial_distribution,BLDR WSO FAST DSGR,WCC HRI GPC URI
-2008-11-30,industrial_distribution,DSGR FAST WSO HRI,GPC RUSHA WCC URI
-2008-12-31,industrial_distribution,WSO FAST HRI DSGR,GPC URI RUSHA WCC
-2009-01-31,industrial_distribution,DSGR WSO FAST,WCC GPC POOL
-2009-02-28,industrial_distribution,DSGR WSO FAST,WCC AIT GPC
-2009-03-31,industrial_distribution,DSGR WSO GWW,AIT URI GPC
-2009-04-30,industrial_distribution,DSGR RUSHA WSO,GPC MSM URI
-2009-05-31,industrial_distribution,RUSHA WSO AIT,MSM URI GPC
-2009-06-30,industrial_distribution,RUSHA WSO DSGR,MSM URI GPC
-2009-07-31,industrial_distribution,RUSHA WSO DSGR,FAST GPC MSM
-2009-08-31,industrial_distribution,RUSHA WSO POOL,FAST GPC MSM
-2009-09-30,industrial_distribution,RUSHA WSO POOL,MSM FAST AIT
+2008-01-31,industrial_distribution,AIT RUSHA FAST HRI,MSM GPC BLDR POOL
+2008-02-29,industrial_distribution,AIT RUSHA FAST HRI,WCC GPC BLDR POOL
+2008-03-31,industrial_distribution,AIT FAST RUSHA HRI,URI BLDR GPC POOL
+2008-04-30,industrial_distribution,AIT RUSHA FAST HRI,WCC GPC URI POOL
+2008-05-31,industrial_distribution,AIT FAST RUSHA HRI,WCC GPC URI POOL
+2008-06-30,industrial_distribution,AIT FAST RUSHA WSO,BLDR GPC URI POOL
+2008-07-31,industrial_distribution,AIT FAST WSO GWW,BLDR GPC URI POOL
+2008-08-31,industrial_distribution,AIT FAST WSO MSM,BLDR POOL GPC URI
+2008-09-30,industrial_distribution,AIT WSO FAST POOL,RUSHA GWW GPC URI
+2008-10-31,industrial_distribution,BLDR WSO FAST POOL,WCC HRI GPC URI
+2008-11-30,industrial_distribution,FAST WSO HRI,URI WCC GPC
+2008-12-31,industrial_distribution,WSO HRI FAST,GPC RUSHA WCC
+2009-01-31,industrial_distribution,WSO FAST URI,MSM POOL GPC
+2009-02-28,industrial_distribution,WSO FAST RUSHA,MSM AIT GPC
+2009-03-31,industrial_distribution,WSO RUSHA GWW,AIT MSM GPC
+2009-04-30,industrial_distribution,RUSHA WSO AIT,GPC URI MSM
+2009-05-31,industrial_distribution,RUSHA WSO AIT,URI MSM GPC
+2009-06-30,industrial_distribution,RUSHA WSO WCC,URI MSM GPC
+2009-07-31,industrial_distribution,RUSHA WSO WCC,FAST GPC MSM
+2009-08-31,industrial_distribution,RUSHA WSO POOL,FAST MSM GPC
+2009-09-30,industrial_distribution,RUSHA WSO POOL,GPC FAST AIT
 2009-10-31,industrial_distribution,RUSHA WCC URI,GWW FAST GPC
-2009-11-30,industrial_distribution,HRI WCC URI RUSHA,AIT GWW FAST GPC
-2009-12-31,industrial_distribution,HRI RUSHA WCC URI,DSGR GWW FAST GPC
-2010-01-31,industrial_distribution,HRI URI RUSHA WCC,MSM FAST GWW GPC
-2010-02-28,industrial_distribution,HRI URI RUSHA WCC,FAST AIT GWW GPC
+2009-11-30,industrial_distribution,HRI WCC URI,GWW FAST GPC
+2009-12-31,industrial_distribution,HRI RUSHA WCC,GWW FAST GPC
+2010-01-31,industrial_distribution,HRI URI RUSHA,FAST GWW GPC
+2010-02-28,industrial_distribution,HRI URI RUSHA,AIT GWW GPC
 2010-03-31,industrial_distribution,HRI BLDR URI WCC,FAST AIT GWW GPC
-2010-04-30,industrial_distribution,URI HRI BLDR DSGR,MSM GPC RUSHA AIT
-2010-05-31,industrial_distribution,URI HRI BLDR DSGR,MSM GWW WSO GPC
-2010-06-30,industrial_distribution,URI HRI BLDR WCC,DSGR WSO GWW GPC
+2010-04-30,industrial_distribution,URI HRI BLDR WCC,MSM GPC RUSHA AIT
+2010-05-31,industrial_distribution,URI HRI BLDR RUSHA,MSM GWW WSO GPC
+2010-06-30,industrial_distribution,URI HRI BLDR WCC,AIT WSO GWW GPC
 2010-07-31,industrial_distribution,URI WCC FAST HRI,WSO GPC GWW POOL
 2010-08-31,industrial_distribution,URI WCC HRI RUSHA,GWW GPC WSO POOL
-2010-09-30,industrial_distribution,URI AIT RUSHA WCC,MSM DSGR WSO POOL
-2010-10-31,industrial_distribution,URI RUSHA WCC AIT,GWW GPC WSO POOL
-2010-11-30,industrial_distribution,URI RUSHA WCC DSGR,MSM GWW POOL WSO
-2010-12-31,industrial_distribution,URI RUSHA WCC DSGR,WSO GWW POOL GPC
-2011-01-31,industrial_distribution,URI RUSHA DSGR WCC,WSO GWW POOL GPC
+2010-09-30,industrial_distribution,URI AIT RUSHA WCC,GPC MSM WSO POOL
+2010-10-31,industrial_distribution,URI RUSHA AIT WCC,GWW GPC WSO POOL
+2010-11-30,industrial_distribution,URI RUSHA WCC HRI,GPC GWW POOL WSO
+2010-12-31,industrial_distribution,URI RUSHA WCC HRI,WSO GWW POOL GPC
+2011-01-31,industrial_distribution,URI RUSHA WCC HRI,WSO GWW POOL GPC
 2011-02-28,industrial_distribution,URI BLDR RUSHA HRI,POOL GWW GPC WSO
-2011-03-31,industrial_distribution,URI BLDR DSGR HRI,GWW WSO POOL GPC
-2011-04-30,industrial_distribution,URI DSGR BLDR RUSHA,GWW WSO GPC POOL
-2011-05-31,industrial_distribution,URI DSGR HRI RUSHA,FAST POOL WSO GPC
-2011-06-30,industrial_distribution,URI BLDR HRI RUSHA,GWW FAST GPC WSO
+2011-03-31,industrial_distribution,URI BLDR HRI RUSHA,GWW WSO POOL GPC
+2011-04-30,industrial_distribution,URI BLDR RUSHA WCC,GWW WSO GPC POOL
+2011-05-31,industrial_distribution,URI HRI RUSHA BLDR,FAST POOL WSO GPC
+2011-06-30,industrial_distribution,URI BLDR HRI RUSHA,FAST GWW GPC WSO
 2011-07-31,industrial_distribution,URI BLDR WCC HRI,AIT GWW GPC WSO
 2011-08-31,industrial_distribution,URI HRI WCC RUSHA,GWW AIT GPC WSO
-2011-09-30,industrial_distribution,URI RUSHA POOL DSGR,BLDR MSM WSO AIT
-2011-10-31,industrial_distribution,POOL URI FAST BLDR,MSM WCC DSGR WSO
-2011-11-30,industrial_distribution,BLDR URI POOL FAST,HRI MSM WSO DSGR
-2011-12-31,industrial_distribution,URI BLDR POOL FAST,HRI GPC WSO DSGR
-2012-01-31,industrial_distribution,BLDR URI FAST POOL,GPC HRI WSO DSGR
-2012-02-29,industrial_distribution,URI BLDR FAST POOL,HRI GPC WSO DSGR
-2012-03-31,industrial_distribution,BLDR URI POOL FAST,MSM GPC WSO DSGR
-2012-04-30,industrial_distribution,BLDR URI FAST POOL,MSM GPC WSO DSGR
-2012-05-31,industrial_distribution,BLDR URI WCC FAST,RUSHA WSO MSM DSGR
-2012-06-30,industrial_distribution,BLDR URI WCC POOL,WSO RUSHA GPC DSGR
-2012-07-31,industrial_distribution,BLDR URI POOL WCC,RUSHA MSM GPC DSGR
-2012-08-31,industrial_distribution,BLDR URI WCC HRI,RUSHA MSM GPC DSGR
-2012-09-30,industrial_distribution,BLDR URI HRI WCC,FAST DSGR MSM GPC
-2012-10-31,industrial_distribution,BLDR URI HRI WCC,FAST MSM DSGR GPC
+2011-09-30,industrial_distribution,URI RUSHA POOL HRI,BLDR MSM WSO AIT
+2011-10-31,industrial_distribution,POOL URI FAST BLDR,AIT MSM WCC WSO
+2011-11-30,industrial_distribution,BLDR URI POOL FAST,WCC MSM HRI WSO
+2011-12-31,industrial_distribution,URI POOL BLDR FAST,RUSHA GPC HRI WSO
+2012-01-31,industrial_distribution,URI BLDR FAST GWW,GPC WCC HRI WSO
+2012-02-29,industrial_distribution,URI BLDR FAST POOL,MSM GPC HRI WSO
+2012-03-31,industrial_distribution,URI BLDR POOL FAST,HRI MSM GPC WSO
+2012-04-30,industrial_distribution,BLDR URI FAST GWW,MSM HRI GPC WSO
+2012-05-31,industrial_distribution,BLDR URI WCC FAST,GPC WSO RUSHA MSM
+2012-06-30,industrial_distribution,BLDR URI WCC POOL,WSO GPC MSM RUSHA
+2012-07-31,industrial_distribution,BLDR URI POOL WCC,FAST MSM RUSHA GPC
+2012-08-31,industrial_distribution,BLDR URI WCC POOL,WSO MSM GPC RUSHA
+2012-09-30,industrial_distribution,BLDR URI HRI WCC,GWW FAST MSM GPC
+2012-10-31,industrial_distribution,BLDR URI HRI WCC,GWW FAST MSM GPC
 2012-11-30,industrial_distribution,BLDR URI HRI WCC,FAST GWW MSM GPC
 2012-12-31,industrial_distribution,BLDR URI HRI WCC,GWW FAST MSM GPC
-2013-01-31,industrial_distribution,BLDR URI HRI WCC,FAST DSGR MSM GPC
-2013-02-28,industrial_distribution,BLDR URI HRI WCC,GWW FAST GPC MSM
-2013-03-31,industrial_distribution,BLDR URI HRI WCC,GWW DSGR MSM FAST
+2013-01-31,industrial_distribution,BLDR URI HRI WCC,GWW FAST MSM GPC
+2013-02-28,industrial_distribution,BLDR URI HRI WCC,GWW GPC FAST MSM
+2013-03-31,industrial_distribution,BLDR URI HRI WCC,AIT GWW MSM FAST
 2013-04-30,industrial_distribution,BLDR HRI URI RUSHA,AIT MSM FAST GWW
-2013-05-31,industrial_distribution,BLDR HRI URI DSGR,AIT GPC FAST MSM
+2013-05-31,industrial_distribution,BLDR HRI URI RUSHA,AIT GPC FAST MSM
 2013-06-30,industrial_distribution,HRI URI BLDR RUSHA,WSO POOL MSM GPC
 2013-07-31,industrial_distribution,HRI URI BLDR RUSHA,GWW GPC MSM FAST
-2013-08-31,industrial_distribution,URI HRI BLDR DSGR,GPC GWW MSM FAST
-2013-09-30,industrial_distribution,URI HRI DSGR BLDR,GPC GWW MSM FAST
-2013-10-31,industrial_distribution,HRI URI DSGR RUSHA,GWW GPC FAST MSM
-2013-11-30,industrial_distribution,URI BLDR DSGR HRI,FAST AIT GPC MSM
+2013-08-31,industrial_distribution,URI HRI BLDR RUSHA,GPC GWW MSM FAST
+2013-09-30,industrial_distribution,URI HRI BLDR RUSHA,GPC GWW MSM FAST
+2013-10-31,industrial_distribution,HRI URI RUSHA BLDR,GWW GPC FAST MSM
+2013-11-30,industrial_distribution,URI BLDR HRI RUSHA,FAST AIT GPC MSM
 2013-12-31,industrial_distribution,URI HRI BLDR RUSHA,GPC AIT FAST MSM
-2014-01-31,industrial_distribution,URI HRI BLDR RUSHA,GWW DSGR FAST MSM
-2014-02-28,industrial_distribution,URI BLDR HRI RUSHA,GWW DSGR MSM FAST
-2014-03-31,industrial_distribution,URI BLDR HRI RUSHA,GPC FAST MSM DSGR
-2014-04-30,industrial_distribution,URI BLDR RUSHA HRI,MSM DSGR FAST GWW
+2014-01-31,industrial_distribution,URI HRI BLDR RUSHA,GPC GWW FAST MSM
+2014-02-28,industrial_distribution,URI BLDR HRI RUSHA,GPC GWW MSM FAST
+2014-03-31,industrial_distribution,URI BLDR HRI RUSHA,GWW GPC FAST MSM
+2014-04-30,industrial_distribution,URI BLDR RUSHA HRI,GPC MSM FAST GWW
 2014-05-31,industrial_distribution,URI BLDR HRI RUSHA,GPC AIT FAST GWW
 2014-06-30,industrial_distribution,URI BLDR HRI RUSHA,AIT POOL GPC GWW
-2014-07-31,industrial_distribution,URI BLDR RUSHA HRI,POOL FAST GPC GWW
-2014-08-31,industrial_distribution,URI BLDR HRI RUSHA,GPC POOL GWW WSO
-2014-09-30,industrial_distribution,URI BLDR HRI DSGR,POOL FAST WSO GWW
-2014-10-31,industrial_distribution,URI DSGR HRI RUSHA,WCC POOL GWW WSO
-2014-11-30,industrial_distribution,URI DSGR RUSHA HRI,WCC POOL FAST GWW
-2014-12-31,industrial_distribution,DSGR URI BLDR RUSHA,MSM POOL WCC GWW
-2015-01-31,industrial_distribution,DSGR URI HRI BLDR,AIT GWW WCC MSM
-2015-02-28,industrial_distribution,DSGR URI HRI BLDR,WCC AIT GWW MSM
-2015-03-31,industrial_distribution,DSGR URI HRI BLDR,WCC GWW FAST MSM
-2015-04-30,industrial_distribution,DSGR BLDR URI WSO,GWW WCC FAST MSM
-2015-05-31,industrial_distribution,BLDR URI DSGR WSO,WCC GWW DNOW MSM
-2015-06-30,industrial_distribution,BLDR DSGR URI WSO,FAST GWW MSM DNOW
-2015-07-31,industrial_distribution,BLDR URI DSGR HRI,GWW AIT DNOW MSM
-2015-08-31,industrial_distribution,BLDR DSGR HRI WSO,GWW AIT MSM DNOW
+2014-07-31,industrial_distribution,URI BLDR RUSHA HRI,POOL GPC FAST GWW
+2014-08-31,industrial_distribution,URI BLDR RUSHA HRI,FAST POOL GWW WSO
+2014-09-30,industrial_distribution,URI BLDR HRI RUSHA,POOL FAST WSO GWW
+2014-10-31,industrial_distribution,URI HRI RUSHA BLDR,POOL WCC GWW WSO
+2014-11-30,industrial_distribution,URI RUSHA HRI BLDR,POOL WCC FAST GWW
+2014-12-31,industrial_distribution,URI RUSHA BLDR GPC,MSM FAST GWW WCC
+2015-01-31,industrial_distribution,URI GPC HRI RUSHA,GWW AIT WCC MSM
+2015-02-28,industrial_distribution,URI WSO RUSHA GPC,GWW MSM AIT WCC
+2015-03-31,industrial_distribution,URI HRI WSO POOL,GWW WCC FAST MSM
+2015-04-30,industrial_distribution,URI WSO BLDR POOL,GWW FAST WCC MSM
+2015-05-31,industrial_distribution,BLDR URI WSO HRI,WCC GWW DNOW MSM
+2015-06-30,industrial_distribution,BLDR URI WSO POOL,FAST GWW MSM DNOW
+2015-07-31,industrial_distribution,BLDR URI HRI WSO,GWW AIT DNOW MSM
+2015-08-31,industrial_distribution,BLDR HRI WSO URI,GWW AIT MSM DNOW
 2015-09-30,industrial_distribution,BLDR HRI URI WSO,AIT GWW DNOW MSM
 2015-10-31,industrial_distribution,BLDR HRI POOL URI,GWW RUSHA DNOW MSM
-2015-11-30,industrial_distribution,BLDR HRI POOL DSGR,GWW RUSHA DNOW MSM
+2015-11-30,industrial_distribution,BLDR HRI POOL URI,GWW RUSHA DNOW MSM
 2015-12-31,industrial_distribution,BLDR POOL URI HRI,DNOW RUSHA GWW MSM
 2016-01-31,industrial_distribution,BLDR POOL URI HRI,GWW WCC DNOW MSM
 2016-02-29,industrial_distribution,BLDR POOL FAST HRI,RUSHA GWW DNOW WCC
 2016-03-31,industrial_distribution,BLDR FAST POOL HRI,GWW AIT RUSHA WCC
-2016-04-30,industrial_distribution,POOL BLDR FAST HRI,DNOW WCC GWW RUSHA
+2016-04-30,industrial_distribution,BLDR POOL FAST HRI,DNOW WCC GWW RUSHA
 2016-05-31,industrial_distribution,BLDR POOL FAST URI,DNOW WCC GWW RUSHA
-2016-06-30,industrial_distribution,BLDR POOL URI FAST,DSGR WCC RUSHA GWW
-2016-07-31,industrial_distribution,URI POOL HRI BLDR,WCC MSM GWW DSGR
-2016-08-31,industrial_distribution,URI POOL BLDR DNOW,RUSHA MSM DSGR GWW
-2016-09-30,industrial_distribution,URI DNOW BLDR WCC,RUSHA MSM GWW DSGR
-2016-10-31,industrial_distribution,DNOW BLDR WCC URI,FAST GPC GWW DSGR
-2016-11-30,industrial_distribution,DNOW URI RUSHA WCC,GWW FAST GPC DSGR
-2016-12-31,industrial_distribution,URI WCC DNOW RUSHA,POOL DSGR GWW GPC
+2016-06-30,industrial_distribution,BLDR POOL URI FAST,GPC WCC RUSHA GWW
+2016-07-31,industrial_distribution,POOL URI HRI DNOW,RUSHA WCC MSM GWW
+2016-08-31,industrial_distribution,URI POOL BLDR DNOW,AIT RUSHA MSM GWW
+2016-09-30,industrial_distribution,URI DNOW WCC BLDR,HRI RUSHA MSM GWW
+2016-10-31,industrial_distribution,DNOW WCC BLDR URI,FAST GPC GWW HRI
+2016-11-30,industrial_distribution,DNOW URI RUSHA WCC,BLDR GWW FAST GPC
+2016-12-31,industrial_distribution,URI WCC DNOW RUSHA,FAST POOL GWW GPC
 2017-01-31,industrial_distribution,URI HRI RUSHA DNOW,FAST POOL GWW GPC
 2017-02-28,industrial_distribution,URI HRI RUSHA BLDR,WSO GWW FAST GPC
 2017-03-31,industrial_distribution,URI HRI RUSHA BLDR,WSO FAST GWW GPC
 2017-04-30,industrial_distribution,URI HRI RUSHA BLDR,FAST GWW WSO GPC
-2017-05-31,industrial_distribution,HRI URI RUSHA BLDR SITE,POOL FAST WSO GPC GWW
-2017-06-30,industrial_distribution,URI RUSHA BLDR SITE HRI,POOL FAST WSO GPC GWW
-2017-07-31,industrial_distribution,RUSHA URI BLDR DSGR HRI,POOL FAST WSO GPC GWW
-2017-08-31,industrial_distribution,RUSHA URI HRI BLDR DSGR,WCC POOL WSO GWW GPC
-2017-09-30,industrial_distribution,BLDR URI RUSHA HRI DSGR,MSM WSO POOL GWW GPC
-2017-10-31,industrial_distribution,BLDR URI HRI RUSHA SITE,MSM POOL WSO GWW GPC
-2017-11-30,industrial_distribution,BLDR SITE RUSHA URI HRI,FAST MSM WSO GWW GPC
-2017-12-31,industrial_distribution,BLDR HRI SITE URI RUSHA,DNOW POOL GWW WSO GPC
-2018-01-31,industrial_distribution,BLDR SITE HRI URI RUSHA,POOL MSM GWW WSO GPC
-2018-02-28,industrial_distribution,BLDR SITE HRI RUSHA URI,WCC DSGR MSM GPC WSO
-2018-03-31,industrial_distribution,HRI URI SITE RUSHA BLDR,POOL WCC WSO GPC MSM
-2018-04-30,industrial_distribution,HRI URI SITE GWW BLDR,WSO POOL WCC MSM GPC
-2018-05-31,industrial_distribution,HRI GWW URI BLDR SITE,POOL AIT MSM WCC GPC
-2018-06-30,industrial_distribution,HRI GWW URI SITE BLDR,POOL MSM WSO WCC GPC
-2018-07-31,industrial_distribution,GWW HRI SITE URI DNOW,FAST WCC DSGR WSO GPC
-2018-08-31,industrial_distribution,GWW DNOW SITE HRI URI,DSGR MSM WCC GPC WSO
-2018-09-30,industrial_distribution,GWW DNOW SITE HRI URI,BLDR MSM WCC WSO GPC
-2018-10-31,industrial_distribution,GWW DNOW HRI URI DSGR,GPC WSO WCC BLDR RUSHA
-2018-11-30,industrial_distribution,DNOW GWW DSGR URI SITE,MSM RUSHA WCC WSO BLDR
-2018-12-31,industrial_distribution,DNOW GWW DSGR URI HRI,MSM BLDR WCC WSO RUSHA
-2019-01-31,industrial_distribution,DNOW DSGR GWW URI FAST,WCC GPC BLDR RUSHA WSO
-2019-02-28,industrial_distribution,DNOW DSGR GWW FAST URI,RUSHA WCC AIT BLDR WSO
-2019-03-31,industrial_distribution,DNOW HRI FAST URI DSGR,SITE BLDR MSM AIT WSO
-2019-04-30,industrial_distribution,DNOW DSGR FAST HRI URI,RUSHA WCC BLDR MSM WSO
-2019-05-31,industrial_distribution,FAST DSGR HRI DNOW URI,RUSHA GWW AIT MSM WSO
-2019-06-30,industrial_distribution,DSGR DNOW FAST URI HRI,GWW WSO AIT MSM RUSHA
-2019-07-31,industrial_distribution,DSGR DNOW HRI URI FAST,WSO AIT MSM RUSHA GWW
-2019-08-31,industrial_distribution,HRI DSGR BLDR URI POOL,GPC WCC AIT MSM GWW
-2019-09-30,industrial_distribution,BLDR HRI SITE POOL FAST,WCC GWW MSM GPC AIT
-2019-10-31,industrial_distribution,HRI BLDR URI SITE FAST,RUSHA WCC MSM AIT GPC
-2019-11-30,industrial_distribution,BLDR HRI SITE URI DSGR,WCC GWW AIT GPC MSM
-2019-12-31,industrial_distribution,HRI BLDR URI SITE DSGR,POOL GWW WSO MSM GPC
-2020-01-31,industrial_distribution,BLDR HRI SITE URI DSGR,AIT GWW WSO MSM GPC
-2020-02-29,industrial_distribution,BLDR SITE HRI URI DSGR,GWW WSO RUSHA MSM GPC
-2020-03-31,industrial_distribution,BLDR SITE HRI URI DSGR,GWW GPC WSO DNOW MSM
-2020-04-30,industrial_distribution,SITE BLDR URI HRI POOL,WSO GPC WCC MSM DNOW
-2020-05-31,industrial_distribution,BLDR SITE HRI URI AIT,WCC GPC MSM WSO DNOW
-2020-06-30,industrial_distribution,SITE BLDR URI HRI POOL,WCC GPC MSM WSO DNOW
-2020-07-31,industrial_distribution,SITE BLDR URI HRI FAST,GPC DSGR MSM DNOW WSO
-2020-08-31,industrial_distribution,SITE BLDR URI HRI POOL,WSO GPC DSGR DNOW MSM
-2020-09-30,industrial_distribution,BLDR SITE URI HRI POOL,WSO DSGR GPC DNOW MSM
-2020-10-31,industrial_distribution,BLDR HRI SITE URI POOL,GWW WSO GPC MSM DNOW
-2020-11-30,industrial_distribution,HRI BLDR POOL SITE URI,GWW WSO GPC MSM DNOW
-2020-12-31,industrial_distribution,HRI BLDR SITE URI POOL,DSGR GPC MSM WSO DNOW
-2021-01-31,industrial_distribution,HRI BLDR WCC URI SITE,GWW MSM GPC WSO DNOW
-2021-02-28,industrial_distribution,HRI WCC URI BLDR SITE,GWW FAST GPC MSM DNOW
-2021-03-31,industrial_distribution,HRI BLDR WCC URI DNOW,POOL MSM GWW FAST WSO
-2021-04-30,industrial_distribution,HRI WCC BLDR URI DNOW,POOL GPC WSO GWW FAST
-2021-05-31,industrial_distribution,HRI WCC BLDR URI DNOW,GPC WSO MSM FAST GWW
-2021-06-30,industrial_distribution,HRI WCC BLDR URI DNOW,WSO GPC MSM GWW FAST
-2021-07-31,industrial_distribution,HRI WCC URI BLDR DNOW,MSM GPC GWW FAST WSO
-2021-08-31,industrial_distribution,HRI WCC URI DNOW BLDR,MSM GPC FAST GWW WSO
-2021-09-30,industrial_distribution,HRI WCC DNOW URI BLDR,MSM GPC FAST WSO GWW
-2021-10-31,industrial_distribution,HRI WCC DNOW URI BLDR,GPC MSM WSO FAST GWW
-2021-11-30,industrial_distribution,HRI WCC URI BLDR SITE,WSO DSGR FAST GWW MSM
-2021-12-31,industrial_distribution,HRI BLDR WCC URI SITE,GPC FAST GWW DSGR MSM
-2022-01-31,industrial_distribution,HRI BLDR WCC SITE URI,FAST GWW WSO DSGR MSM
-2022-02-28,industrial_distribution,HRI BLDR WCC POOL SITE,DNOW FAST WSO DSGR MSM
-2022-03-31,industrial_distribution,HRI BLDR WCC POOL SITE,RUSHA WSO FAST DSGR MSM
-2022-04-30,industrial_distribution,HRI BLDR WCC URI DNOW,FAST WSO GPC MSM DSGR
-2022-05-31,industrial_distribution,BLDR HRI WCC DNOW URI,POOL GPC WSO MSM DSGR
-2022-06-30,industrial_distribution,BLDR WCC HRI DNOW RUSHA,FAST POOL WSO MSM DSGR
-2022-07-31,industrial_distribution,BLDR WCC DNOW AIT HRI,FAST SITE WSO POOL MSM
-2022-08-31,industrial_distribution,BLDR DNOW WCC HRI GWW,WSO DSGR FAST POOL MSM
-2022-09-30,industrial_distribution,DNOW BLDR WCC GWW HRI,RUSHA POOL FAST DSGR MSM
-2022-10-31,industrial_distribution,DNOW BLDR WCC HRI AIT,POOL RUSHA FAST MSM DSGR
-2022-11-30,industrial_distribution,DNOW WCC BLDR AIT HRI,RUSHA MSM POOL DSGR FAST
-2022-12-31,industrial_distribution,DNOW WCC HRI URI AIT,CNM POOL MSM DSGR FAST
-2023-01-31,industrial_distribution,DNOW BLDR WCC URI HRI,RUSHA POOL DSGR MSM FAST
-2023-02-28,industrial_distribution,DNOW URI WCC BLDR AIT,CNM DSGR RUSHA FAST MSM
-2023-03-31,industrial_distribution,WCC BLDR URI AIT DNOW,RUSHA CNM POOL MSM FAST
-2023-04-30,industrial_distribution,BLDR WCC AIT URI GWW,POOL RUSHA CNM FAST MSM
-2023-05-31,industrial_distribution,BLDR WCC WSO URI SITE,POOL CNM FAST MSM RUSHA
+2017-05-31,industrial_distribution,HRI URI RUSHA BLDR,FAST WSO GPC GWW
+2017-06-30,industrial_distribution,URI RUSHA BLDR SITE,FAST WSO GPC GWW
+2017-07-31,industrial_distribution,RUSHA URI BLDR HRI,FAST WSO GWW GPC
+2017-08-31,industrial_distribution,RUSHA URI HRI BLDR,POOL WSO GWW GPC
+2017-09-30,industrial_distribution,BLDR URI RUSHA HRI,WSO POOL GWW GPC
+2017-10-31,industrial_distribution,BLDR URI HRI RUSHA,POOL WSO GWW GPC
+2017-11-30,industrial_distribution,BLDR SITE RUSHA URI,FAST WSO GWW GPC
+2017-12-31,industrial_distribution,BLDR HRI SITE URI,POOL GWW WSO GPC
+2018-01-31,industrial_distribution,BLDR SITE HRI URI,MSM GWW WSO GPC
+2018-02-28,industrial_distribution,BLDR SITE HRI RUSHA,WCC MSM GPC WSO
+2018-03-31,industrial_distribution,HRI URI SITE RUSHA,WCC WSO GPC MSM
+2018-04-30,industrial_distribution,HRI URI SITE GWW,POOL WCC MSM GPC
+2018-05-31,industrial_distribution,HRI GWW URI BLDR,AIT MSM WCC GPC
+2018-06-30,industrial_distribution,HRI GWW URI SITE,MSM WSO WCC GPC
+2018-07-31,industrial_distribution,GWW HRI SITE URI,FAST WCC WSO GPC
+2018-08-31,industrial_distribution,GWW DNOW SITE HRI,MSM WCC GPC WSO
+2018-09-30,industrial_distribution,GWW DNOW SITE HRI,MSM WCC WSO GPC
+2018-10-31,industrial_distribution,GWW DNOW HRI URI,WSO WCC BLDR RUSHA
+2018-11-30,industrial_distribution,DNOW GWW URI SITE,RUSHA WSO WCC BLDR
+2018-12-31,industrial_distribution,DNOW GWW URI HRI,BLDR WCC WSO RUSHA
+2019-01-31,industrial_distribution,DNOW GWW POOL FAST,WCC WSO BLDR RUSHA
+2019-02-28,industrial_distribution,DNOW GWW FAST URI,WCC AIT BLDR WSO
+2019-03-31,industrial_distribution,DNOW HRI URI FAST,MSM BLDR AIT WSO
+2019-04-30,industrial_distribution,DNOW FAST HRI POOL,WCC MSM BLDR WSO
+2019-05-31,industrial_distribution,FAST HRI DNOW POOL,GWW MSM AIT WSO
+2019-06-30,industrial_distribution,FAST DNOW URI POOL,WSO MSM AIT RUSHA
+2019-07-31,industrial_distribution,DNOW POOL FAST URI,AIT MSM RUSHA GWW
+2019-08-31,industrial_distribution,HRI BLDR POOL FAST,MSM WCC AIT GWW
+2019-09-30,industrial_distribution,BLDR HRI SITE POOL,MSM GWW GPC AIT
+2019-10-31,industrial_distribution,HRI BLDR URI SITE,RUSHA MSM AIT GPC
+2019-11-30,industrial_distribution,BLDR HRI SITE URI,GWW AIT GPC MSM
+2019-12-31,industrial_distribution,HRI BLDR URI SITE,GWW WSO MSM GPC
+2020-01-31,industrial_distribution,BLDR HRI SITE URI,GWW WSO MSM GPC
+2020-02-29,industrial_distribution,BLDR SITE URI HRI,WSO RUSHA MSM GPC
+2020-03-31,industrial_distribution,BLDR SITE HRI URI,GPC WSO DNOW MSM
+2020-04-30,industrial_distribution,SITE BLDR URI HRI,GPC WCC MSM DNOW
+2020-05-31,industrial_distribution,BLDR SITE HRI URI,GPC MSM WSO DNOW
+2020-06-30,industrial_distribution,SITE BLDR URI HRI,GPC MSM WSO DNOW
+2020-07-31,industrial_distribution,SITE BLDR URI FAST,GPC MSM DNOW WSO
+2020-08-31,industrial_distribution,SITE BLDR URI HRI,WSO GPC MSM DNOW
+2020-09-30,industrial_distribution,BLDR SITE URI HRI,WSO GPC DNOW MSM
+2020-10-31,industrial_distribution,BLDR HRI SITE URI,WSO GPC MSM DNOW
+2020-11-30,industrial_distribution,BLDR HRI POOL SITE,WSO GPC MSM DNOW
+2020-12-31,industrial_distribution,HRI BLDR SITE URI,MSM GPC WSO DNOW
+2021-01-31,industrial_distribution,HRI BLDR WCC URI,MSM GPC WSO DNOW
+2021-02-28,industrial_distribution,HRI WCC URI BLDR,FAST GPC MSM DNOW
+2021-03-31,industrial_distribution,HRI BLDR WCC URI,MSM GWW FAST WSO
+2021-04-30,industrial_distribution,HRI WCC BLDR URI,GPC WSO GWW FAST
+2021-05-31,industrial_distribution,HRI WCC BLDR URI,WSO MSM FAST GWW
+2021-06-30,industrial_distribution,HRI WCC BLDR URI,GPC MSM GWW FAST
+2021-07-31,industrial_distribution,HRI WCC URI BLDR,GPC GWW FAST WSO
+2021-08-31,industrial_distribution,HRI WCC URI DNOW,GPC FAST GWW WSO
+2021-09-30,industrial_distribution,HRI WCC DNOW URI,GPC FAST WSO GWW
+2021-10-31,industrial_distribution,HRI WCC DNOW URI,MSM WSO FAST GWW
+2021-11-30,industrial_distribution,HRI WCC URI BLDR,WSO FAST GWW MSM
+2021-12-31,industrial_distribution,HRI BLDR WCC URI,GPC FAST GWW MSM
+2022-01-31,industrial_distribution,HRI BLDR WCC SITE,FAST GWW WSO MSM
+2022-02-28,industrial_distribution,HRI BLDR WCC POOL,DNOW FAST WSO MSM
+2022-03-31,industrial_distribution,HRI BLDR WCC POOL,RUSHA WSO FAST MSM
+2022-04-30,industrial_distribution,HRI BLDR WCC URI,FAST WSO GPC MSM
+2022-05-31,industrial_distribution,BLDR HRI WCC DNOW,POOL GPC WSO MSM
+2022-06-30,industrial_distribution,BLDR WCC HRI DNOW,FAST POOL WSO MSM
+2022-07-31,industrial_distribution,BLDR WCC DNOW AIT HRI,SITE FAST WSO POOL MSM
+2022-08-31,industrial_distribution,BLDR DNOW WCC HRI GWW,SITE WSO POOL FAST MSM
+2022-09-30,industrial_distribution,DNOW BLDR WCC GWW HRI,SITE RUSHA POOL FAST MSM
+2022-10-31,industrial_distribution,DNOW BLDR WCC HRI AIT,SITE POOL RUSHA FAST MSM
+2022-11-30,industrial_distribution,DNOW WCC BLDR AIT HRI,WSO RUSHA MSM POOL FAST
+2022-12-31,industrial_distribution,DNOW WCC HRI URI AIT,RUSHA CNM POOL MSM FAST
+2023-01-31,industrial_distribution,DNOW BLDR WCC URI HRI,CNM RUSHA POOL MSM FAST
+2023-02-28,industrial_distribution,DNOW URI WCC BLDR AIT,POOL CNM RUSHA FAST MSM
+2023-03-31,industrial_distribution,WCC BLDR URI AIT DNOW,RUSHA CNM POOL FAST MSM
+2023-04-30,industrial_distribution,BLDR WCC AIT URI GWW,GPC CNM RUSHA FAST MSM
+2023-05-31,industrial_distribution,BLDR WCC WSO URI SITE,GPC CNM FAST MSM RUSHA
 2023-06-30,industrial_distribution,BLDR WCC URI HRI SITE,CNM FAST MSM RUSHA GPC
 2023-07-31,industrial_distribution,BLDR WCC URI HRI SITE,DNOW RUSHA FAST MSM GPC
 2023-08-31,industrial_distribution,BLDR URI WCC SITE HRI,RUSHA GWW FAST MSM GPC
-2023-09-30,industrial_distribution,BLDR DSGR SITE URI WCC,GWW RUSHA MSM FAST GPC
-2023-10-31,industrial_distribution,BLDR DSGR SITE URI WCC,GWW RUSHA FAST MSM GPC
-2023-11-30,industrial_distribution,BLDR DSGR WCC URI CNM,DNOW FAST RUSHA MSM GPC
-2023-12-31,industrial_distribution,BLDR WCC URI CNM DSGR,RUSHA FAST DNOW MSM GPC
-2024-01-31,industrial_distribution,BLDR DSGR URI CNM WCC,AIT FAST DNOW MSM GPC
-2024-02-29,industrial_distribution,BLDR WCC URI CNM DSGR,POOL FAST DNOW MSM GPC
-2024-03-31,industrial_distribution,BLDR URI CNM HRI WCC,WSO GWW FAST MSM GPC
+2023-09-30,industrial_distribution,BLDR SITE URI WCC HRI,GWW RUSHA MSM FAST GPC
+2023-10-31,industrial_distribution,BLDR SITE URI WCC WSO,GWW RUSHA FAST MSM GPC
+2023-11-30,industrial_distribution,BLDR URI WCC CNM SITE,DNOW FAST RUSHA MSM GPC
+2023-12-31,industrial_distribution,BLDR WCC URI CNM HRI,RUSHA DNOW FAST MSM GPC
+2024-01-31,industrial_distribution,BLDR URI CNM WCC HRI,AIT FAST DNOW MSM GPC
+2024-02-29,industrial_distribution,BLDR WCC URI CNM HRI,POOL FAST DNOW MSM GPC
+2024-03-31,industrial_distribution,BLDR URI CNM HRI WCC,AIT GWW FAST MSM GPC
 2024-04-30,industrial_distribution,BLDR URI HRI CNM WCC,POOL GWW FAST GPC MSM
-2024-05-31,industrial_distribution,URI BLDR CNM HRI WCC,GWW POOL FAST GPC MSM
+2024-05-31,industrial_distribution,URI BLDR CNM HRI WCC,POOL GWW FAST GPC MSM
 2024-06-30,industrial_distribution,CNM URI BLDR WCC DNOW,POOL GWW FAST GPC MSM
-2024-07-31,industrial_distribution,CNM URI BLDR WCC WSO,SITE FAST POOL GPC MSM
-2024-08-31,industrial_distribution,URI CNM BLDR HRI DNOW,SITE POOL FAST GPC MSM
+2024-07-31,industrial_distribution,CNM URI BLDR WCC WSO,RUSHA FAST POOL GPC MSM
+2024-08-31,industrial_distribution,URI CNM BLDR HRI WCC,SITE POOL FAST GPC MSM
 2024-09-30,industrial_distribution,URI CNM BLDR WCC HRI,DNOW FAST POOL GPC MSM
 2024-10-31,industrial_distribution,URI BLDR HRI WCC CNM,GWW POOL FAST GPC MSM
-2024-11-30,industrial_distribution,HRI URI DSGR WCC BLDR,GWW FAST POOL MSM GPC
+2024-11-30,industrial_distribution,HRI URI WCC BLDR AIT,GWW FAST POOL MSM GPC
 2024-12-31,industrial_distribution,HRI URI WCC AIT CNM,SITE FAST POOL GPC MSM
 2025-01-31,industrial_distribution,HRI WCC CNM AIT DNOW,GWW FAST POOL GPC MSM
 2025-02-28,industrial_distribution,HRI WCC CNM AIT RUSHA,GWW FAST POOL MSM GPC
-2025-03-31,industrial_distribution,AIT WCC DNOW RUSHA WSO,FAST GWW MSM POOL GPC
-2025-04-30,industrial_distribution,AIT DNOW WCC HRI RUSHA,GWW BLDR MSM POOL GPC
-2025-05-31,industrial_distribution,AIT DNOW HRI WCC RUSHA,GWW SITE DSGR GPC POOL
-2025-06-30,industrial_distribution,WCC HRI AIT URI CNM,SITE WSO POOL BLDR GPC
-2025-07-31,industrial_distribution,WCC HRI AIT CNM URI,DSGR WSO BLDR GPC POOL
-2025-08-31,industrial_distribution,WCC AIT DNOW URI HRI,WSO GWW BLDR GPC POOL
-2025-09-30,industrial_distribution,WCC CNM DNOW HRI URI,BLDR GPC GWW POOL WSO
-2025-10-31,industrial_distribution,WCC DNOW URI CNM AIT,BLDR DSGR WSO POOL GWW
-2025-11-30,industrial_distribution,WCC CNM URI DNOW HRI,DSGR BLDR POOL GWW WSO
-2025-12-31,industrial_distribution,WCC URI DNOW HRI AIT,FAST DSGR GWW WSO POOL
-2026-01-31,industrial_distribution,WCC HRI URI AIT DNOW,DSGR BLDR GWW WSO POOL
-2026-02-28,industrial_distribution,WCC HRI URI CNM SITE,MSM DSGR GWW WSO POOL
-2026-03-31,industrial_distribution,WCC HRI URI DSGR AIT,GWW DNOW GPC WSO POOL
-2026-04-30,industrial_distribution,WCC HRI DSGR SITE URI,GWW WSO DNOW GPC POOL
-2026-05-31,industrial_distribution,WCC HRI URI RUSHA DSGR,DNOW GWW FAST GPC POOL
-2026-06-30,industrial_distribution,WCC HRI URI DSGR RUSHA,WSO DNOW FAST GPC POOL
-2026-07-31,industrial_distribution,WCC HRI URI MSM DSGR,CNM DNOW FAST GPC POOL
-2026-08-31,industrial_distribution,WCC HRI DSGR URI RUSHA,DNOW SITE GPC FAST POOL
-2026-09-30,industrial_distribution,WCC HRI DSGR RUSHA URI,WSO CNM GPC FAST POOL
-2026-10-31,industrial_distribution,WCC HRI MSM DSGR URI,WSO GPC CNM SITE POOL
-2026-11-30,industrial_distribution,HRI WCC URI MSM DSGR,BLDR SITE WSO GPC POOL
+2025-03-31,industrial_distribution,AIT WCC RUSHA DNOW WSO,FAST GWW MSM POOL GPC
+2025-04-30,industrial_distribution,AIT DNOW WCC HRI RUSHA,SITE BLDR MSM POOL GPC
+2025-05-31,industrial_distribution,AIT DNOW RUSHA WCC HRI,MSM BLDR SITE GPC POOL
+2025-06-30,industrial_distribution,WCC AIT HRI URI FAST,SITE WSO POOL BLDR GPC
+2025-07-31,industrial_distribution,WCC HRI AIT CNM URI,GWW WSO BLDR GPC POOL
+2025-08-31,industrial_distribution,WCC AIT DNOW URI CNM,WSO GWW BLDR GPC POOL
+2025-09-30,industrial_distribution,WCC CNM DNOW HRI URI,GPC BLDR GWW POOL WSO
+2025-10-31,industrial_distribution,WCC DNOW URI CNM AIT,SITE BLDR WSO POOL GWW
+2025-11-30,industrial_distribution,WCC CNM URI DNOW HRI,RUSHA BLDR POOL GWW WSO
+2025-12-31,industrial_distribution,WCC URI DNOW HRI AIT,GPC FAST GWW WSO POOL
+2026-01-31,industrial_distribution,WCC URI HRI AIT DNOW,RUSHA BLDR GWW WSO POOL
+2026-02-28,industrial_distribution,WCC HRI URI CNM SITE,FAST MSM GWW WSO POOL
+2026-03-31,industrial_distribution,WCC HRI URI AIT RUSHA,GWW DNOW GPC WSO POOL
+2026-04-30,industrial_distribution,WCC HRI SITE URI RUSHA,GWW WSO DNOW GPC POOL
+2026-05-31,industrial_distribution,WCC HRI URI RUSHA AIT,DNOW GWW FAST GPC POOL
+2026-06-30,industrial_distribution,WCC HRI URI RUSHA BLDR,WSO DNOW FAST GPC POOL
+2026-07-31,industrial_distribution,WCC HRI URI MSM RUSHA,CNM DNOW FAST GPC POOL
+2026-08-31,industrial_distribution,WCC HRI URI RUSHA MSM,DNOW SITE GPC FAST POOL
+2026-09-30,industrial_distribution,WCC HRI RUSHA URI MSM,WSO CNM GPC FAST POOL
+2026-10-31,industrial_distribution,WCC HRI MSM URI RUSHA,WSO GPC SITE CNM POOL
+2026-11-30,industrial_distribution,HRI WCC URI MSM GWW,BLDR SITE WSO GPC POOL
 1996-01-31,building_products_construction,EME GVA DY,J AOS CSL
 1996-02-29,building_products_construction,EME DY STRL,AOS MTZ CSL
 1996-03-31,building_products_construction,EME DY STRL,MAS AOS CSL
@@ -10594,7 +10576,7 @@ date,bucket,momentum,defensive
 2019-09-30,integrated,PBR CVE CVX YPF,E TTE IMO EQNR
 2019-10-31,integrated,CVE CVX PBR SU,BP E EQNR IMO
 2019-11-30,integrated,CVE PBR EC CVX,XOM BP EQNR IMO
-2019-12-31,integrated,CVE EC PBR SU,SHEL EQNR BP E
+2019-12-31,integrated,CVE EC PBR SU,TTE EQNR BP E
 2020-01-31,integrated,CVE EC PBR YPF,IMO SHEL E BP
 2020-02-29,integrated,CVE EC PBR CVX,SHEL BP XOM E
 2020-03-31,integrated,PBR CVE EC SU,SHEL E YPF XOM
@@ -11847,188 +11829,141 @@ date,bucket,momentum,defensive
 2026-09-30,oilfield_services,NBR PTEN OII LBRT,NOV NE HAL BKR
 2026-10-31,oilfield_services,OII TDW NBR PTEN,WFRD NOV BKR HAL
 2026-11-30,oilfield_services,PTEN OII NBR TDW,FTI NOV HAL BKR
-2008-04-30,new_energy_power,FSLR LEU,AES BEP
-2008-05-31,new_energy_power,FSLR LEU,NRG BEP
-2008-06-30,new_energy_power,FSLR LEU,NRG BEP
-2008-07-31,new_energy_power,FSLR LEU,NRG BEP
-2008-08-31,new_energy_power,FSLR PLUG,NRG BEP
-2010-01-31,new_energy_power,UEC PLUG,NRG BEP
-2010-02-28,new_energy_power,UEC PLUG,NRG BEP
-2010-03-31,new_energy_power,UEC LEU,FSLR BEP
-2010-04-30,new_energy_power,UEC AES,BEP FSLR
-2010-05-31,new_energy_power,UEC LEU,FSLR PLUG
-2010-06-30,new_energy_power,LEU UEC,FSLR PLUG
-2010-07-31,new_energy_power,LEU UEC,PLUG NRG
-2010-08-31,new_energy_power,LEU UEC,NRG PLUG
-2010-09-30,new_energy_power,LEU UEC,NRG PLUG
-2010-10-31,new_energy_power,LEU UEC,NRG PLUG
-2010-11-30,new_energy_power,LEU UEC,PLUG NRG
-2010-12-31,new_energy_power,UEC LEU,PLUG NRG
-2011-01-31,new_energy_power,UEC LEU,BEP NRG
-2011-02-28,new_energy_power,UEC PLUG,BEP NRG
-2011-03-31,new_energy_power,UEC CCJ,BEP NRG
-2011-04-30,new_energy_power,UEC PLUG,LEU NRG
-2011-05-31,new_energy_power,UEC PLUG,LEU NRG
-2011-06-30,new_energy_power,UEC CCJ,FSLR PLUG
-2011-07-31,new_energy_power,UEC AES,NRG LEU
-2011-08-31,new_energy_power,UEC AES,LEU FSLR
-2011-09-30,new_energy_power,UEC NRG,LEU FSLR
-2011-10-31,new_energy_power,UEC NRG,FSLR CCJ
-2011-11-30,new_energy_power,LEU AES,CCJ FSLR
-2011-12-31,new_energy_power,PLUG AES,FSLR CCJ
-2012-01-31,new_energy_power,UEC LEU,PLUG CCJ
-2012-02-29,new_energy_power,UEC LEU,FSLR PLUG
-2012-03-31,new_energy_power,UEC LEU,FSLR PLUG
-2012-04-30,new_energy_power,UEC LEU,NRG PLUG
-2012-05-31,new_energy_power,UEC LEU,FSLR NRG
-2012-06-30,new_energy_power,UEC AES,NRG FSLR
-2012-07-31,new_energy_power,UEC AES,PLUG FSLR
-2013-04-30,new_energy_power,FSLR ENPH,LEU BEP
-2013-05-31,new_energy_power,FSLR ENPH,AES BEP
-2013-06-30,new_energy_power,FSLR ENPH,AES BEP
-2015-01-31,new_energy_power,ENPH PLUG,AES CCJ
-2015-02-28,new_energy_power,ENPH PLUG,AES CCJ
-2015-03-31,new_energy_power,ENPH UEC,AES NRG
-2015-04-30,new_energy_power,ENPH UEC,AES NRG
-2015-05-31,new_energy_power,ENPH UEC,BEP NRG
-2015-06-30,new_energy_power,UEC ENPH,BEP NRG
-2015-07-31,new_energy_power,ENPH UEC FSLR,NRG PLUG LEU
-2015-08-31,new_energy_power,UEC FSLR ENPH,AES PLUG LEU
-2015-09-30,new_energy_power,UEC FSLR CCJ,ENPH PLUG LEU
-2015-10-31,new_energy_power,UEC FSLR CCJ,ENPH NRG LEU
-2015-11-30,new_energy_power,FSLR UEC PLUG,AES LEU NRG
-2015-12-31,new_energy_power,FSLR UEC PLUG,AES NRG LEU
-2016-01-31,new_energy_power,FSLR ENPH,NRG LEU
-2016-02-29,new_energy_power,FSLR ENPH,NRG LEU
-2016-03-31,new_energy_power,SEDG FSLR PLUG,AES NRG LEU
-2016-04-30,new_energy_power,SEDG FSLR PLUG,AES CCJ NRG
-2016-05-31,new_energy_power,FSLR BEP PLUG,AES LEU NRG
-2016-06-30,new_energy_power,FSLR BEP PLUG,SEDG AES LEU
-2016-07-31,new_energy_power,FSLR BEP LEU,CCJ SEDG NRG
+2015-07-31,new_energy_power,ENPH UEC,PLUG LEU
+2015-08-31,new_energy_power,UEC FSLR,PLUG LEU
+2015-09-30,new_energy_power,UEC FSLR,PLUG LEU
+2015-10-31,new_energy_power,UEC FSLR,NRG LEU
+2015-11-30,new_energy_power,FSLR UEC,LEU NRG
+2015-12-31,new_energy_power,FSLR UEC,NRG LEU
+2016-03-31,new_energy_power,SEDG FSLR,NRG LEU
+2016-04-30,new_energy_power,SEDG FSLR,CCJ NRG
+2016-05-31,new_energy_power,FSLR BEP,LEU NRG
+2016-06-30,new_energy_power,FSLR PLUG,LEU SEDG
+2016-07-31,new_energy_power,FSLR BEP,SEDG NRG
 2016-08-31,new_energy_power,PLUG FSLR BEP,NRG CCJ RUN
-2016-09-30,new_energy_power,LEU AES ENPH,FSLR CCJ RUN
-2016-10-31,new_energy_power,LEU SEDG AES,PLUG FSLR CCJ
-2016-11-30,new_energy_power,LEU ENPH NRG,RUN PLUG CCJ
-2016-12-31,new_energy_power,LEU ENPH UEC,CCJ PLUG BEP
-2017-01-31,new_energy_power,LEU ENPH UEC,AES PLUG BEP
-2017-02-28,new_energy_power,LEU UEC ENPH,PLUG AES BEP
+2016-09-30,new_energy_power,LEU ENPH BEP,FSLR CCJ RUN
+2016-10-31,new_energy_power,LEU SEDG ENPH,PLUG FSLR CCJ
+2016-11-30,new_energy_power,LEU ENPH NRG,FSLR PLUG CCJ
+2016-12-31,new_energy_power,LEU ENPH UEC,PLUG CCJ BEP
+2017-01-31,new_energy_power,LEU ENPH UEC,FSLR PLUG BEP
+2017-02-28,new_energy_power,LEU UEC ENPH,FSLR PLUG BEP
 2017-03-31,new_energy_power,UEC NRG LEU,FSLR PLUG BEP
-2017-04-30,new_energy_power,UEC LEU NRG,AES FSLR BEP
+2017-04-30,new_energy_power,UEC LEU NRG,SEDG FSLR BEP
 2017-05-31,new_energy_power,UEC LEU PLUG,CCJ FSLR BEP
-2017-06-30,new_energy_power,UEC LEU PLUG,CCJ AES BEP
-2017-07-31,new_energy_power,UEC RUN NRG,FSLR BEP AES
-2017-08-31,new_energy_power,NRG PLUG UEC,CCJ BEP AES
-2017-09-30,new_energy_power,NRG PLUG SEDG,LEU BEP AES
-2017-10-31,new_energy_power,NRG PLUG SEDG ENPH,LEU VST BEP AES
-2017-11-30,new_energy_power,PLUG SEDG ENPH NRG,LEU CCJ BEP AES
-2017-12-31,new_energy_power,ENPH PLUG SEDG NRG,CCJ VST BEP AES
-2018-01-31,new_energy_power,PLUG SEDG FSLR ENPH,VST LEU BEP AES
-2018-02-28,new_energy_power,PLUG SEDG FSLR NRG,CCJ LEU AES BEP
-2018-03-31,new_energy_power,SEDG ENPH PLUG FSLR,VST AES LEU BEP
-2018-04-30,new_energy_power,ENPH SEDG FSLR PLUG,CCJ LEU AES BEP
-2018-05-31,new_energy_power,ENPH SEDG PLUG RUN,VST LEU AES BEP
-2018-06-30,new_energy_power,ENPH SEDG PLUG RUN,VST LEU AES BEP
-2018-07-31,new_energy_power,ENPH SEDG PLUG RUN,VST NRG AES BEP
-2018-08-31,new_energy_power,ENPH RUN SEDG PLUG,LEU VST AES BEP
-2018-09-30,new_energy_power,ENPH RUN SEDG UEC,VST LEU AES BEP
-2018-10-31,new_energy_power,ENPH RUN UEC SEDG,VST AES LEU BEP
-2018-11-30,new_energy_power,RUN ENPH SEDG UEC,VST FSLR LEU BEP
-2018-12-31,new_energy_power,RUN ENPH SEDG PLUG,AES VST FSLR BEP
-2019-01-31,new_energy_power,ENPH RUN SEDG PLUG,VST LEU FSLR BEP
-2019-02-28,new_energy_power,ENPH RUN PLUG CCJ,AES FSLR VST BEP
-2019-03-31,new_energy_power,ENPH RUN PLUG AES,SEDG VST FSLR BEP
-2019-04-30,new_energy_power,ENPH RUN PLUG LEU,SEDG VST FSLR BEP
-2019-05-31,new_energy_power,ENPH RUN PLUG LEU,NRG VST SEDG BEP
-2019-06-30,new_energy_power,ENPH PLUG RUN SEDG,NRG CCJ VST BEP
+2017-06-30,new_energy_power,UEC LEU PLUG,FSLR CCJ BEP
+2017-07-31,new_energy_power,UEC RUN NRG,CCJ FSLR BEP
+2017-08-31,new_energy_power,NRG PLUG UEC,LEU CCJ BEP
+2017-09-30,new_energy_power,NRG PLUG SEDG,CCJ LEU BEP
+2017-10-31,new_energy_power,NRG PLUG SEDG,LEU VST BEP
+2017-11-30,new_energy_power,PLUG SEDG ENPH,LEU CCJ BEP
+2017-12-31,new_energy_power,ENPH PLUG SEDG,CCJ VST BEP
+2018-01-31,new_energy_power,PLUG SEDG FSLR,LEU VST BEP
+2018-02-28,new_energy_power,PLUG SEDG FSLR,CCJ LEU BEP
+2018-03-31,new_energy_power,SEDG ENPH PLUG,VST LEU BEP
+2018-04-30,new_energy_power,ENPH SEDG FSLR,CCJ LEU BEP
+2018-05-31,new_energy_power,ENPH SEDG PLUG,VST LEU BEP
+2018-06-30,new_energy_power,ENPH SEDG PLUG,VST LEU BEP
+2018-07-31,new_energy_power,ENPH SEDG PLUG,VST NRG BEP
+2018-08-31,new_energy_power,ENPH RUN SEDG,LEU VST BEP
+2018-09-30,new_energy_power,ENPH RUN SEDG,VST LEU BEP
+2018-10-31,new_energy_power,ENPH RUN UEC,VST LEU BEP
+2018-11-30,new_energy_power,RUN ENPH SEDG,FSLR LEU BEP
+2018-12-31,new_energy_power,RUN ENPH SEDG,VST FSLR BEP
+2019-01-31,new_energy_power,ENPH RUN SEDG,LEU FSLR BEP
+2019-02-28,new_energy_power,ENPH RUN PLUG,FSLR VST BEP
+2019-03-31,new_energy_power,ENPH RUN PLUG,VST FSLR BEP
+2019-04-30,new_energy_power,ENPH RUN PLUG,VST FSLR BEP
+2019-05-31,new_energy_power,ENPH RUN PLUG,VST SEDG BEP
+2019-06-30,new_energy_power,ENPH PLUG RUN,CCJ VST BEP
 2019-07-31,new_energy_power,ENPH RUN PLUG,NRG VST BEP
 2019-08-31,new_energy_power,ENPH RUN PLUG,NRG VST BEP
-2019-09-30,new_energy_power,ENPH RUN SEDG,NRG AES BEP
-2019-10-31,new_energy_power,ENPH RUN PLUG,NRG AES BEP
-2019-11-30,new_energy_power,ENPH LEU PLUG,AES BEP CCJ
+2019-09-30,new_energy_power,ENPH RUN SEDG,VST NRG BEP
+2019-10-31,new_energy_power,ENPH RUN PLUG,VST NRG BEP
+2019-11-30,new_energy_power,ENPH LEU PLUG,NRG BEP CCJ
 2019-12-31,new_energy_power,ENPH PLUG LEU,VST NRG BEP
 2020-01-31,new_energy_power,ENPH PLUG LEU,BEP NRG VST
 2020-02-29,new_energy_power,ENPH PLUG SEDG,CCJ NRG VST
 2020-03-31,new_energy_power,ENPH SEDG PLUG,VST FSLR CCJ
-2020-04-30,new_energy_power,ENPH SEDG PLUG UEC,NRG VST FSLR CCJ
-2020-05-31,new_energy_power,ENPH SEDG UEC LEU,NRG VST FSLR CCJ
+2020-04-30,new_energy_power,ENPH SEDG PLUG,VST FSLR CCJ
+2020-05-31,new_energy_power,ENPH SEDG LEU,VST CCJ FSLR
 2020-06-30,new_energy_power,ENPH SEDG PLUG,VST FSLR CCJ
 2020-07-31,new_energy_power,PLUG ENPH SEDG,VST FSLR CCJ
-2020-08-31,new_energy_power,PLUG LEU ENPH RUN,FSLR NRG VST CCJ
-2020-09-30,new_energy_power,PLUG ENPH RUN SEDG,FSLR NRG CCJ VST
+2020-08-31,new_energy_power,PLUG LEU ENPH,NRG VST CCJ
+2020-09-30,new_energy_power,PLUG ENPH RUN,NRG CCJ VST
 2020-10-31,new_energy_power,ENPH PLUG RUN,NRG VST CCJ
-2020-11-30,new_energy_power,ENPH PLUG RUN SEDG,FSLR NRG VST CCJ
-2020-12-31,new_energy_power,PLUG ENPH RUN UEC,FSLR NRG VST CCJ
-2021-01-31,new_energy_power,PLUG ENPH UEC RUN,BEP NRG CCJ VST
-2021-02-28,new_energy_power,PLUG UEC ENPH RUN,BEP VST NRG CCJ
-2021-03-31,new_energy_power,PLUG RUN ENPH SEDG,BEP NRG CCJ VST
-2021-04-30,new_energy_power,PLUG RUN ENPH UEC,CCJ BEP NRG VST
-2021-05-31,new_energy_power,PLUG RUN UEC ENPH,CCJ BEP NRG VST
-2021-06-30,new_energy_power,PLUG UEC ENPH RUN,AES BEP NRG VST
-2021-07-31,new_energy_power,PLUG UEC ENPH RUN,AES BEP NRG VST
-2021-08-31,new_energy_power,PLUG ENPH UEC LEU,AES NRG BEP VST
-2021-09-30,new_energy_power,UEC LEU PLUG ENPH,FSLR AES VST BEP
-2021-10-31,new_energy_power,UEC LEU PLUG ENPH,NRG AES VST BEP
-2021-11-30,new_energy_power,UEC LEU PLUG CCJ,NRG AES VST BEP
-2021-12-31,new_energy_power,UEC LEU PLUG CCJ,VST AES NRG BEP
-2022-01-31,new_energy_power,LEU UEC CCJ ENPH,VST NRG AES BEP
-2022-02-28,new_energy_power,LEU UEC CCJ ENPH,PLUG NRG AES BEP
-2022-03-31,new_energy_power,LEU UEC CCJ ENPH,NRG FSLR AES BEP
-2022-04-30,new_energy_power,UEC LEU CCJ ENPH,FSLR NRG BEP AES
-2022-05-31,new_energy_power,UEC LEU ENPH VST,ARRY RUN AES BEP
-2022-06-30,new_energy_power,UEC LEU CCJ ENPH,RUN FSLR AES BEP
-2022-07-31,new_energy_power,UEC LEU CCJ ENPH,AES BEP RUN OKLO
-2022-08-31,new_energy_power,UEC ENPH LEU CCJ,AES BEP NRG OKLO
-2022-09-30,new_energy_power,ENPH UEC LEU ARRY,AES NRG BEP OKLO
-2022-10-31,new_energy_power,ENPH UEC CCJ LEU ARRY,SEDG FLNC RUN BEP OKLO
-2022-11-30,new_energy_power,UEC ENPH ARRY FSLR LEU,SEDG RUN PLUG BEP OKLO
-2022-12-31,new_energy_power,ENPH FSLR ARRY UEC RUN,PLUG VST NRG BEP OKLO
-2023-01-31,new_energy_power,ARRY ENPH UEC FSLR FLNC,AES VST NRG BEP OKLO
-2023-02-28,new_energy_power,ARRY FLNC FSLR UEC CEG,AES VST NRG BEP OKLO
+2020-11-30,new_energy_power,ENPH PLUG RUN,NRG VST CCJ
+2020-12-31,new_energy_power,PLUG ENPH RUN,NRG VST CCJ
+2021-01-31,new_energy_power,PLUG ENPH UEC,NRG CCJ VST
+2021-02-28,new_energy_power,PLUG UEC ENPH,VST NRG CCJ
+2021-03-31,new_energy_power,PLUG RUN ENPH,NRG CCJ VST
+2021-04-30,new_energy_power,PLUG RUN ENPH,BEP NRG VST
+2021-05-31,new_energy_power,PLUG RUN UEC,BEP NRG VST
+2021-06-30,new_energy_power,PLUG UEC ENPH,BEP NRG VST
+2021-07-31,new_energy_power,PLUG UEC ENPH,BEP NRG VST
+2021-08-31,new_energy_power,PLUG ENPH UEC,NRG BEP VST
+2021-09-30,new_energy_power,UEC LEU PLUG,FSLR VST BEP
+2021-10-31,new_energy_power,UEC LEU PLUG ENPH,FSLR NRG VST BEP
+2021-11-30,new_energy_power,UEC LEU PLUG CCJ,FSLR NRG VST BEP
+2021-12-31,new_energy_power,UEC LEU PLUG CCJ,FSLR VST NRG BEP
+2022-01-31,new_energy_power,LEU UEC CCJ ENPH,FSLR VST NRG BEP
+2022-02-28,new_energy_power,LEU UEC CCJ ENPH,PLUG FSLR NRG BEP
+2022-03-31,new_energy_power,LEU UEC CCJ ENPH,RUN FSLR NRG BEP
+2022-04-30,new_energy_power,UEC LEU CCJ ENPH,ARRY FSLR NRG BEP
+2022-05-31,new_energy_power,UEC LEU ENPH VST,FSLR ARRY RUN BEP
+2022-06-30,new_energy_power,UEC LEU CCJ ENPH,NRG RUN FSLR BEP
+2022-07-31,new_energy_power,UEC LEU CCJ ENPH,NRG BEP RUN OKLO
+2022-08-31,new_energy_power,UEC ENPH LEU CCJ,FSLR BEP NRG OKLO
+2022-09-30,new_energy_power,ENPH UEC LEU ARRY,RUN NRG BEP OKLO
+2022-10-31,new_energy_power,ENPH UEC CCJ LEU,FLNC RUN BEP OKLO
+2022-11-30,new_energy_power,UEC ENPH ARRY FSLR,RUN PLUG BEP OKLO
+2022-12-31,new_energy_power,ENPH FSLR ARRY UEC,VST NRG BEP OKLO
+2023-01-31,new_energy_power,ARRY ENPH UEC FSLR FLNC,CCJ VST NRG BEP OKLO
+2023-02-28,new_energy_power,ARRY FLNC FSLR UEC CEG,CCJ VST NRG BEP OKLO
 2023-03-31,new_energy_power,FSLR ARRY FLNC LEU RUN,SMR VST NRG BEP OKLO
 2023-04-30,new_energy_power,ARRY FSLR FLNC LEU RUN,VST NRG SMR BEP OKLO
-2023-05-31,new_energy_power,FSLR FLNC ARRY LEU RUN,SMR VST NRG BEP OKLO
+2023-05-31,new_energy_power,FLNC FSLR ARRY LEU RUN,SMR VST NRG BEP OKLO
 2023-06-30,new_energy_power,FLNC FSLR ARRY LEU RUN,VST NRG SMR BEP OKLO
-2023-07-31,new_energy_power,FLNC FSLR ARRY LEU RUN,AES ENPH SMR BEP OKLO
-2023-08-31,new_energy_power,FLNC FSLR LEU RUN ARRY,AES ENPH SMR BEP OKLO
-2023-09-30,new_energy_power,FLNC ARRY LEU UEC FSLR,AES ENPH BEP SMR OKLO
-2023-10-31,new_energy_power,FLNC LEU ARRY CCJ UEC,ENPH SMR BEP AES OKLO
-2023-11-30,new_energy_power,FLNC UEC LEU CCJ ARRY,SMR ENPH BEP AES OKLO
-2023-12-31,new_energy_power,FLNC LEU UEC CCJ RUN,ENPH SMR BEP AES OKLO
-2024-01-31,new_energy_power,RUN FLNC UEC VST LEU,SMR SEDG BEP AES OKLO
-2024-02-29,new_energy_power,UEC FLNC NXT RUN VST CCJ,ENPH FSLR SEDG BEP AES OKLO
-2024-03-31,new_energy_power,UEC NXT RUN CEG FLNC VST,NRG SEDG FSLR BEP AES OKLO
-2024-04-30,new_energy_power,UEC VST SMR NXT RUN FLNC,ENPH SEDG FSLR AES BEP OKLO
-2024-05-31,new_energy_power,VST UEC RUN PLUG FLNC,CCJ SEDG FSLR AES BEP
-2024-06-30,new_energy_power,VST RUN FLNC NXT CEG PLUG,OKLO CCJ SEDG TLN AES BEP
-2024-07-31,new_energy_power,VST RUN CEG PLUG FLNC UEC,OKLO FSLR CCJ LEU BEP AES
-2024-08-31,new_energy_power,VST RUN FLNC TLN CEG NRG,SEDG ARRY CCJ BEP AES LEU
-2024-09-30,new_energy_power,RUN VST TLN FLNC CEG PLUG,OKLO ARRY CCJ AES BEP LEU
-2024-10-31,new_energy_power,VST RUN FLNC TLN CEG OKLO,NRG LEU CCJ ARRY BEP AES
-2024-11-30,new_energy_power,VST LEU TLN CEG UEC,FSLR NXT ARRY BEP AES
-2024-12-31,new_energy_power,VST TLN LEU UEC CEG,FSLR ENPH ARRY BEP AES
-2025-01-31,new_energy_power,VST TLN LEU CEG UEC,NXT ENPH ARRY BEP AES
-2025-02-28,new_energy_power,VST LEU TLN CEG UEC,NXT ARRY ENPH BEP AES
-2025-03-31,new_energy_power,LEU VST TLN CEG NRG,NXT BEP ENPH ARRY AES
-2025-04-30,new_energy_power,VST LEU TLN CEG NRG,BEP FSLR ARRY ENPH AES
-2025-05-31,new_energy_power,TLN LEU VST NRG CEG,ARRY FSLR BEP ENPH AES
-2025-06-30,new_energy_power,LEU VST TLN NRG CEG,ARRY FSLR ENPH BEP AES
-2025-07-31,new_energy_power,SMR LEU VST TLN SEDG NRG,ARRY NXT FSLR ENPH AES BEP
-2025-08-31,new_energy_power,SMR LEU VST SEDG TLN CEG,ARRY NXT FSLR ENPH AES BEP
-2025-09-30,new_energy_power,SMR LEU SEDG VST TLN NRG,NXT FLNC FSLR AES ENPH BEP
-2025-10-31,new_energy_power,LEU SMR SEDG TLN PLUG VST,ARRY CCJ FSLR AES ENPH BEP
-2025-11-30,new_energy_power,LEU SEDG SMR RUN PLUG FLNC,CCJ ARRY FSLR AES ENPH BEP
-2025-12-31,new_energy_power,LEU SEDG RUN SMR FLNC NXT,ARRY CCJ FSLR AES BEP ENPH
-2026-01-31,new_energy_power,LEU OKLO SEDG RUN FLNC TLN,FSLR CEG VST AES BEP ENPH
-2026-02-28,new_energy_power,FLNC OKLO LEU RUN SEDG UEC,NRG FSLR CEG AES ENPH BEP
-2026-03-31,new_energy_power,FLNC OKLO LEU SEDG RUN UEC,CEG VST FSLR ENPH AES BEP
-2026-04-30,new_energy_power,FLNC SEDG PLUG OKLO LEU RUN,NRG ENPH VST CEG AES BEP
-2026-05-31,new_energy_power,PLUG FLNC SEDG RUN OKLO UEC,FSLR AES VST CEG NRG BEP
-2026-06-30,new_energy_power,SEDG PLUG RUN NXT OKLO UEC,TLN VST AES CEG BEP NRG
-2026-07-31,new_energy_power,SEDG PLUG NXT RUN ENPH UEC,TLN BEP NRG AES VST CEG
-2026-08-31,new_energy_power,SEDG PLUG NXT LEU ENPH UEC,TLN SMR NRG AES CEG VST
-2026-09-30,new_energy_power,ENPH PLUG NXT SEDG CCJ UEC,AES RUN TLN CEG VST NRG
-2026-10-31,new_energy_power,ENPH SEDG FLNC NXT UEC PLUG,BEP SMR VST RUN CEG NRG
-2026-11-30,new_energy_power,ENPH SEDG NXT CCJ UEC TLN,AES ARRY CEG FSLR RUN NRG
+2023-07-31,new_energy_power,FLNC FSLR ARRY LEU RUN,VST ENPH SMR BEP OKLO
+2023-08-31,new_energy_power,FLNC FSLR LEU RUN ARRY,NRG ENPH SMR BEP OKLO
+2023-09-30,new_energy_power,FLNC ARRY LEU UEC FSLR,NRG ENPH BEP SMR OKLO
+2023-10-31,new_energy_power,FLNC LEU ARRY CCJ UEC,NRG ENPH SMR BEP OKLO
+2023-11-30,new_energy_power,FLNC UEC LEU CCJ ARRY,SEDG SMR ENPH BEP OKLO
+2023-12-31,new_energy_power,FLNC LEU UEC CCJ RUN,SEDG ENPH SMR BEP OKLO
+2024-01-31,new_energy_power,RUN FLNC UEC VST LEU,ENPH SMR SEDG BEP OKLO
+2024-02-29,new_energy_power,UEC FLNC NXT RUN VST,ENPH FSLR SEDG BEP OKLO
+2024-03-31,new_energy_power,UEC NXT RUN CEG FLNC,NRG SEDG FSLR BEP OKLO
+2024-04-30,new_energy_power,UEC VST SMR NXT RUN,ENPH SEDG FSLR BEP OKLO
+2024-05-31,new_energy_power,VST UEC RUN PLUG FLNC,ENPH SEDG CCJ FSLR BEP
+2024-06-30,new_energy_power,VST RUN FLNC NXT PLUG,OKLO CCJ SEDG TLN BEP
+2024-07-31,new_energy_power,VST RUN CEG PLUG FLNC,OKLO FSLR CCJ LEU BEP
+2024-08-31,new_energy_power,VST RUN FLNC TLN CEG,SEDG ARRY CCJ BEP LEU
+2024-09-30,new_energy_power,RUN VST TLN FLNC CEG,OKLO ARRY CCJ BEP LEU
+2024-10-31,new_energy_power,VST RUN FLNC TLN OKLO,NRG LEU ARRY CCJ BEP
+2024-11-30,new_energy_power,VST LEU TLN CEG UEC,ENPH FSLR NXT ARRY BEP
+2024-12-31,new_energy_power,VST TLN LEU UEC CEG,NXT ENPH FSLR ARRY BEP
+2025-01-31,new_energy_power,VST TLN LEU CEG UEC,FSLR NXT ENPH ARRY BEP
+2025-02-28,new_energy_power,VST LEU TLN CEG UEC,FSLR NXT ARRY ENPH BEP
+2025-03-31,new_energy_power,LEU VST TLN CEG NRG,FSLR NXT ENPH BEP ARRY
+2025-04-30,new_energy_power,VST LEU TLN CEG NRG,NXT BEP FSLR ARRY ENPH
+2025-05-31,new_energy_power,LEU TLN VST NRG CEG,ARRY NXT FSLR BEP ENPH
+2025-06-30,new_energy_power,LEU VST TLN NRG CEG,NXT ARRY FSLR ENPH BEP
+2025-07-31,new_energy_power,SMR LEU VST TLN SEDG,ARRY NXT FSLR ENPH BEP
+2025-08-31,new_energy_power,SMR LEU VST SEDG TLN,ARRY NXT FSLR ENPH BEP
+2025-09-30,new_energy_power,SMR LEU SEDG VST TLN,NXT FLNC FSLR ENPH BEP
+2025-10-31,new_energy_power,LEU SMR SEDG TLN PLUG,ARRY CCJ FSLR ENPH BEP
+2025-11-30,new_energy_power,LEU SEDG SMR RUN PLUG,CCJ ARRY FSLR ENPH BEP
+2025-12-31,new_energy_power,LEU SEDG RUN SMR FLNC,ARRY CCJ FSLR BEP ENPH
+2026-01-31,new_energy_power,LEU OKLO SEDG RUN FLNC TLN,NXT FSLR CEG VST BEP ENPH
+2026-02-28,new_energy_power,FLNC OKLO LEU RUN SEDG UEC,VST NRG FSLR CEG ENPH BEP
+2026-03-31,new_energy_power,FLNC OKLO LEU SEDG RUN UEC,TLN CEG VST FSLR ENPH BEP
+2026-04-30,new_energy_power,FLNC SEDG PLUG OKLO LEU RUN,FSLR NRG ENPH VST CEG BEP
+2026-05-31,new_energy_power,PLUG FLNC SEDG RUN OKLO UEC,ENPH FSLR VST CEG NRG BEP
+2026-06-30,new_energy_power,SEDG PLUG RUN OKLO NXT,TLN VST CEG BEP NRG
+2026-07-31,new_energy_power,SEDG PLUG NXT RUN ENPH,TLN BEP NRG VST CEG
+2026-08-31,new_energy_power,SEDG PLUG NXT LEU ENPH,ARRY TLN NRG CEG VST
+2026-09-30,new_energy_power,ENPH PLUG NXT SEDG CCJ,RUN TLN CEG VST NRG
+2026-10-31,new_energy_power,ENPH SEDG FLNC NXT UEC PLUG,SMR BEP VST RUN CEG NRG
+2026-11-30,new_energy_power,ENPH SEDG NXT UEC CCJ FLNC,VST ARRY CEG FSLR RUN NRG
 2019-01-31,industrial_logistics_reits,IIPR COLD PLD,FR TRNO ILPT
 2019-02-28,industrial_logistics_reits,IIPR PLD COLD,REXR ILPT TRNO
 2019-03-31,industrial_logistics_reits,IIPR PLD FR,EGP STAG TRNO
