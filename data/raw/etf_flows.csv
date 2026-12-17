@@ -34953,6 +34953,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IAI,168.532099,8300000.0,1398816421.7,210665123.75,ishares_fund_document_historical
 2026-12-14,IAI,166.597557,8250000.0,1374429845.25,-8329877.85,ishares_fund_document_historical
 2026-12-15,IAI,163.604814,8250000.0,1349739715.5,0.0,ishares_fund_document_historical
+2026-12-16,IAI,164.906856,8250000.0,1360481562.0,0.0,ishares_fund_document_historical
 2001-02-05,IBB,33.221636,300000.0,9966490.8,,ishares_fund_document_historical
 2001-02-06,IBB,34.252504,300000.0,10275751.2,0.0,ishares_fund_document_historical
 2001-02-07,IBB,33.785369,300000.0,10135610.7,0.0,ishares_fund_document_historical
@@ -41457,6 +41458,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IBB,218.511469,53450000.0,11679438018.05,-21851146.9,ishares_fund_document_historical
 2026-12-14,IBB,217.39258,53500000.0,11630503030.0,10869629.0,ishares_fund_document_historical
 2026-12-15,IBB,214.99698,53750000.0,11556087675.0,53749245.0,ishares_fund_document_historical
+2026-12-16,IBB,217.897793,54200000.0,11810060380.6,98054006.85,ishares_fund_document_historical
 2008-06-24,ICLN,51.816699,100000.0,5181669.9,,ishares_fund_document_historical
 2008-06-25,ICLN,52.511965,100000.0,5251196.5,0.0,ishares_fund_document_historical
 2008-06-26,ICLN,50.830404,100000.0,5083040.4,0.0,ishares_fund_document_historical
@@ -46106,6 +46108,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,ICLN,14.415887,118600000.0,1709724198.2,0.0,ishares_fund_document_historical
 2026-12-14,ICLN,14.450259,118100000.0,1706575587.9,-7225129.5,ishares_fund_document_historical
 2026-12-15,ICLN,14.32899,118100000.0,1692253719.0,0.0,ishares_fund_document_historical
+2026-12-16,ICLN,14.521613,118100000.0,1715002495.3,0.0,ishares_fund_document_historical
 2001-07-10,IGV,9.824,750000.0,7368000.0,,ishares_fund_document_historical
 2001-07-11,IGV,9.764,750000.0,7323000.0,0.0,ishares_fund_document_historical
 2001-07-12,IGV,10.52,750000.0,7890000.0,0.0,ishares_fund_document_historical
@@ -52715,6 +52718,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IGV,97.025685,121450000.0,11783769443.25,77620548.0,ishares_fund_document_historical
 2026-12-14,IGV,95.984304,116850000.0,11215765922.4,-441527798.4,ishares_fund_document_historical
 2026-12-15,IGV,96.655375,120650000.0,11661470993.75,367290425.0,ishares_fund_document_historical
+2026-12-16,IGV,97.944701,123200000.0,12066787163.2,249758987.55,ishares_fund_document_historical
 2006-05-01,IHE,16.6,2100000.0,34860000.0,,ishares_fund_document_historical
 2006-05-02,IHE,16.566667,2100000.0,34790000.7,0.0,ishares_fund_document_historical
 2006-05-03,IHE,16.53,2100000.0,34713000.0,0.0,ishares_fund_document_historical
@@ -58070,6 +58074,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IHE,106.268707,16100000.0,1710926182.7,10626870.7,ishares_fund_document_historical
 2026-12-14,IHE,106.090986,16100000.0,1708064874.6,0.0,ishares_fund_document_historical
 2026-12-15,IHE,102.652015,16100000.0,1652697441.5,0.0,ishares_fund_document_historical
+2026-12-16,IHE,101.845454,16050000.0,1634619536.7,-5092272.7,ishares_fund_document_historical
 2006-05-01,IHF,9.92,2500000.0,24800000.0,,ishares_fund_document_historical
 2006-05-02,IHF,9.932,2500000.0,24830000.0,0.0,ishares_fund_document_historical
 2006-05-03,IHF,9.622,2500000.0,24055000.0,0.0,ishares_fund_document_historical
@@ -63425,6 +63430,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IHF,54.903508,27350000.0,1501610943.8,126278068.4,ishares_fund_document_historical
 2026-12-14,IHF,54.647449,27350000.0,1494607730.15,0.0,ishares_fund_document_historical
 2026-12-15,IHF,53.843373,27500000.0,1480692757.5,8076505.95,ishares_fund_document_historical
+2026-12-16,IHF,54.292847,27700000.0,1503911861.9,10858569.4,ishares_fund_document_historical
 2006-05-01,IHI,8.238333,3000000.0,24714999.0,,ishares_fund_document_historical
 2006-05-02,IHI,8.213333,3000000.0,24639999.0,0.0,ishares_fund_document_historical
 2006-05-03,IHI,8.153333,3000000.0,24459999.0,0.0,ishares_fund_document_historical
@@ -68615,6 +68621,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IHI,55.574598,73400000.0,4079175493.2,116706655.8,ishares_fund_document_historical
 2026-12-14,IHI,55.710715,73450000.0,4091952016.75,2785535.75,ishares_fund_document_historical
 2026-12-15,IHI,55.308994,73250000.0,4051383810.5,-11061798.8,ishares_fund_document_historical
+2026-12-16,IHI,55.788525,73350000.0,4092088308.75,5578852.5,ishares_fund_document_historical
 2006-05-01,ITA,8.43,900000.0,7587000.0,,ishares_fund_document_historical
 2006-05-02,ITA,8.506667,900000.0,7656000.3,0.0,ishares_fund_document_historical
 2006-05-03,ITA,8.506667,3000000.0,25520001.0,17864000.7,ishares_fund_document_historical
@@ -73996,6 +74003,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,ITA,73.385036,162600000.0,11932406853.6,-7338503.6,ishares_fund_document_historical
 2026-12-14,ITA,72.742433,162650000.0,11831556727.45,3637121.65,ishares_fund_document_historical
 2026-12-15,ITA,71.181284,162300000.0,11552722393.2,-24913449.4,ishares_fund_document_historical
+2026-12-16,ITA,70.131407,162450000.0,11392847067.15,10519711.05,ishares_fund_document_historical
 2006-05-01,ITB,49.5,500000.0,24750000.0,,ishares_fund_document_historical
 2006-05-02,ITB,48.82,500000.0,24410000.0,0.0,ishares_fund_document_historical
 2006-05-03,ITB,48.83,500000.0,24415000.0,0.0,ishares_fund_document_historical
@@ -79186,6 +79194,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,ITB,91.538941,24100000.0,2206088478.1,4576947.05,ishares_fund_document_historical
 2026-12-14,ITB,88.801114,24150000.0,2144546903.1,4440055.7,ishares_fund_document_historical
 2026-12-15,ITB,85.749137,24200000.0,2075129115.4,4287456.85,ishares_fund_document_historical
+2026-12-16,ITB,84.935816,23700000.0,2012978839.2,-42467908.0,ishares_fund_document_historical
 2000-06-12,IYE,16.93,450000.0,7618500.0,,ishares_fund_document_historical
 2000-06-13,IYE,16.946667,450000.0,7626000.15,0.0,ishares_fund_document_historical
 2000-06-14,IYE,17.03,450000.0,7663500.0,0.0,ishares_fund_document_historical
@@ -85913,6 +85922,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYE,61.922158,26950000.0,1668802158.1,9288323.7,ishares_fund_document_historical
 2026-12-14,IYE,61.420494,25950000.0,1593861819.3,-61420494.0,ishares_fund_document_historical
 2026-12-15,IYE,59.616372,26050000.0,1553006490.6,5961637.2,ishares_fund_document_historical
+2026-12-16,IYE,59.946465,25900000.0,1552613443.5,-8991969.75,ishares_fund_document_historical
 2000-06-12,IYH,11.906,750000.0,8929500.0,,ishares_fund_document_historical
 2000-06-13,IYH,12.268,750000.0,9201000.0,0.0,ishares_fund_document_historical
 2000-06-14,IYH,12.438,750000.0,9328500.0,0.0,ishares_fund_document_historical
@@ -92803,6 +92813,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYH,75.446327,65200000.0,4919100520.4,7544632.7,ishares_fund_document_historical
 2026-12-14,IYH,75.078549,64450000.0,4838812483.05,-56308911.75,ishares_fund_document_historical
 2026-12-15,IYH,73.768164,64350000.0,4746981353.4,-7376816.4,ishares_fund_document_historical
+2026-12-16,IYH,74.156438,64350000.0,4771966785.3,0.0,ishares_fund_document_historical
 2000-06-12,IYJ,29.054,300000.0,8716200.0,,ishares_fund_document_historical
 2000-06-13,IYJ,29.49511,300000.0,8848533.0,0.0,ishares_fund_document_historical
 2000-06-14,IYJ,29.376115,300000.0,8812834.5,0.0,ishares_fund_document_historical
@@ -99471,6 +99482,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYJ,155.803799,12450000.0,1939757297.55,116852849.25,ishares_fund_document_historical
 2026-12-14,IYJ,154.473877,12350000.0,1907752380.95,-15447387.7,ishares_fund_document_historical
 2026-12-15,IYJ,150.992167,12350000.0,1864753262.45,0.0,ishares_fund_document_historical
+2026-12-16,IYJ,151.856213,12350000.0,1875424230.55,0.0,ishares_fund_document_historical
 2000-06-12,IYR,34.485,300000.0,10345500.0,,ishares_fund_document_historical
 2000-06-13,IYR,34.621441,300000.0,10386432.3,0.0,ishares_fund_document_historical
 2000-06-14,IYR,35.241088,300000.0,10572326.4,0.0,ishares_fund_document_historical
@@ -106139,6 +106151,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYR,100.599335,43350000.0,4360981172.25,10059933.5,ishares_fund_document_historical
 2026-12-14,IYR,100.665577,43050000.0,4333653089.85,-30199673.1,ishares_fund_document_historical
 2026-12-15,IYR,99.296131,43250000.0,4294557665.75,19859226.2,ishares_fund_document_historical
+2026-12-16,IYR,99.612241,43750000.0,4358035543.75,49806120.5,ishares_fund_document_historical
 2003-10-06,IYT,12.555,1600000.0,20088000.0,,ishares_fund_document_historical
 2003-10-07,IYT,12.5675,1600000.0,20108000.0,0.0,ishares_fund_document_historical
 2003-10-08,IYT,12.53,1600000.0,20048000.0,0.0,ishares_fund_document_historical
@@ -112164,6 +112177,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYT,79.8264,23950000.0,1911842280.0,-7982640.0,ishares_fund_document_historical
 2026-12-14,IYT,78.595099,24150000.0,1898071640.85,15719019.8,ishares_fund_document_historical
 2026-12-15,IYT,76.689413,24450000.0,1875056147.85,23006823.9,ishares_fund_document_historical
+2026-12-16,IYT,76.332349,24300000.0,1854876080.7,-11449852.35,ishares_fund_document_historical
 2000-05-15,IYW,29.14125,600000.0,17484750.0,,ishares_fund_document_historical
 2000-05-16,IYW,30.047435,600000.0,18028461.0,0.0,ishares_fund_document_historical
 2000-05-17,IYW,29.507502,600000.0,17704501.2,0.0,ishares_fund_document_historical
@@ -118851,6 +118865,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYW,211.077907,100950000.0,21308314711.65,622679825.65,ishares_fund_document_historical
 2026-12-14,IYW,206.835519,100950000.0,20880045643.05,0.0,ishares_fund_document_historical
 2026-12-15,IYW,205.161431,100800000.0,20680272244.8,-30774214.65,ishares_fund_document_historical
+2026-12-16,IYW,210.388384,100700000.0,21186110268.8,-21038838.4,ishares_fund_document_historical
 2000-05-22,IYZ,56.81,150000.0,8521500.0,,ishares_fund_document_historical
 2000-05-23,IYZ,54.755154,150000.0,8213273.1,0.0,ishares_fund_document_historical
 2000-05-24,IYZ,55.849018,150000.0,8377352.7,0.0,ishares_fund_document_historical
@@ -125533,6 +125548,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,IYZ,41.081549,11850000.0,486816355.65,6162232.35,ishares_fund_document_historical
 2026-12-14,IYZ,41.264803,12000000.0,495177636.0,6189720.45,ishares_fund_document_historical
 2026-12-15,IYZ,40.974669,12100000.0,495793494.9,4097466.9,ishares_fund_document_historical
+2026-12-16,IYZ,41.666633,12200000.0,508332922.6,4166663.3,ishares_fund_document_historical
 2005-12-30,KBE,51.938957,950000.0,49342009.37,,ssga_navhist_xlsx
 2006-02-21,KBE,52.783027,150000.0,7917454.09,-42226421.6,ssga_navhist_xlsx
 2006-02-22,KBE,53.91928,650000.0,35047532.17,26959640.0,ssga_navhist_xlsx
@@ -158616,6 +158632,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,REM,16.138479,26900000.0,434125085.1,7262315.55,ishares_fund_document_historical
 2026-12-14,REM,16.280185,27250000.0,443635041.25,5698064.75,ishares_fund_document_historical
 2026-12-15,REM,15.096004,27050000.0,408346908.2,-3019200.8,ishares_fund_document_historical
+2026-12-16,REM,14.718293,26800000.0,394450252.4,-3679573.25,ishares_fund_document_historical
 2007-05-01,REZ,49.37,500000.0,24685000.0,,ishares_fund_document_historical
 2007-05-02,REZ,49.38,500000.0,24690000.0,0.0,ishares_fund_document_historical
 2007-05-03,REZ,49.49,500000.0,24745000.0,0.0,ishares_fund_document_historical
@@ -163555,6 +163572,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,REZ,95.03964,9150000.0,869612706.0,0.0,ishares_fund_document_historical
 2026-12-14,REZ,95.61139,9150000.0,874844218.5,0.0,ishares_fund_document_historical
 2026-12-15,REZ,94.373347,9150000.0,863516125.05,0.0,ishares_fund_document_historical
+2026-12-16,REZ,94.639015,9150000.0,865946987.25,0.0,ishares_fund_document_historical
 2011-07-06,SKYY,20.28,600141.0,12170863.0,,firsttrust_pricehistory_xlsx
 2011-07-07,SKYY,20.5,700069.0,14351407.0,2048512.94,firsttrust_pricehistory_xlsx
 2011-07-08,SKYY,20.39,1550303.0,31610671.0,17336271.55,firsttrust_pricehistory_xlsx
@@ -177876,6 +177894,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-11,SOXX,133.791516,280000000.0,37461624480.0,508407760.8,ishares_fund_document_historical
 2026-12-14,SOXX,129.296971,294450000.0,38071493110.95,1868341230.95,ishares_fund_document_historical
 2026-12-15,SOXX,128.379244,298000000.0,38257014712.0,455746316.2,ishares_fund_document_historical
+2026-12-16,SOXX,136.799998,297600000.0,40711679404.8,-54719999.2,ishares_fund_document_historical
 2011-09-28,XAR,50.0,100000.0,5000000.0,,ssga_navhist_xlsx
 2011-09-29,XAR,50.512829,100000.0,5051282.85,0.0,ssga_navhist_xlsx
 2011-09-30,XAR,49.508716,100000.0,4950871.55,0.0,ssga_navhist_xlsx
