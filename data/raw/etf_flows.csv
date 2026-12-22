@@ -3925,6 +3925,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,CARZ,81.34,449985.0,36601772.0,469.93,firsttrust_pricehistory_xlsx
 2026-12-16,CARZ,83.21,450000.0,37444537.0,1293.23,firsttrust_pricehistory_xlsx
 2026-12-17,CARZ,87.31,449993.0,39288885.0,-653.82,firsttrust_pricehistory_xlsx
+2026-12-18,CARZ,88.09,450003.0,39640789.0,909.49,firsttrust_pricehistory_xlsx
 2015-07-07,CIBR,19.78,99993.0,1977857.0,,firsttrust_pricehistory_xlsx
 2015-07-08,CIBR,19.57,100024.0,1957475.0,616.48,firsttrust_pricehistory_xlsx
 2015-07-09,CIBR,19.94,450001.0,8973024.0,6978540.02,firsttrust_pricehistory_xlsx
@@ -6806,6 +6807,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,CIBR,106.63,182894340.0,19502023448.0,-490017.99,firsttrust_pricehistory_xlsx
 2026-12-16,CIBR,108.41,183155619.0,19855900648.0,28325275.24,firsttrust_pricehistory_xlsx
 2026-12-17,CIBR,111.6,184756046.0,20618774725.0,178607652.62,firsttrust_pricehistory_xlsx
+2026-12-18,CIBR,116.2,190945356.0,22187850335.0,719197798.75,firsttrust_pricehistory_xlsx
 2015-08-18,CRAK,19.7471,100000.0,1974712.45,,vaneck_fundhistoprices_xlsx
 2015-08-19,CRAK,19.6019,100000.0,1960193.9,1.47,vaneck_fundhistoprices_xlsx
 2015-08-20,CRAK,19.2417,100000.0,1924167.22,-6.61,vaneck_fundhistoprices_xlsx
@@ -9690,6 +9692,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,CRAK,49.6301,4549999.0,225816887.48,-16129978.02,vaneck_fundhistoprices_xlsx
 2026-12-16,CRAK,49.7803,4550004.0,226500545.46,248.18,vaneck_fundhistoprices_xlsx
 2026-12-17,CRAK,51.3481,4549998.0,233633775.94,-265.2,vaneck_fundhistoprices_xlsx
+2026-12-18,CRAK,52.1669,4550001.0,237359450.66,135.98,vaneck_fundhistoprices_xlsx
 2006-10-11,EVX,7.9991,4500101.0,35996757.17,,vaneck_fundhistoprices_xlsx
 2006-10-12,EVX,8.1439,4500027.0,36647770.74,-601.04,vaneck_fundhistoprices_xlsx
 2006-10-13,EVX,8.2014,4499998.0,36906284.87,-237.43,vaneck_fundhistoprices_xlsx
@@ -14957,6 +14960,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,EVX,38.8279,2455000.0,95322499.97,88.91,vaneck_fundhistoprices_xlsx
 2026-12-16,EVX,39.0104,2455000.0,95770532.51,-4.99,vaneck_fundhistoprices_xlsx
 2026-12-17,EVX,39.3572,2454998.0,96621864.7,-61.81,vaneck_fundhistoprices_xlsx
+2026-12-18,EVX,39.6008,2455001.0,97220021.08,118.76,vaneck_fundhistoprices_xlsx
 2006-06-23,FDN,20.64,150025.0,3096506.0,,firsttrust_pricehistory_xlsx
 2006-06-26,FDN,20.78,150015.0,3117311.0,-198.43,firsttrust_pricehistory_xlsx
 2006-06-27,FDN,20.31,149995.0,3046395.0,-408.97,firsttrust_pricehistory_xlsx
@@ -20111,6 +20115,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,FDN,261.67,21500177.0,5625951345.0,18749.76,firsttrust_pricehistory_xlsx
 2026-12-16,FDN,265.51,21550397.0,5721845890.0,13333864.89,firsttrust_pricehistory_xlsx
 2026-12-17,FDN,274.64,21450152.0,5891069686.0,-27531328.01,firsttrust_pricehistory_xlsx
+2026-12-18,FDN,280.12,21600063.0,6050609693.0,41993175.22,firsttrust_pricehistory_xlsx
 2006-05-22,GDX,37.2224,1352502.0,50343359.01,,vaneck_fundhistoprices_xlsx
 2006-05-23,GDX,37.9934,1402501.0,53285770.62,1899632.8,vaneck_fundhistoprices_xlsx
 2006-05-24,GDX,36.4966,1402500.0,51186483.87,-23.68,vaneck_fundhistoprices_xlsx
@@ -25480,6 +25485,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,GDX,76.3897,316802480.0,24200446406.2,5978.14,vaneck_fundhistoprices_xlsx
 2026-12-16,GDX,75.8038,316602588.0,23999679287.26,-15152545.91,vaneck_fundhistoprices_xlsx
 2026-12-17,GDX,77.2851,317202402.0,24515019381.06,46356679.67,vaneck_fundhistoprices_xlsx
+2026-12-18,GDX,76.9396,318852504.0,24532384119.28,126958168.21,vaneck_fundhistoprices_xlsx
 2009-11-17,GRID,29.89,100008.0,2989243.0,,firsttrust_pricehistory_xlsx
 2009-11-18,GRID,30.03,200023.0,6006679.0,3003434.86,firsttrust_pricehistory_xlsx
 2009-11-19,GRID,29.33,249979.0,7331872.0,1465208.83,firsttrust_pricehistory_xlsx
@@ -29777,6 +29783,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,GRID,149.87,64651890.0,9689378742.0,-44934282.94,firsttrust_pricehistory_xlsx
 2026-12-16,GRID,151.84,64451730.0,9786350676.0,-30392289.14,firsttrust_pricehistory_xlsx
 2026-12-17,GRID,157.93,64049036.0,10115264333.0,-63597378.41,firsttrust_pricehistory_xlsx
+2026-12-18,GRID,159.18,63951161.0,10179745819.0,-15579809.61,firsttrust_pricehistory_xlsx
 2006-05-01,IAI,48.41,500000.0,24205000.0,,ishares_fund_document_historical
 2006-05-02,IAI,49.07,500000.0,24535000.0,0.0,ishares_fund_document_historical
 2006-05-03,IAI,48.93,500000.0,24465000.0,0.0,ishares_fund_document_historical
@@ -34969,6 +34976,8 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,IAI,163.604814,8250000.0,1349739715.5,0.0,ishares_fund_document_historical
 2026-12-16,IAI,164.906856,8250000.0,1360481562.0,0.0,ishares_fund_document_historical
 2026-12-17,IAI,168.730746,8250000.0,1392028654.5,0.0,ishares_fund_document_historical
+2026-12-18,IAI,170.505078,8250000.0,1406666893.5,0.0,ishares_fund_document_historical
+2026-12-21,IAI,171.49868,8250000.0,1414864110.0,0.0,ishares_fund_document_historical
 2001-02-05,IBB,33.221636,300000.0,9966490.8,,ishares_fund_document_historical
 2001-02-06,IBB,34.252504,300000.0,10275751.2,0.0,ishares_fund_document_historical
 2001-02-07,IBB,33.785369,300000.0,10135610.7,0.0,ishares_fund_document_historical
@@ -41475,6 +41484,8 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,IBB,214.99698,53750000.0,11556087675.0,53749245.0,ishares_fund_document_historical
 2026-12-16,IBB,217.897793,54200000.0,11810060380.6,98054006.85,ishares_fund_document_historical
 2026-12-17,IBB,221.840168,53250000.0,11812988946.0,-210748159.6,ishares_fund_document_historical
+2026-12-18,IBB,220.686131,54200000.0,11961188300.2,209651824.45,ishares_fund_document_historical
+2026-12-21,IBB,220.939972,53600000.0,11842382499.2,-132563983.2,ishares_fund_document_historical
 2008-06-24,ICLN,51.816699,100000.0,5181669.9,,ishares_fund_document_historical
 2008-06-25,ICLN,52.511965,100000.0,5251196.5,0.0,ishares_fund_document_historical
 2008-06-26,ICLN,50.830404,100000.0,5083040.4,0.0,ishares_fund_document_historical
@@ -46127,6 +46138,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,ICLN,14.521613,118100000.0,1715002495.3,0.0,ishares_fund_document_historical
 2026-12-17,ICLN,14.919944,118100000.0,1762045386.4,0.0,ishares_fund_document_historical
 2026-12-18,ICLN,14.893797,118100000.0,1758957425.7,0.0,ishares_fund_document_historical
+2026-12-21,ICLN,14.914141,118100000.0,1761360052.1,0.0,ishares_fund_document_historical
 2001-07-10,IGV,9.824,750000.0,7368000.0,,ishares_fund_document_historical
 2001-07-11,IGV,9.764,750000.0,7323000.0,0.0,ishares_fund_document_historical
 2001-07-12,IGV,10.52,750000.0,7890000.0,0.0,ishares_fund_document_historical
@@ -52739,6 +52751,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IGV,97.944701,123200000.0,12066787163.2,249758987.55,ishares_fund_document_historical
 2026-12-17,IGV,101.140008,123350000.0,12475619986.8,15171001.2,ishares_fund_document_historical
 2026-12-18,IGV,104.360076,123800000.0,12919777408.8,46962034.2,ishares_fund_document_historical
+2026-12-21,IGV,104.682221,124750000.0,13059107069.75,99448109.95,ishares_fund_document_historical
 2006-05-01,IHE,16.6,2100000.0,34860000.0,,ishares_fund_document_historical
 2006-05-02,IHE,16.566667,2100000.0,34790000.7,0.0,ishares_fund_document_historical
 2006-05-03,IHE,16.53,2100000.0,34713000.0,0.0,ishares_fund_document_historical
@@ -58097,6 +58110,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IHE,101.845454,16050000.0,1634619536.7,-5092272.7,ishares_fund_document_historical
 2026-12-17,IHE,102.502979,16050000.0,1645172812.95,0.0,ishares_fund_document_historical
 2026-12-18,IHE,102.546451,15900000.0,1630488570.9,-15381967.65,ishares_fund_document_historical
+2026-12-21,IHE,102.840131,15900000.0,1635158082.9,0.0,ishares_fund_document_historical
 2006-05-01,IHF,9.92,2500000.0,24800000.0,,ishares_fund_document_historical
 2006-05-02,IHF,9.932,2500000.0,24830000.0,0.0,ishares_fund_document_historical
 2006-05-03,IHF,9.622,2500000.0,24055000.0,0.0,ishares_fund_document_historical
@@ -63455,6 +63469,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IHF,54.292847,27700000.0,1503911861.9,10858569.4,ishares_fund_document_historical
 2026-12-17,IHF,55.358209,28150000.0,1558333583.35,24911194.05,ishares_fund_document_historical
 2026-12-18,IHF,55.648341,28150000.0,1566500799.15,0.0,ishares_fund_document_historical
+2026-12-21,IHF,56.087883,28100000.0,1576069512.3,-2804394.15,ishares_fund_document_historical
 2006-05-01,IHI,8.238333,3000000.0,24714999.0,,ishares_fund_document_historical
 2006-05-02,IHI,8.213333,3000000.0,24639999.0,0.0,ishares_fund_document_historical
 2006-05-03,IHI,8.153333,3000000.0,24459999.0,0.0,ishares_fund_document_historical
@@ -68648,6 +68663,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IHI,55.788525,73350000.0,4092088308.75,5578852.5,ishares_fund_document_historical
 2026-12-17,IHI,55.688597,73550000.0,4095896309.35,11137719.4,ishares_fund_document_historical
 2026-12-18,IHI,56.04394,73550000.0,4122031787.0,0.0,ishares_fund_document_historical
+2026-12-21,IHI,56.452935,73150000.0,4129532195.25,-22581174.0,ishares_fund_document_historical
 2006-05-01,ITA,8.43,900000.0,7587000.0,,ishares_fund_document_historical
 2006-05-02,ITA,8.506667,900000.0,7656000.3,0.0,ishares_fund_document_historical
 2006-05-03,ITA,8.506667,3000000.0,25520001.0,17864000.7,ishares_fund_document_historical
@@ -74032,6 +74048,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,ITA,70.131407,162450000.0,11392847067.15,10519711.05,ishares_fund_document_historical
 2026-12-17,ITA,71.464262,162550000.0,11616515788.1,7146426.2,ishares_fund_document_historical
 2026-12-18,ITA,73.142629,163600000.0,11966134104.4,76799760.45,ishares_fund_document_historical
+2026-12-21,ITA,74.706958,163850000.0,12240735068.3,18676739.5,ishares_fund_document_historical
 2006-05-01,ITB,49.5,500000.0,24750000.0,,ishares_fund_document_historical
 2006-05-02,ITB,48.82,500000.0,24410000.0,0.0,ishares_fund_document_historical
 2006-05-03,ITB,48.83,500000.0,24415000.0,0.0,ishares_fund_document_historical
@@ -79225,6 +79242,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,ITB,84.935816,23700000.0,2012978839.2,-42467908.0,ishares_fund_document_historical
 2026-12-17,ITB,84.990143,23750000.0,2018515896.25,4249507.15,ishares_fund_document_historical
 2026-12-18,ITB,84.290184,23800000.0,2006106379.2,4214509.2,ishares_fund_document_historical
+2026-12-21,ITB,83.263913,23600000.0,1965028346.8,-16652782.6,ishares_fund_document_historical
 2000-06-12,IYE,16.93,450000.0,7618500.0,,ishares_fund_document_historical
 2000-06-13,IYE,16.946667,450000.0,7626000.15,0.0,ishares_fund_document_historical
 2000-06-14,IYE,17.03,450000.0,7663500.0,0.0,ishares_fund_document_historical
@@ -85955,6 +85973,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYE,59.946465,25900000.0,1552613443.5,-8991969.75,ishares_fund_document_historical
 2026-12-17,IYE,61.489124,25900000.0,1592568311.6,0.0,ishares_fund_document_historical
 2026-12-18,IYE,62.874343,25750000.0,1619014332.25,-9431151.45,ishares_fund_document_historical
+2026-12-21,IYE,63.752614,25650000.0,1635254549.1,-6375261.4,ishares_fund_document_historical
 2000-06-12,IYH,11.906,750000.0,8929500.0,,ishares_fund_document_historical
 2000-06-13,IYH,12.268,750000.0,9201000.0,0.0,ishares_fund_document_historical
 2000-06-14,IYH,12.438,750000.0,9328500.0,0.0,ishares_fund_document_historical
@@ -92848,6 +92867,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYH,74.156438,64350000.0,4771966785.3,0.0,ishares_fund_document_historical
 2026-12-17,IYH,74.708517,64300000.0,4803757643.1,-3735425.85,ishares_fund_document_historical
 2026-12-18,IYH,74.737479,63450000.0,4742093042.55,-63526857.15,ishares_fund_document_historical
+2026-12-21,IYH,75.073116,64250000.0,4823447703.0,60058492.8,ishares_fund_document_historical
 2000-06-12,IYJ,29.054,300000.0,8716200.0,,ishares_fund_document_historical
 2000-06-13,IYJ,29.49511,300000.0,8848533.0,0.0,ishares_fund_document_historical
 2000-06-14,IYJ,29.376115,300000.0,8812834.5,0.0,ishares_fund_document_historical
@@ -99519,6 +99539,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYJ,151.856213,12350000.0,1875424230.55,0.0,ishares_fund_document_historical
 2026-12-17,IYJ,154.716838,12250000.0,1895281265.5,-15471683.8,ishares_fund_document_historical
 2026-12-18,IYJ,156.837031,12250000.0,1921253629.75,0.0,ishares_fund_document_historical
+2026-12-21,IYJ,157.938328,12250000.0,1934744518.0,0.0,ishares_fund_document_historical
 2000-06-12,IYR,34.485,300000.0,10345500.0,,ishares_fund_document_historical
 2000-06-13,IYR,34.621441,300000.0,10386432.3,0.0,ishares_fund_document_historical
 2000-06-14,IYR,35.241088,300000.0,10572326.4,0.0,ishares_fund_document_historical
@@ -106190,6 +106211,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYR,99.612241,43750000.0,4358035543.75,49806120.5,ishares_fund_document_historical
 2026-12-17,IYR,100.641964,42700000.0,4297411862.8,-105674062.2,ishares_fund_document_historical
 2026-12-18,IYR,100.736197,42200000.0,4251067513.4,-50368098.5,ishares_fund_document_historical
+2026-12-21,IYR,101.107943,42550000.0,4302142974.65,35387780.05,ishares_fund_document_historical
 2003-10-06,IYT,12.555,1600000.0,20088000.0,,ishares_fund_document_historical
 2003-10-07,IYT,12.5675,1600000.0,20108000.0,0.0,ishares_fund_document_historical
 2003-10-08,IYT,12.53,1600000.0,20048000.0,0.0,ishares_fund_document_historical
@@ -112218,6 +112240,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYT,76.332349,24300000.0,1854876080.7,-11449852.35,ishares_fund_document_historical
 2026-12-17,IYT,77.535416,24300000.0,1884110608.8,0.0,ishares_fund_document_historical
 2026-12-18,IYT,78.412583,24800000.0,1944632058.4,39206291.5,ishares_fund_document_historical
+2026-12-21,IYT,78.806037,24750000.0,1950449415.75,-3940301.85,ishares_fund_document_historical
 2000-05-15,IYW,29.14125,600000.0,17484750.0,,ishares_fund_document_historical
 2000-05-16,IYW,30.047435,600000.0,18028461.0,0.0,ishares_fund_document_historical
 2000-05-17,IYW,29.507502,600000.0,17704501.2,0.0,ishares_fund_document_historical
@@ -118908,6 +118931,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYW,210.388384,100700000.0,21186110268.8,-21038838.4,ishares_fund_document_historical
 2026-12-17,IYW,221.290481,100700000.0,22283951436.7,0.0,ishares_fund_document_historical
 2026-12-18,IYW,225.389504,100800000.0,22719262003.2,22538950.4,ishares_fund_document_historical
+2026-12-21,IYW,226.75606,100700000.0,22834335242.0,-22675606.0,ishares_fund_document_historical
 2000-05-22,IYZ,56.81,150000.0,8521500.0,,ishares_fund_document_historical
 2000-05-23,IYZ,54.755154,150000.0,8213273.1,0.0,ishares_fund_document_historical
 2000-05-24,IYZ,55.849018,150000.0,8377352.7,0.0,ishares_fund_document_historical
@@ -125593,6 +125617,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,IYZ,41.666633,12200000.0,508332922.6,4166663.3,ishares_fund_document_historical
 2026-12-17,IYZ,43.354941,12250000.0,531098027.25,2167747.05,ishares_fund_document_historical
 2026-12-18,IYZ,44.451686,14150000.0,628991356.9,84458203.4,ishares_fund_document_historical
+2026-12-21,IYZ,44.626314,13200000.0,589067344.8,-42394998.3,ishares_fund_document_historical
 2005-12-30,KBE,51.938957,950000.0,49342009.37,,ssga_navhist_xlsx
 2006-02-21,KBE,52.783027,150000.0,7917454.09,-42226421.6,ssga_navhist_xlsx
 2006-02-22,KBE,53.91928,650000.0,35047532.17,26959640.0,ssga_navhist_xlsx
@@ -130837,6 +130862,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,KBE,55.771883,20952118.0,1168539069.01,2788594.15,ssga_navhist_xlsx
 2026-12-16,KBE,56.129704,20202118.0,1133938911.46,-42097278.0,ssga_navhist_xlsx
 2026-12-17,KBE,56.908931,20602118.0,1172444514.46,22763572.4,ssga_navhist_xlsx
+2026-12-18,KBE,57.030936,23402118.0,1334644697.14,159686620.8,ssga_navhist_xlsx
 2005-12-30,KIE,52.490855,1200000.0,62989025.76,,ssga_navhist_xlsx
 2006-02-21,KIE,51.931732,1200000.0,62318078.35,0.0,ssga_navhist_xlsx
 2006-02-22,KIE,52.815113,1200000.0,63378135.46,0.0,ssga_navhist_xlsx
@@ -136081,6 +136107,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,KIE,59.512721,9150000.0,544541395.65,-8926908.15,ssga_navhist_xlsx
 2026-12-16,KIE,59.558582,8950000.0,533049311.36,-11911716.4,ssga_navhist_xlsx
 2026-12-17,KIE,60.291582,9050000.0,545638818.38,6029158.2,ssga_navhist_xlsx
+2026-12-18,KIE,60.747932,8400000.0,510282631.57,-39486155.8,ssga_navhist_xlsx
 2006-06-20,KRE,47.866848,500000.0,23933423.79,,ssga_navhist_xlsx
 2006-06-21,KRE,48.234408,500000.0,24117203.79,0.0,ssga_navhist_xlsx
 2006-06-22,KRE,47.910447,500000.0,23955223.53,0.0,ssga_navhist_xlsx
@@ -141241,6 +141268,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,KRE,60.204368,51102585.0,3076598850.33,307042276.8,ssga_navhist_xlsx
 2026-12-16,KRE,60.531033,65302585.0,3952832958.11,859540668.6,ssga_navhist_xlsx
 2026-12-17,KRE,61.256569,74652585.0,4572961210.75,572748920.15,ssga_navhist_xlsx
+2026-12-18,KRE,61.214066,75802585.0,4640184405.18,70396175.9,ssga_navhist_xlsx
 2007-08-13,NLR,120.5406,116667.0,14063082.23,,vaneck_fundhistoprices_xlsx
 2007-08-14,NLR,117.5825,116667.0,13717953.64,-16.62,vaneck_fundhistoprices_xlsx
 2007-08-15,NLR,112.5498,116667.0,13130805.02,-0.49,vaneck_fundhistoprices_xlsx
@@ -146143,6 +146171,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,NLR,78.801,29866646.0,2353521576.96,-21668554.67,vaneck_fundhistoprices_xlsx
 2026-12-16,NLR,79.3738,29866638.0,2370628516.94,-674.89,vaneck_fundhistoprices_xlsx
 2026-12-17,NLR,82.3238,29641625.0,2440211198.79,-18523898.97,vaneck_fundhistoprices_xlsx
+2026-12-18,NLR,84.4678,29641639.0,2503763997.81,1155.26,vaneck_fundhistoprices_xlsx
 2011-12-20,OIH,761.1589,1530543.0,1164986531.0,,vaneck_fundhistoprices_xlsx
 2011-12-21,OIH,764.8324,1530543.0,1170609005.72,24.5,vaneck_fundhistoprices_xlsx
 2011-12-22,OIH,770.8987,1470543.0,1133639819.32,-46253920.43,vaneck_fundhistoprices_xlsx
@@ -149946,6 +149975,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,OIH,319.8936,4350543.0,1391710971.64,-15994511.84,vaneck_fundhistoprices_xlsx
 2026-12-16,OIH,325.6672,4350543.0,1416829155.3,-113.38,vaneck_fundhistoprices_xlsx
 2026-12-17,OIH,337.4977,4400543.0,1485173265.66,16875011.47,vaneck_fundhistoprices_xlsx
+2026-12-18,OIH,348.2622,4350542.0,1515129497.63,-17413417.12,vaneck_fundhistoprices_xlsx
 2011-12-20,PPH,35.9581,10738142.0,386123193.66,,vaneck_fundhistoprices_xlsx
 2011-12-21,PPH,36.0817,10738147.0,387450588.38,160.34,vaneck_fundhistoprices_xlsx
 2011-12-22,PPH,36.1936,10738148.0,388652244.2,57.2,vaneck_fundhistoprices_xlsx
@@ -153749,6 +153779,8 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,PPH,115.8624,7238135.0,838627695.3,-46345389.21,vaneck_fundhistoprices_xlsx
 2026-12-16,PPH,114.4731,7488138.0,857190368.08,28618613.77,vaneck_fundhistoprices_xlsx
 2026-12-17,PPH,115.1804,7788139.0,897040969.58,34554241.51,vaneck_fundhistoprices_xlsx
+2026-12-18,PPH,114.7616,7638137.0,876564838.23,-17214458.72,vaneck_fundhistoprices_xlsx
+2026-12-21,PPH,115.0307,7538141.0,867117599.39,-11502661.54,vaneck_fundhistoprices_xlsx
 2007-05-01,REM,199.56,125000.0,24945000.0,,ishares_fund_document_historical
 2007-05-02,REM,200.36,125000.0,25045000.0,0.0,ishares_fund_document_historical
 2007-05-03,REM,200.52,125000.0,25065000.0,0.0,ishares_fund_document_historical
@@ -158690,6 +158722,8 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,REM,15.096004,27050000.0,408346908.2,-3019200.8,ishares_fund_document_historical
 2026-12-16,REM,14.718293,26800000.0,394450252.4,-3679573.25,ishares_fund_document_historical
 2026-12-17,REM,15.230308,26250000.0,399795585.0,-8376669.4,ishares_fund_document_historical
+2026-12-18,REM,15.340507,26150000.0,401154258.05,-1534050.7,ishares_fund_document_historical
+2026-12-21,REM,15.782837,25800000.0,407197194.6,-5523992.95,ishares_fund_document_historical
 2007-05-01,REZ,49.37,500000.0,24685000.0,,ishares_fund_document_historical
 2007-05-02,REZ,49.38,500000.0,24690000.0,0.0,ishares_fund_document_historical
 2007-05-03,REZ,49.49,500000.0,24745000.0,0.0,ishares_fund_document_historical
@@ -163632,6 +163666,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,REZ,94.639015,9150000.0,865946987.25,0.0,ishares_fund_document_historical
 2026-12-17,REZ,95.09724,9150000.0,870139746.0,0.0,ishares_fund_document_historical
 2026-12-18,REZ,94.995493,9150000.0,869208760.95,0.0,ishares_fund_document_historical
+2026-12-21,REZ,95.447259,9150000.0,873342419.85,0.0,ishares_fund_document_historical
 2011-07-06,SKYY,20.28,600141.0,12170863.0,,firsttrust_pricehistory_xlsx
 2011-07-07,SKYY,20.5,700069.0,14351407.0,2048512.94,firsttrust_pricehistory_xlsx
 2011-07-08,SKYY,20.39,1550303.0,31610671.0,17336271.55,firsttrust_pricehistory_xlsx
@@ -167519,6 +167554,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,SKYY,146.64,20099322.0,2947364600.0,-7365979.57,firsttrust_pricehistory_xlsx
 2026-12-16,SKYY,150.47,20100228.0,3024481355.0,136351.17,firsttrust_pricehistory_xlsx
 2026-12-17,SKYY,155.02,20500245.0,3177947908.0,62010514.15,firsttrust_pricehistory_xlsx
+2026-12-18,SKYY,159.97,20550442.0,3287454167.0,8030048.55,firsttrust_pricehistory_xlsx
 2011-12-20,SMH,14.9765,28641862.0,428954848.74,,vaneck_fundhistoprices_xlsx
 2011-12-21,SMH,14.8229,28641917.0,424556276.07,817.36,vaneck_fundhistoprices_xlsx
 2011-12-22,SMH,15.2272,28641870.0,436135479.56,-723.68,vaneck_fundhistoprices_xlsx
@@ -171322,6 +171358,8 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,SMH,409.5323,131141857.0,53706826423.28,655249514.0,vaneck_fundhistoprices_xlsx
 2026-12-16,SMH,432.1846,132091872.0,57088072880.28,410581764.16,vaneck_fundhistoprices_xlsx
 2026-12-17,SMH,468.0267,131941886.0,61752325485.58,-70197481.5,vaneck_fundhistoprices_xlsx
+2026-12-18,SMH,470.064,131791886.0,61950621101.09,-70509588.79,vaneck_fundhistoprices_xlsx
+2026-12-21,SMH,465.8334,131091873.0,61066972763.42,-326089584.75,vaneck_fundhistoprices_xlsx
 2001-07-10,SOXX,7.294444,1350000.0,9847499.4,,ishares_fund_document_historical
 2001-07-11,SOXX,7.434444,1350000.0,10036499.4,0.0,ishares_fund_document_historical
 2001-07-12,SOXX,8.108889,1350000.0,10947000.15,0.0,ishares_fund_document_historical
@@ -177960,6 +177998,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-16,SOXX,136.799998,297600000.0,40711679404.8,-54719999.2,ishares_fund_document_historical
 2026-12-17,SOXX,148.72857,303350000.0,45116811709.5,855189277.5,ishares_fund_document_historical
 2026-12-18,SOXX,148.53929,302600000.0,44947989154.0,-111404467.5,ishares_fund_document_historical
+2026-12-21,SOXX,147.494601,299700000.0,44204131919.7,-427734342.9,ishares_fund_document_historical
 2011-09-28,XAR,50.0,100000.0,5000000.0,,ssga_navhist_xlsx
 2011-09-29,XAR,50.512829,100000.0,5051282.85,0.0,ssga_navhist_xlsx
 2011-09-30,XAR,49.508716,100000.0,4950871.55,0.0,ssga_navhist_xlsx
@@ -181791,6 +181830,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XAR,226.975853,22025000.0,4999143158.23,5674396.32,ssga_navhist_xlsx
 2026-12-16,XAR,224.338444,22025000.0,4941054237.34,0.0,ssga_navhist_xlsx
 2026-12-17,XAR,229.568801,22025000.0,5056252852.11,0.0,ssga_navhist_xlsx
+2026-12-18,XAR,235.8806,22025000.0,5195270225.78,0.0,ssga_navhist_xlsx
 2006-02-21,XBI,51.024366,600000.0,30614619.49,,ssga_navhist_xlsx
 2006-02-22,XBI,51.925113,600000.0,31155067.71,0.0,ssga_navhist_xlsx
 2006-02-23,XBI,52.087173,600000.0,31252303.94,0.0,ssga_navhist_xlsx
@@ -187034,6 +187074,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XBI,155.008394,64975000.0,10071670417.06,54252937.9,ssga_navhist_xlsx
 2026-12-16,XBI,156.618647,65725000.0,10293760592.09,117463985.25,ssga_navhist_xlsx
 2026-12-17,XBI,160.485198,65350000.0,10487707671.27,-60181949.25,ssga_navhist_xlsx
+2026-12-18,XBI,158.367461,65150000.0,10317640064.94,-31673492.2,ssga_navhist_xlsx
 2006-06-20,XES,27.405429,500000.0,13702714.28,,ssga_navhist_xlsx
 2006-06-21,XES,28.323242,500000.0,14161620.98,0.0,ssga_navhist_xlsx
 2006-06-22,XES,28.306432,500000.0,14153215.78,0.0,ssga_navhist_xlsx
@@ -192194,6 +192235,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XES,87.8876,2715000.0,238614833.94,17577520.0,ssga_navhist_xlsx
 2026-12-16,XES,90.187205,2715000.0,244858262.07,0.0,ssga_navhist_xlsx
 2026-12-17,XES,93.687405,2715000.0,254361304.86,0.0,ssga_navhist_xlsx
+2026-12-18,XES,96.844717,2715000.0,262933405.55,0.0,ssga_navhist_xlsx
 2006-02-21,XHB,45.072841,1850000.0,83384756.31,,ssga_navhist_xlsx
 2006-02-22,XHB,45.885758,1850000.0,84888651.86,0.0,ssga_navhist_xlsx
 2006-02-23,XHB,45.552923,1850000.0,84272907.51,0.0,ssga_navhist_xlsx
@@ -197437,6 +197479,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XHB,95.807891,16100016.0,1542508585.51,4790394.55,ssga_navhist_xlsx
 2026-12-16,XHB,95.476975,16150016.0,1541954671.9,4773848.75,ssga_navhist_xlsx
 2026-12-17,XHB,96.010567,16400016.0,1574574829.75,24002641.75,ssga_navhist_xlsx
+2026-12-18,XHB,95.887858,16550016.0,1586945576.35,14383178.7,ssga_navhist_xlsx
 2006-05-31,XLB,32.200898,28011537.0,901996634.54,,ssga_navhist_xlsx
 2006-06-01,XLB,32.552975,28011537.0,911858876.99,0.0,ssga_navhist_xlsx
 2006-06-02,XLB,32.81406,28011537.0,919172251.93,0.0,ssga_navhist_xlsx
@@ -202611,6 +202654,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLB,48.008267,156347450.0,7505970142.93,-50408680.35,ssga_navhist_xlsx
 2026-12-16,XLB,47.942955,155597450.0,7459801511.7,-35957216.25,ssga_navhist_xlsx
 2026-12-17,XLB,48.460703,156947450.0,7605783787.49,65421949.05,ssga_navhist_xlsx
+2026-12-18,XLB,48.970872,156497450.0,7663816573.74,-22036892.4,ssga_navhist_xlsx
 2018-06-19,XLC,49.956098,500000.0,24978048.78,,ssga_navhist_xlsx
 2018-06-20,XLC,50.57087,500000.0,25285434.79,0.0,ssga_navhist_xlsx
 2018-06-21,XLC,50.235736,500000.0,25117867.79,0.0,ssga_navhist_xlsx
@@ -204748,6 +204792,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLC,107.981469,202750000.0,21893242863.13,-26995367.25,ssga_navhist_xlsx
 2026-12-16,XLC,108.810701,202800000.0,22066810257.84,5440535.05,ssga_navhist_xlsx
 2026-12-17,XLC,111.119752,202650000.0,22518417837.77,-16667962.8,ssga_navhist_xlsx
+2026-12-18,XLC,113.981608,204000000.0,23252248086.64,153875170.8,ssga_navhist_xlsx
 2006-05-31,XLE,55.434458,81707571.0,4529414920.85,,ssga_navhist_xlsx
 2006-06-01,XLE,55.717772,77357571.0,4310191510.97,-242372308.2,ssga_navhist_xlsx
 2006-06-02,XLE,56.498484,75157571.0,4246288845.64,-124296664.8,ssga_navhist_xlsx
@@ -209922,6 +209967,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLE,56.933115,628098400.0,35759598522.02,-145179443.25,ssga_navhist_xlsx
 2026-12-16,XLE,57.225389,620698400.0,35519707693.16,-423467878.6,ssga_navhist_xlsx
 2026-12-17,XLE,58.706429,620598400.0,36433116164.36,-5870642.9,ssga_navhist_xlsx
+2026-12-18,XLE,60.079081,620248400.0,37263953741.78,-21027678.35,ssga_navhist_xlsx
 2006-05-31,XLF,32.678825,68113274.0,2225861792.98,,ssga_navhist_xlsx
 2006-06-01,XLF,33.095869,67163274.0,2222826920.71,-31441075.55,ssga_navhist_xlsx
 2006-06-02,XLF,33.225624,66613274.0,2213267591.12,-18274093.2,ssga_navhist_xlsx
@@ -215096,6 +215142,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLF,52.811582,909845427.0,48050376457.82,-330072387.5,ssga_navhist_xlsx
 2026-12-16,XLF,53.170848,913295427.0,48560692600.39,183439425.6,ssga_navhist_xlsx
 2026-12-17,XLF,54.225416,910245427.0,49358436554.58,-165387518.8,ssga_navhist_xlsx
+2026-12-18,XLF,54.891743,906945427.0,49783815097.24,-181142751.9,ssga_navhist_xlsx
 2006-05-31,XLI,33.962259,31507053.0,1070050688.94,,ssga_navhist_xlsx
 2006-06-01,XLI,34.308765,31507053.0,1080968064.86,0.0,ssga_navhist_xlsx
 2006-06-02,XLI,34.305468,31507053.0,1080864202.51,0.0,ssga_navhist_xlsx
@@ -220270,6 +220317,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLI,159.177742,179826000.0,28624296544.86,-87547758.1,ssga_navhist_xlsx
 2026-12-16,XLI,160.163374,179826000.0,28801538890.39,0.0,ssga_navhist_xlsx
 2026-12-17,XLI,163.600922,178976000.0,29280638626.97,-139060783.7,ssga_navhist_xlsx
+2026-12-18,XLI,165.925451,179626000.0,29804525034.36,107851543.15,ssga_navhist_xlsx
 2006-05-31,XLK,20.432066,73403546.0,1499786112.17,,ssga_navhist_xlsx
 2006-06-01,XLK,20.797397,73403546.0,1526602696.64,0.0,ssga_navhist_xlsx
 2006-06-02,XLK,20.730841,73403546.0,1521717235.68,0.0,ssga_navhist_xlsx
@@ -225444,6 +225492,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLK,151.97428,685061794.0,104111773086.43,83585854.0,ssga_navhist_xlsx
 2026-12-16,XLK,156.626428,683861794.0,107110829965.74,-187951713.6,ssga_navhist_xlsx
 2026-12-17,XLK,165.41527,683411794.0,113046746324.65,-74436871.5,ssga_navhist_xlsx
+2026-12-18,XLK,168.18821,684111794.0,115059538240.76,117731747.0,ssga_navhist_xlsx
 2006-05-31,XLP,23.877241,46954018.0,1121132383.94,,ssga_navhist_xlsx
 2006-06-01,XLP,24.009448,46954018.0,1127340062.35,0.0,ssga_navhist_xlsx
 2006-06-02,XLP,23.968431,46954018.0,1125414139.44,0.0,ssga_navhist_xlsx
@@ -230618,6 +230667,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLP,87.927087,172221809.0,15142961963.76,-92323441.35,ssga_navhist_xlsx
 2026-12-16,XLP,87.71627,170971809.0,14997009441.24,-109645337.5,ssga_navhist_xlsx
 2026-12-17,XLP,88.015581,169971809.0,14960167455.38,-88015581.0,ssga_navhist_xlsx
+2026-12-18,XLP,89.107936,169921809.0,15141381649.92,-4455396.8,ssga_navhist_xlsx
 2015-10-07,XLRE,30.0,100000.0,3000000.0,,ssga_navhist_xlsx
 2015-10-08,XLRE,30.256859,100000.0,3025685.88,0.0,ssga_navhist_xlsx
 2015-10-09,XLRE,30.185161,100000.0,3018516.09,0.0,ssga_navhist_xlsx
@@ -233434,6 +233484,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLRE,43.51259,197450000.0,8591560859.79,332871313.5,ssga_navhist_xlsx
 2026-12-16,XLRE,43.756139,190050000.0,8315854226.92,-323795428.6,ssga_navhist_xlsx
 2026-12-17,XLRE,44.213949,190150000.0,8407282393.92,4421394.9,ssga_navhist_xlsx
+2026-12-18,XLRE,44.28544,189900000.0,8409804987.21,-11071360.0,ssga_navhist_xlsx
 2006-05-31,XLU,31.802683,69633629.0,2214536244.96,,ssga_navhist_xlsx
 2006-06-01,XLU,32.165967,69983629.0,2251091086.2,11258088.45,ssga_navhist_xlsx
 2006-06-02,XLU,32.522312,69283629.0,2253263791.32,-22765618.4,ssga_navhist_xlsx
@@ -238608,6 +238659,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLU,41.887218,532148320.0,22290212633.35,12566165.4,ssga_navhist_xlsx
 2026-12-16,XLU,41.968278,531248320.0,22295577240.09,-37771450.2,ssga_navhist_xlsx
 2026-12-17,XLU,42.706032,529948320.0,22631990043.08,-55517841.6,ssga_navhist_xlsx
+2026-12-18,XLU,42.96967,525998320.0,22601974293.71,-169730196.5,ssga_navhist_xlsx
 2006-05-31,XLV,30.34036,55953600.0,1697652367.08,,ssga_navhist_xlsx
 2006-06-01,XLV,30.773828,55503600.0,1708058261.47,-13848222.6,ssga_navhist_xlsx
 2006-06-02,XLV,30.874775,55503600.0,1713661168.06,0.0,ssga_navhist_xlsx
@@ -243782,6 +243834,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLV,175.862725,256115324.0,45041138914.21,0.0,ssga_navhist_xlsx
 2026-12-16,XLV,176.513354,256715324.0,45313682895.49,105908012.4,ssga_navhist_xlsx
 2026-12-17,XLV,177.761252,256165324.0,45536268641.72,-97768688.6,ssga_navhist_xlsx
+2026-12-18,XLV,178.010697,256765324.0,45706974250.93,106806418.2,ssga_navhist_xlsx
 2006-05-31,XLY,33.53929,14401125.0,483003502.63,,ssga_navhist_xlsx
 2006-06-01,XLY,34.078502,13951125.0,475433443.83,-15335325.9,ssga_navhist_xlsx
 2006-06-02,XLY,33.936815,13951125.0,473456748.92,0.0,ssga_navhist_xlsx
@@ -248956,6 +249009,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XLY,113.630149,190256504.0,21618874888.08,-153400701.15,ssga_navhist_xlsx
 2026-12-16,XLY,113.372589,189656504.0,21501848817.29,-68023553.4,ssga_navhist_xlsx
 2026-12-17,XLY,115.342927,189056504.0,21806330588.66,-69205756.2,ssga_navhist_xlsx
+2026-12-18,XLY,117.62935,190306504.0,22385630278.97,147036687.5,ssga_navhist_xlsx
 2006-06-20,XME,43.333074,500000.0,21666536.75,,ssga_navhist_xlsx
 2006-06-21,XME,45.333339,500000.0,22666669.39,0.0,ssga_navhist_xlsx
 2006-06-22,XME,45.093152,500000.0,22546576.24,0.0,ssga_navhist_xlsx
@@ -254116,6 +254170,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XME,81.358171,36450230.0,2965524032.66,-4067908.55,ssga_navhist_xlsx
 2026-12-16,XME,81.431745,36550230.0,2976348994.93,8143174.5,ssga_navhist_xlsx
 2026-12-17,XME,83.691743,36650230.0,3067321640.16,8369174.3,ssga_navhist_xlsx
+2026-12-18,XME,86.442425,37250230.0,3220000220.9,51865455.0,ssga_navhist_xlsx
 2006-06-20,XOP,33.504674,500000.0,16752337.04,,ssga_navhist_xlsx
 2006-06-21,XOP,34.345036,500000.0,17172517.8,0.0,ssga_navhist_xlsx
 2006-06-22,XOP,34.582877,500000.0,17291438.33,0.0,ssga_navhist_xlsx
@@ -259276,6 +259331,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XOP,152.063779,21300000.0,3238958495.23,0.0,ssga_navhist_xlsx
 2026-12-16,XOP,152.772207,20700000.0,3162384678.62,-91663324.2,ssga_navhist_xlsx
 2026-12-17,XOP,156.7582,20700000.0,3244894746.2,0.0,ssga_navhist_xlsx
+2026-12-18,XOP,160.089625,20450000.0,3273832828.6,-40022406.25,ssga_navhist_xlsx
 2006-06-20,XPH,31.42839,500000.0,15714195.17,,ssga_navhist_xlsx
 2006-06-21,XPH,31.490897,500000.0,15745448.49,0.0,ssga_navhist_xlsx
 2006-06-22,XPH,31.246675,500000.0,15623337.51,0.0,ssga_navhist_xlsx
@@ -264436,6 +264492,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XPH,67.861188,8450270.0,573445361.17,0.0,ssga_navhist_xlsx
 2026-12-16,XPH,67.686666,8450270.0,571970607.26,0.0,ssga_navhist_xlsx
 2026-12-17,XPH,69.179384,8450270.0,584584476.64,0.0,ssga_navhist_xlsx
+2026-12-18,XPH,69.08302,8500270.0,587224324.46,3454151.0,ssga_navhist_xlsx
 2006-06-20,XRT,36.749787,500000.0,18374893.42,,ssga_navhist_xlsx
 2006-06-21,XRT,37.281299,500000.0,18640649.42,0.0,ssga_navhist_xlsx
 2006-06-22,XRT,37.149469,500000.0,18574734.42,0.0,ssga_navhist_xlsx
@@ -269596,3 +269653,4 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-15,XRT,83.128007,10100226.0,839611659.43,4156400.35,ssga_navhist_xlsx
 2026-12-16,XRT,83.786717,10050226.0,842075439.24,-4189335.85,ssga_navhist_xlsx
 2026-12-17,XRT,84.816793,8800226.0,746406948.29,-106020991.25,ssga_navhist_xlsx
+2026-12-18,XRT,85.975404,8950226.0,769499292.5,12896310.6,ssga_navhist_xlsx

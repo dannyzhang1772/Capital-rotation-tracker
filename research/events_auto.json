@@ -1559,6 +1559,1542 @@
    "auto": true,
    "added": "2026-11-11",
    "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-defense-2026-12-20-0",
+   "date": "2026-12-20",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "defense"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "policy",
+   "title": "Senate stalls $1.15 trillion defense policy bill",
+   "summary": "The Senate stalled the $1.15 trillion defense policy bill, which clouds the outlook for Pentagon spending heading into 2027. The delay adds authorization and timing uncertainty for US primes and government-services contractors. It came in a week when defense stocks were already under selling pressure.",
+   "evidence": "$1.15T defense policy bill stalled in the Senate",
+   "sources": [
+    {
+     "title": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending (PPA) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVpLbDdGcTRfd3lJdEplVkpHazRrVV9vZlBWNHdDUS1CZnlKejhjSGwxUFBqcW5JMzY0SzVVUXJUdFlnRC1IbDZsUU1nXzd2YUxHWlBXSmNzN2ZkNE1BWkg4VW9Nb1YzRm1vLUZMUHpmcTdraEZ2c2xFa0Z5dzYxNEs4SVBUMVRiOGdaZ2hKZm55MXhfOGFmY0RUaU1OUzk5aXNyNTNXdEs4ZF8tVldiWWxEb2lJdGM?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-defense-2026-12-15-1",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "defense"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "geopolitical",
+   "title": "RTX wins NATO and German Patriot awards as Europe scales air defense",
+   "summary": "An RTX joint venture won a $2.67B NATO deal to expand European Patriot production. RTX also landed its first overseas MAPS customer. Raytheon followed on Dec 17 with a $1.9B Patriot contract for Germany, and on Dec 21 RTX won a $692M Army NASAMS award.",
+   "evidence": "RTX joint venture wins $2.67B NATO deal; Raytheon wins $1.9B Patriot contract for Germany",
+   "sources": [
+    {
+     "title": "RTX Joint Venture Wins $2.67B NATO Deal To Boost Europe’s Patriot Production - Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcFo1MlY2dE1PYzVWRFdNaEtEaWE5bVVUVEpuUDRQejlYSVpMT0NuSmUyOGd1RFZsdVFzR1d6RXJJRTFLT0R4UDBkOXUtTjBYdm00RThXcnpwOW5lNXFSN0ZLUnVvaDhPVnZVZlVTU2VQaWhWb0tLcERjNGhnR3l2X2JjYjNJaVRCV2hwRElqQlFvelZlTDlfUVB3MDBNQm9UeHIwRmVKTXJKSEJfSGVhczhoWDktUGF1SGlxaDdub0VxeHFZd1ZNeHppNTAyX1hpejM4Nkln?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-commercial_aerospace-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "commercial_aerospace"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "GE changes 777X engine seal fix; Boeing 777X slips past 2027",
+   "summary": "GE Aerospace altered its fix for a GE9X engine seal issue on the 777X, and Boeing shares fell 5%. Later reports said the 777X delay pushes first delivery past 2027, extending Boeing's widebody cash drag and deferring revenue for engine and structures suppliers.",
+   "evidence": "Boeing shares fall 5% after GE changes 777X engine seal fix",
+   "sources": [
+    {
+     "title": "Boeing shares fall 5% after GE changes 777X engine seal fix - qz.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3VQREVlN19sLXZFUnpwdWNWWm5nZGtUNU9PZkZsQkJOSldnUFlnREtoTUV5ZVRZVm1uQTNkYlAtRVZJYXJqUEhLS1NDU3J6UUJhOEQ0N1U2QUh1b1FLaWxYOEtfbWtJcW1IQzFCNkJhMFZRVUt6dW9qLXd6T3FSRQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-commercial_aerospace-2026-12-16-1",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "commercial_aerospace"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "HEICO posts record Q4 but stock slips on aftermarket-peak worries",
+   "summary": "HEICO reported record fiscal Q4 results, but shares slipped as investors questioned whether aerospace aftermarket growth is peaking. That debate matters for aftermarket-heavy names such as TDG, HEI and GE.",
+   "evidence": "HEICO Stock Slips After Record Results",
+   "sources": [
+    {
+     "title": "Is the Aerospace Aftermarket Peaking? HEICO Stock Slips After Record Results - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcG5SWkZFLVZpSXpJcjVTUHIxcTRqYnRIWjRnM0ZsWFAzMFBzVjAtVUxhSEZvRWR0dXdSVWZweThjUHRtMllvR3U1bDl2TE80V1VEaVFWZ1JkaGk1UnNBdFFEWWRuQlRCUnZla3EwQzc0RGpRejROSW0wX2p3ZWF5S1Jfd1Iwd09mTXBPV0Z2N3ZTXzRFSFlrS0JYTFRMclN6UFZXT1FsZlFjYjA3UVlRTjZoV1plT3hYd0RN?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-transportation-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "transportation"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Incoming Senate Commerce chair raises concerns over Union Pacific-Norfolk Southern merger",
+   "summary": "The incoming Senate Commerce Committee chair publicly questioned Union Pacific's planned acquisition of Norfolk Southern. This adds political pressure to a deal already under DOJ review, and rivals BNSF and CSX are separately pressing for conditions on Union Pacific's TRRA arrangements. The concerns raise the risk of delay or remedies for UNP and NSC, the largest pending transaction in the rail group.",
+   "evidence": "Seeking Alpha: incoming Senate Commerce chair raises concerns over the UNP-NSC merger; CSX joined BNSF's request for a second UP-TRRA memorandum",
+   "sources": [
+    {
+     "title": "Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc1o4VjQ3RlZnZ3lxUGJZcXhaT1FvUWJmZUNXSmNTLVdwd21wOUhsUDd6VTQ0LU9VbDhrc3hwbGMzZnRoZTdZQlFodWZsVXBydkZHMlhlb2NUTV9WUHpiQmN1NlpMNUJKancxNHBUZEhjaXF0Nm1RbWpMU20yYkZWdEdjWFIweVVxZ0Zfc1pTbnRXcWFWTlYwNm04SW96MzFaVWpiMHJoVDFfUDVielRPb2xuM2s5bkw1bTlsTGdWRy0xbWYyMlE?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-building_products_construction-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "building_products_construction"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Trane Technologies to buy Baltimore Aircoil for $6.75 billion",
+   "summary": "Trane Technologies agreed to acquire Baltimore Aircoil, an evaporative cooling and heat-rejection maker, for $6.75 billion. The deal deepens Trane's exposure to data-center and industrial thermal management. It is a large deal for one of the sub-industry's biggest members, but it adds little to the group's earnings as a whole.",
+   "evidence": "Purchase price of $6.75 billion",
+   "sources": [
+    {
+     "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion - StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFZKZEVjR1RXMEs2NmpDZUhQRmx0QzJmclJYMWFZLVNEcDhpTm9ETU9RXzJiWkhyQ3BDd3JJQTMtR2Y3eHRlb0h0YkE5Z19ROHNkdWp2U0d5b2JDcDViWkZiVVZZendDd1VIYmhuX1lsOVppRFdZZ2JTZHZxTEF3Mk5rOEdqNjFvamhnZGUwZzRoS29YMjNqdGs5U043U2JkUnlkQllET3IzNUFNTDc4Wi1GQnFkcHNWR3c?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-waste-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "waste"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "WM raises 2027 dividend and adds $3 billion buyback authorization",
+   "summary": "Waste Management, the sub-industry's largest member, announced a higher 2027 dividend and a new $3 billion share repurchase authorization. This signals confidence in its free cash flow but does not change operating fundamentals for the group.",
+   "evidence": "WM adding $3 billion in buybacks alongside a raised 2027 dividend",
+   "sources": [
+    {
+     "title": "Why Is Waste Management (WM) Raising Its 2027 Dividend And Adding $3 Billion Buybacks? - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGMwdW1qM29EREVYdHBYN1JjZkhPU1RydXQtN0xyYWp1eFVRZ3pFUHdaOFM3MUZ1SnFjVVRucExta0dzWkdJaHJvLVFkZDNxQkFJcW1YSC04V2h0OGM2UHpnZVl2TTV6ZEVTRHFXRTRSSUllVkFEUDBheXk5bTlkTUN2WjVuY1EybXpsUDVrd3BDMDhtTFYzZHlOYVFQZFJPTWpMbDkxVlg4d2Z4VkJrWmR3dUx3cTc4dDhsSnhUZi1qR2JKS0pKcGViWDlLVWVmWkJvMC1hWDYxUdIB3wFBVV95cUxOYU4yM3hfUTNZdjgxUXktVUdHWjJraE05TVhuRUwtbFcxaFB6eWpjbF9zbE5BcmF1WUxWTzYyTlMtbklLck5XR1JhVng1NVNJVUp0UEt3VnBkQjgwLVlyRUY2MTFUN25pYU1xa3hyUTdwejhCT2w3dDQ1Y1Q3Nk92cDlMUTQwVXhQaG5LZnd6TU0yUFBBYk1BdVViSzBZbDZCc0ZhdHZHU0liNk45bXhCbHc1dndYWjhZY0xEWDhfTmN3cmZ4NTByNzlzS010UVNfR3g1RmNIQnduOHlORzVj?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-pharma-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "pharma"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "Pfizer guides 2027 revenue lower on $5 billion patent-cliff hit",
+   "summary": "Pfizer issued 2027 guidance below estimates and forecast a revenue decline driven by about $5 billion of loss-of-exclusivity erosion. The CEO sees a return to growth only toward the end of the decade. PFE fell nearly 5% to a 4-month low and dragged the healthcare sector lower. Analysts cut their price targets.",
+   "evidence": "Pfizer flags a $5 billion patent hit in FY2027; stock drops nearly 5%",
+   "sources": [
+    {
+     "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3ZucDNtcEltQXdWZzc3b3g4OHc1TzZRblgxNmN2dHBqaUtNR3hVMS1taVUwV25ObEpWTk5xOHllSDRUYjdkVnFfSV81VE10Uzlob0txZzNnc2doNjF4eE5BZE5KYzNpdVdrM2htSWhUNnNKSTRrWDYyNUo1WUM5c3Q2QzVTS2Y5OTVqa2NrLW1TSWdzOEl4MEJlRWkzUHJWdUdmV0dCWWU5bkVmNnl3Slh0cWF1QWROS0M2VFBsVE45WXlNRFZJbktxMDhRZ2YxQkdJOS13?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-pharma-2026-12-18-1",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "pharma"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "regulatory",
+   "title": "Lilly wins EU approval for oral obesity pill Foundayo",
+   "summary": "Eli Lilly's oral GLP-1 weight-loss pill Foundayo received EU approval. This opens a large new market for the sub-industry's largest member. It also extends Lilly's lead over Novo in obesity.",
+   "evidence": "EU nod for Foundayo oral weight-loss pill",
+   "sources": [
+    {
+     "title": "LLY Wins EU Nod for Foundayo Oral Weight-Loss Pill - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUd2eVpoVGtNeTI3bTY3bEZwV2JTXzJNdlNBcWVIdG5vRm5ZamQxZW1yZUNEVS1acEVIUG1PZ2lOSWo3cW91TG9nOTJYYXFaQTE0UEdBTkRHdWdUZVVjSG44bm1zNlJvZnktbHhSbDdKeFNoTkVRS3Q2NkNqb1RNbGhnQzNVUGF1d0xBLUNhcGptdw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_large-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_large"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Gilead makes $7.8B oncology acquisition bet",
+   "summary": "Gilead committed $7.8 billion to a cancer deal, extending its push to diversify beyond HIV into oncology. This is large-cap biotech M&A by a sector leader. Gilead is the main name affected.",
+   "evidence": "Gilead's $7.8B cancer bet",
+   "sources": [
+    {
+     "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUkZiRDNfWTVCYUJHSmc1VkxGNjdQQ1ZDbG81RlBFWjdQX3RyWUI3d3VQNFRMM3JKUmtvSko4OF9rV1VsaXBraWpjN1AwUUhwWlV0eFlXN1FnLWFoQkhKak56ekx6ckJpbHBGWEJya2IyWXdrdTRsV2ZFOE1vUFRGZDFUN0s4QmVwZFozS1NtSHBtUHlHV3EwV0xJaVBGOXZvN0FVVFlMbGVqV01lbS1YS0NNamNZUWduTGUyWm1ucEdPUV9SUmNvblpLTFM2Yk5uSVhZeHhxUUlLMlZHQjVMUS1UVWxXWGpCWWlvTUVqdC1Hdw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_large-2026-12-21-1",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_large"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Amgen strikes $7.1B siRNA partnership with Soufflé Therapeutics",
+   "summary": "Amgen expanded an siRNA collaboration with Soufflé Therapeutics, worth up to $7.1 billion including $500 million upfront. The deal deepens Amgen's RNAi pipeline as siRNA becomes a competitive modality among large biotechs such as Alnylam and Regeneron.",
+   "evidence": "$500 million upfront in a deal worth up to $7.1B",
+   "sources": [
+    {
+     "title": "Amgen Expands Soufflé siRNA Deal With $500 Million Upfront - StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDdVbTNtM21LUUJQWV9hMlV4U2pLWUo0dXlMNXpzamFKU0pMUUNoU3VyWUQyUlhMbUxEamsxUU5jZXQzc2luU29YSVVyZlA3R2c1RGZvZXllR1R0bWx6NkhZNml2WHhPTW1GdFlxLTZSN2t4dTVXcVBmUnpfd3lKVzhqbW0xNlNrUUN4NUdRRDc2UU1BZGdFeGttMUt3RUhmR3diR1hNRkhWaTFpQUxF?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_large-2026-12-17-2",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_large"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "FDA accepts Gilead's weekly oral HIV pill filings for review",
+   "summary": "Gilead won regulatory acceptance of filings for a once-weekly oral HIV regimen. This extends the durability of its HIV franchise, its core cash-flow engine. Approval is still pending.",
+   "evidence": "Gilead wins HIV filing reviews for weekly pill",
+   "sources": [
+    {
+     "title": "Gilead Sciences (GILD) Wins HIV Filing Reviews, Is The 11% Undervaluation Still There? - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRXgtVENEQXZHaU9VbXNTdjlrQXA5aVZleXEyZzJaMjdWUFJYdjR6NGs5Z2ZMLTNwUWNmQnNQWmFfSllkT041UmR2RV9ZWkZ1YTdMckRwVGFIX25HY1BYWHE0ZWUxekRZUTA1X3ZzMDR2U08teUY1TVNEWlNQWERxbmdROHB1a0lEUWRON2JUTzJsZjlfaW5kTFdRWVBOQUg5eGtxNzFmUWdWT2thSVJsNDJ2SnBsTm5HcWl0ZFJtdzE5aTZ0TWQ5ZnpYcVZCODV6UU9Ib2JkMERhTzhzT29qS3VoWdIB6AFBVV95cUxQQnRSODR4RFhKYVV6aENHRXprZWQ3czJvVmdpUmkyTXB4YklOWTR0R25JOS12elZ5TGt2aGFzTDRPYktpeGRuUV9xSXhjb0Zuc2VjQXdIanUtaWp1REE0ZWZoMWJoSEFtWVlvUmNMSVdoT2czUWxSUDF2NFItRGFGNmc4WVdUVC0xMVVmTjZEU0kySE1Ma2hUTzVsSXVTdFloLXhhV2VLT1RCR2Vtbk5rcHlENVhDUmxzSE1lMVFxeF96ak13RkhjZU9fV2tnS0pGQ3IyZEV4MzA5S2VIeDdqYl9IYnA5amFp?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_smid-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_smid"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "ma",
+   "title": "AstraZeneca agrees to buy Rhythm Pharmaceuticals for $10.1B upfront",
+   "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals (RYTM), a member of this group, for $10.1 billion upfront and up to about $11.2 billion including contingent value, adding Rhythm's rare-obesity franchise. The deal crystallises a takeout premium for RYTM. It also signals continued large-cap pharma appetite for commercial-stage SMID biotech: one specialist trust reported the eleventh takeover in its portfolio this year.",
+   "evidence": "$10.1 billion upfront, up to $11.2-11.3 billion total; eleventh takeover in International Biotechnology Trust's portfolio this year",
+   "sources": [
+    {
+     "title": "AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront - STAT",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemI1Sjh5NUJoanl2Y3A5OXpTdllwQ0s1LU93QWR0dGQyWHVta1RSTlJ2bk1fU2RTRVhsVVhyRFJJNzZTSHFEcjJ0dWdraExjTkV1R3dBczhXalc1blRaWE1XbkNWYW1yeTV1MHc4MEROMWJ5TkVaX2tjODg4dm11T1o4dkxWWEJNVUVzX0RqZ1FwMl9HWkpmZENHMmpTZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-life_sciences_tools-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "life_sciences_tools"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "positioning",
+   "title": "Life sciences tools rally on demand recovery and biotech R&D spending optimism",
+   "summary": "Thermo Fisher led a group-wide rally in life sciences tools stocks, attributed to signs of a life sciences demand recovery and improving biotech R&D spending sentiment. The move spanned large-cap tools names, including Danaher and Waters. No single hard data release is cited in the headlines.",
+   "evidence": "GuruFocus: 'Why Thermo Fisher (TMO) Stock Is Up Today: Life Sciences Tools Rally'; Yahoo cites demand recovery and biotech R&D spending optimism",
+   "sources": [
+    {
+     "title": "Why Thermo Fisher (TMO) Stock Is Up Today: Life Sciences Tools Rally - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQUVXTGhoWkdyMDhVLWdjZzlSeXpBLU5GSGwyWVdfMjlQOTNJWkFIejV0eHY1Qm1HTjA3TEhHNTRLblNhOWZ6VHgxbThtWi1tUEdDMkdPZnl4bTRibl9udHl0UFN5N05wb01rRDBPdGVOa3lsZmhRSC1lb1ZMYllySGNiRHJWTm9SanVrdDl0dTFQNVctR01BdGNPWlFSUmhIMXN1S2RBSQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-medical_devices-2026-12-18-0",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "medical_devices"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Stryker wins FDA clearance for its Amplified IVL system",
+   "summary": "Stryker received FDA clearance for its Amplified intravascular lithotripsy (IVL) system. This takes it into the fast-growing calcified-vessel treatment market. The same week Medtronic invested in Spectrumedics to expand its coronary and peripheral calcium-management portfolio, which points to more competition in IVL. The launch is incremental for Stryker and a modest competitive pressure on incumbents.",
+   "evidence": "Kalkine: Stryker (NYSE:SYK) Receives FDA Clearance for Its Amplified IVL System",
+   "sources": [
+    {
+     "title": "S&P 500 Stock in Focus: Stryker (NYSE:SYK) Receives FDA Clearance for Its Amplified IVL System - Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWVXNGhEWk9QUk9RT3JRMENMbFZMXzNmT0VIbmxjQnVUOGJuVF9TNThnVGNkNTRDQUhEUmNfTUhpZUhSMy01NElOaGxXSzMzSFRfU1ZlenpwSmZVbnM1V3d0bkJZUXhRdEJTQ0k5UUQtdUdSeURCMWdPV2RpQVZ6aUh3US1mSGRnQ2VSUk4yc1U1eEl3Vzc5SHZMQUs2S2lDbjg4R3QxN3hfU2FjRHU5RThYVThUMHkxM25IdWlsaDFDWmdNcndiYzhySWVNNW9m?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-managed_care-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "managed_care"
+   ],
+   "direction": "mixed",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "UnitedHealth investor day: 2027 outlook disappoints on revenue, PBM restructured as standalone unit; peers fall",
+   "summary": "UnitedHealth raised its 2026 profit forecast and guided 2027 EPS above $23.50, but set a cautious revenue target and restructured Optum Rx into a standalone unit. The downbeat 2027 outlook led managed-care peers lower, and UNH is down 17% in a month. The read-across is that pricing discipline and medical-cost improvement support margins while top-line growth slows.",
+   "evidence": "FY27 EPS guidance above $23.50 with a cautious revenue target",
+   "sources": [
+    {
+     "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LUC1xQVR2WW4wc3A1c2gtWWE4SnZtR0xzVHJuV0xrTnZsb2NSQ1Z6ZWY1dFJMMW5RaE94dk45bVhrTlNZYm1NblBUbnNKejgtUW1qTXVoQTRGbVJ6SFVaUHhsWkZGTWxQeHNRU1lBV1ZMOTAwWjRJV1lCUWvSAYIBQVVfeXFMTkowQUM0WXhLWU9CNmVFMTJWU0JpQ1k1S3JjUzNEdDgyazFTa3UzMThfRDFzZXkxSVJjVmtpamlDZmlua1V6d19lTFZNaHRoMS05bjcyamlDMmMwY1Q1VWxRUzZWTk5NQ1Y1UVFMcFNfS2ZaV0xuem9QSjZTSHl5elVOUQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-managed_care-2026-12-15-1",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "managed_care"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Medicare lawsuit against UnitedHealth dismissed",
+   "summary": "A Medicare-related lawsuit against UnitedHealth was dismissed. UNH edged higher premarket on the news, which lowers legal overhang on its Medicare Advantage business.",
+   "evidence": "UNH edging higher premarket after the Medicare lawsuit dismissal",
+   "sources": [
+    {
+     "title": "UnitedHealth Stock (UNH) Is Edging Higher in Premarket After Medicare Lawsuit Dismissal - TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkhVWTB4RmV4UXhTc09MTWhyMVl3NlRnN1NheUE1YWFvUk9oZ0Q4WGpCbkhwdTFlVTI1VDBGTUJ6blpDR2c4OVNaZnNMWkswc3NkV3RHd0JmZXRhOHVSX1FJbzRjZmpRdDZ2RFl5Y2JzamF2WEtvdXQySVdLcXBQT091b0NoUWxHYkdmVHV3Z3JBeks1Z19SSS1IajFEM19ySUdaTHRZaVVaZlU?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-healthcare_technology-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "healthcare_technology"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Hims & Hers adds Novo Nordisk's newly approved weight-loss drug Glemway to its platform",
+   "summary": "Hims & Hers expanded its weight-loss offering with Novo Nordisk's newly approved drug Glemway. This adds a branded GLP-1 supply channel after November's guidance cut and with the stock near a two-year low. It supports GLP-1 telehealth volumes, but only for one mid-sized member of the group.",
+   "evidence": "Benzinga: Hims & Hers expands weight loss portfolio with Novo Nordisk's newly approved drug; HIMS holding above $12.55 support",
+   "sources": [
+    {
+     "title": "Hims & Hers Expands Weight Loss Portfolio With Novo Nordisk's Newly Approved Drug - Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRTBKVC1SS1Q0TDlFUVhlaXlCbWdWR08xRkdWTF9obHVaQUU0ajU0dDRGUWZ4dHJHTzBwenZXaGNCTjZtS1VDal84Qm9GN2lNanhOU25lN2V3c3doMTJaWVJTTnZkM2FRQ21ldGdTWkhDRWFFQWphSnFoOE14UUdqYVFBQmRTU3NhOFBDSGUzNzh3b1Rxamw5RDdua1BVSjFsRXI2OFdhVHd2dDMzU0dNUHNiWmFOSnE1MnNlOFZuRWtuVkkxYTZGN3BvNlkzNTVM"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-healthcare_technology-2026-12-15-1",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "healthcare_technology"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Teladoc to repurchase $300 million of 2027 convertible notes",
+   "summary": "Teladoc announced a repurchase of $300 million of its 2027 convertible notes, reducing a near-term maturity overhang. The shares rose 6%, extending a five-day gain. The impact is confined to one balance sheet.",
+   "evidence": "$300 million of 2027 convertible notes repurchased; TDOC +6%",
+   "sources": [
+    {
+     "title": "Teladoc Health to Repurchase $300 Million of 2027 Convertible Notes - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOTF5MXo5Rjg4aTRkUXpsVmJ6QllzbERvVnQ3VzF2eHN5cVRlVFhVWUc4S1JnMkp1R2ctRUhPbk15cEgwLTF0cnl4X3NuVWNnSS1kVUpZWGxHWWRVdERUVTZsYmZOWHBudWU4dUk4Rzg2ZmpsQmxDZllocVlIb0FLQUpOSUktWk5nUEVwUlkwQ2hKUEhpNEJHQ01jUEZsMmdNUXhnNV9SX1VjS3UyU2dCQkJLNll4bWFickEzOVkxSDFjbHRPNXl3"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-semiconductors-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "semiconductors"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "geopolitical",
+   "title": "China says Trump vowed to 'cooperate' in chip sector, raising hopes of looser US export controls",
+   "summary": "Xinhua reported that the US and China agreed to cooperate in the semiconductor sector after Trump-Xi talks, and China said Trump was open to more chip exports. Nvidia led a broad chip rally, with AMD, Broadcom, Intel, Qualcomm and TSMC also gaining. Nvidia jumped 9% as China sales hopes revived.",
+   "evidence": "Nvidia jumped 9% and TSM climbed 6% as chip stocks rallied on U.S.-China hopes",
+   "sources": [
+    {
+     "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWFvbU5QRmNLaENjLWw1ZFdNb1VFRHhDb0w0TVJHLWUyZElxV3RyTGpWRXdwUklLRzR3U01IZ1dnMWpkcmFJZ0Z5MmRxeWlBZk9SSWw3M3A3RHJXNTF4SnFyX0RNZlo4b2ZXLXJjczBYdWhMby16Wnh2ODZUZGx6X0ExV1BQbXdOVmRHem5HdW5PenpfQ1hFN1hHVW8zZkJ6RXBwSVE4MzYwdC1FY2VuRFZWMHVEUXBUX3J5d1dxNA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-semicap-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "semicap"
+   ],
+   "direction": "out",
+   "magnitude": "major",
+   "driver_type": "policy",
+   "title": "Senate vote advances curbs on chip-equipment sales to China",
+   "summary": "Congress moved to restrict sales of semiconductor manufacturing equipment to China, and a Senate vote on Dec 21 made the export-control risk more concrete. US toolmakers fell together: AMAT, LRCX and KLAC each dropped about 5%. ASML was also flagged as exposed, and the EU pushed back over the potential impact.",
+   "evidence": "Applied Materials moved down 4.78% on Dec 21; KLAC fell 5.42% the same day amid potential China export restrictions",
+   "sources": [
+    {
+     "title": "ASML Holding stock faces fresh US export-control risk after Senate vote - AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGhtQVJ0cVkzSUEyVU5BOGVpN1o3bXBrMUpDZzA5TjhkREFYaFZ0NE1zY0p2VFBZYjZSdVN2c2F5dXpvRUxsckwtdjNodl9LMHBJZG5IdVZHcjlqbGN3d0Q0WlNLMG1lNTZUMzlJZllvcE5LSzBxamZydE1Iak5XNll0NjdaOUlVaS12NU5iVHVDdDNCTXE5U1FrdmN3d1A5UXlqMjhGN3NFcFRCOU9hTVNZdVgyOWQ0MVFnaWJNVXVDaVU4M24zSWlSN2pNRTQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-semicap-2026-12-16-1",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "semicap"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "tech_cycle",
+   "title": "South Korea chip-equipment imports surge 51% year-on-year",
+   "summary": "South Korea's semiconductor equipment imports rose 51% year on year, signalling strong memory and HBM capex from SK Hynix and Samsung. Bernstein expects ASML's Q4 Korea sales to double. Lam Research climbed 8% alongside its equipment peers.",
+   "evidence": "South Korea semiconductor equipment imports up 51% YoY; Lam Research +8%",
+   "sources": [
+    {
+     "title": "South Korea's semiconductor equipment imports surged 51% year-on-year! Bernstein: ASML Holding (ASML.US) Q4 local sales are expected to double; maintains 'Outperform' rating on SK Hynix (SKHY.US) - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0yLUJFT2VHVmRKZUZvRzNDbEJzQkJ4czBBR1pDeHp2SHhjM1RPamozbFVvdnViY1JDajJxLXdsRXFYZmt6VWw2eWwzSERSeVlLUnhjeVBuTkdtM25SSzBmN19CNmRULVk0VkhyaDA5UkFGNUR1d2hJdVctQkRuTmFmeWJtMWtzMEk5aFc4dzFDbk1jOHg1N183dGhQdUFJcWh5eXVHczNQQms?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-memory-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "memory"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "Apple commits about $8.5 billion to buy memory chips from Micron",
+   "summary": "Apple expanded its memory supply deal with Micron, committing roughly $8.5 billion to purchase memory chips. Micron rose about 6% and the storage/memory group rallied in sympathy, with Sandisk up 10-12% and Western Digital and Seagate up about 8%.",
+   "evidence": "Apple commits about $8.5 billion to buy memory chips from Micron",
+   "sources": [
+    {
+     "title": "Apple Commits About $8.5 Billion to Buy Memory Chips From Micron (MU) - StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0lQa0dLeDlzMUo3RjlWenY0RVZjQXZ6VlFFM2VXT1pJaGxUZ0JkRW5oN0RybDUyLXYweW9way00ekVfS0s3cDZIcFN1R1lnS1FFQ0dsQkhCYXdoYzNaOW8tUWxGLTVOQ1pCLXQzSHd2RlJMSUtqVk9OeHVWNW5NT01TSDlMOWgtYkZWeA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-memory-2026-12-18-1",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "memory"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "Micron posts a record quarter but flags NAND demand concerns; memory stocks sell off",
+   "summary": "Micron reported a record fiscal Q1, but its forecast and comments on NAND demand disappointed investors. Micron fell about 9%, Sandisk dropped about 10% and Western Digital slid about 5%, as worries grew that the NAND cycle is peaking.",
+   "evidence": "Micron tumbled 9% despite a record quarter; Sandisk dropped 10% on NAND-cycle concerns",
+   "sources": [
+    {
+     "title": "Sandisk drops 10% amid memory-stock pressure and NAND-cycle concerns (SNDK) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmZtaVJBWGpZbWVOQ01jZW5aanRzM01oN1JaVVdGWTRVU3R1OW91TzFFM20ySzFISGJIaFU0LWJ3cUo3RWRocVhLYkl1VmIxU1NrNGZqSGEwX1BqeTRrVlJBaTFHdGczVzRVWWZrbjNhRDY0WU9kdXZVZ1RsZER0RmZRR016dlFYRjZqb0J2OWtJM3N0OGlocVRuWUhzaXRCUWVvY1VtSUpRaGFUVndiTlU5cw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-application_software-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "application_software"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "positioning",
+   "title": "Piper Sandler warns 'SaaSpocalypse' is returning as AI spending crowds out software budgets",
+   "summary": "Piper Sandler argued that enterprise spending on AI infrastructure and models is squeezing application-software budgets. The note revives the agent-disruption and seat-compression debate across the group. The same week KeyBanc cut Salesforce to Sell on AI concerns while upgrading Adobe, and coverage noted CRM is down 57%.",
+   "evidence": "Salesforce Stock Is Down 57% and Just Got a Sell Rating (KeyBanc downgrade, Dec 16)",
+   "sources": [
+    {
+     "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-infrastructure_software_cyber-2026-12-20-0",
+   "date": "2026-12-20",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "infrastructure_software_cyber"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "tech_cycle",
+   "title": "Surge in AI-powered cyberattacks, including the Binance hack, lifts cybersecurity stocks",
+   "summary": "Reports of a surge in AI-powered cyberattacks, including the Binance hack, put breach risk back in focus. Microsoft's Nadella also warned that AI cyberattacks threaten to impose a 'permanent tax' on the global economy. CrowdStrike led an overnight and premarket rally in cyber names, with Zscaler and Palo Alto Networks also rising. The theme supports security budget growth rather than marking a discrete earnings change.",
+   "evidence": "Nadella warns AI cyberattacks threaten to impose a 'permanent tax' on the global economy; CRWD, ZS and PANW rose premarket on Dec. 21",
+   "sources": [
+    {
+     "title": "CrowdStrike, OneSpan lead overnight rally in cyber stocks on security fears - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSnN6SjVkaDdLdWJiOERISl8tekFPWXdOQXo2ZWRSLXhZU2l4RDg1Ukkxa2ZhN19tWlQ4QmNNY3g5ZDlIaEE4TERpMVNKVE1PZlhveENqQVRWRmRvYTdobDlxLWs3Z0hyaG5LYnpvdl9Ra1pQV3VPX0ZjSnlNVHJSS2doQVMteVk1Y1VlYUVKR1FzZXdTSUR3ZlktSG0xVV9KTDAwSjJHNXB4bGxhamg1TE9DenhMdXF6cUJwRHh5cjFaVEJqdXFyOTlJeFRuOTFXRHU0?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-it_services-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "it_services"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "Accenture Q1 FY27 beat: revenue $19.4B, bookings strong, consulting bookings outpace managed services",
+   "summary": "Accenture, the sub-industry's largest member, reported Q1 FY27 revenue of $19.4B, up 3.7% y/y, beating estimates, with strong bookings and AI demand and consulting bookings edging past managed services. It kept its revenue growth range but trimmed EPS guidance on currency. The stock rallied on the print, easing fears that AI is eroding labor-based services demand; IBM also rose the next day.",
+   "evidence": "Revenue $19.4B, up 3.7% y/y; ACN up 6.11% on Dec 18",
+   "sources": [
+    {
+     "title": "Accenture (ACN) Stock: Rallies in Premarket as Strong Bookings and AI Demand Drive Revenue to $19.4B - Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHpwZmJxQUJ4ZGFJRC1YRk5YbXVFc3Bad1d2TjU2OWNTdDZXa2lXMnhONjVYT0U5RXRyS0RJZS1pU0swWmNUcHhSTTBIVjRRYzFZOWc5Nm1yZFF3TVN0OVBVT2pWRXNrc0pYcndJbkRSc2x2ekp5V1BmbHFqLTBKb0V6VVNncXVJWXNjZ2o4anBvOUZDQlVONVJLaGU5Z2ZXSjdxdVpXeVU5bk5XOW0xaDNPVzJlcjFzUXplNA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-internet_platforms-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "internet_platforms"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "France fines Meta €275 million for abusing online ad dominance amid a week of fresh Big Tech fines",
+   "summary": "France's competition watchdog fined Meta €275 million for abusing its dominant position in online advertising. Later reports described a bruising week in which TikTok, Google and Meta all received fresh fines, adding to European regulatory pressure on ad-funded platforms. The fines are small relative to Meta's earnings, but they could lead to changes in ad practices.",
+   "evidence": "French competition watchdog fined Meta €275 million (nearly $300 million) over online ad practices",
+   "sources": [
+    {
+     "title": "French competition watchdog fines Meta €275 million for abusing position in online ad market - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1lHMGFHd0F2UlZJM25xaDFXcm5fVGZHMFc4ejM1dVFHTlFBS29hOG56bGhEVERGRlR1MnExV2htTUxMQWJWcmdDV0lIdE8ydmRKV29fSGRPSDRmdF9UaFJ0Y2VCdGd0VGFUaDROeWVDRVZmSklpUFJ5Y09acHNWUTBRM3BFcC1CWldHTmUzS25KUVc0dDd1VmdFa3VOLW5tUTdHdmUwUkM2SVJXWXhyd3BKaEhIYTBSekcwMkloYXNEakRWWkRZS0tB?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-hardware-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "hardware"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Jabil Q1 earnings beat on AI-related demand and supply chain execution",
+   "summary": "Jabil reported fiscal Q1 results that beat expectations, citing demand strength and supply chain execution. The print supports the EMS and AI-infrastructure build-out read-through for contract manufacturers such as FLEX and CLS.",
+   "evidence": "Headline: 'JBL Q1 Earnings Beat on Demand and Supply Chain Execution'",
+   "sources": [
+    {
+     "title": "JBL Q1 Earnings Beat on Demand and Supply Chain Execution - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1NXczlNNXdGNDVTRkFmblRFN242ekZCSDJ0cFJwOXJYRUFtUk1IMDBUeWk5Y3hFTlJXQi01d21EQ2VrMGphNEFydzFqc1hmUVlyb254QUNoX09TWGpkOFlfMWNxMkVaWVByelpmWU1qNFpKQXFkX05yNkRCTzRyMmhuS3MzWkFRQnFuUjRNeG5zMFdUaVhPeTJyWnFUaENtb191aVl2dVdHUnFDTnQ4dV9yOA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-hardware-2026-12-21-1",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "hardware"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "HPE raises outlook and dividend after Juniper integration",
+   "summary": "Hewlett Packard Enterprise raised its outlook and dividend following the Juniper acquisition. This signals that the combined networking business is contributing to earnings and strengthens HPE's position against Cisco in AI networking.",
+   "evidence": "Headline: HPE 'Raises Outlook and Dividend After Juniper'",
+   "sources": [
+    {
+     "title": "Hewlett Packard Enterprise (NYSE:HPE) Raises Outlook and Dividend After Juniper - Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdXdLX3FXUWo1OURMZU1Pek9YUmpEc2V2RnJaSGtCdmJ4VVhkUDN2eVk5SlFfclVZMUhUZ1loNEhxdjRDbG43bDBQVXVEcGhnd29qX2pBN2V6Q3ZZUXlZTDJ3ZDJkaV9ucVluNlVlTVk0Z0VBNGZuQ2V0VUpEX1RFSi14ejVzVHVxSW9XX3JOYXlmUGw5aE5jcXRoMVg4cGpTMHFHX2RTSW1DRm53Tno0TFRHSWh2M2tyLVFPLTJzMA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-apple-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "apple"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "commodity",
+   "title": "Apple signs $8.5 billion US-made memory supply deal with Micron",
+   "summary": "Apple and Micron agreed an $8.5 billion deal for US-produced memory, with production set to start in 2028. Micron jumped about 6% and Apple slipped about 1% on the news. The deal secures memory supply amid AI-driven chip cost inflation and adds US-sourced content that helps with tariffs, but it also locks in costs.",
+   "evidence": "$8.5B US-made memory deal, production set for 2028; MU +6%, AAPL -1.12%",
+   "sources": [
+    {
+     "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRk1RS2NDaEhDOXVlOTRUc1cxZEljV2ZEUm5RNjhJNk5lQWNUd2licDk0d0dkWTJMUlp4SEpoUkQ0OW1ybmRFc1VLSW1wcDRoX1FtYUpXSjNCXzh1bWtGellMRllsX0hVd1RKMV8tcjRjUjhlcGVTSDE0MkV5WWhyMmVmX3JwcnZPdHNqamt4Z3JHWWh6WXF0R0dldWVFQkc0OGpaR1FhVVhNQklBczlmdHJOd21sNTBLY1Z5NzBhOXlNdkFhRE9uaVJaV0hZZTE5cnJYSGNZNmltOVNSVVdyeURBOVA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-apple-2026-12-15-1",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "apple"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "Apple plans over $60B of Texas investment and starts Mac mini assembly in Houston",
+   "summary": "Apple said it plans more than $60 billion of Texas investment through 2028 and has begun final assembly of the Mac mini in Houston. The move is part of its reshoring push, which helps manage tariff exposure and political risk.",
+   "evidence": "Over $60B in Texas investments through 2028",
+   "sources": [
+    {
+     "title": "Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMVo1cUd1bXBsME5OdjczNlRnSGN2V2g5dFgwdGpsMjVLanp0SkNkX1ZDdzNyaFRoYnpZcWxSLUxwRTlwTEdsUXcxZ0M2OVZWMGNXRVM1TDU2T09iUmZuRmlTakNrRm11U3c5cGdzV2RNWWhSaEJHaEZoRXZkZWd5clZBaU8zY3ZKVnJ1dzE1d0FPNWdNbkpMTkVQZGYweWRHUlZNQUVGRThBUzN3NVhBdHhESDJmSmVkUmhaSHpFbUJRYk1GUHlvZ2xpeDJmOWduLTAxMUlpVXd6bk5PVFV4OXpB?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-fintech_payments-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "fintech_payments"
+   ],
+   "direction": "mixed",
+   "magnitude": "moderate",
+   "driver_type": "regulatory",
+   "title": "US opens stablecoin licensing regime",
+   "summary": "US regulators opened stablecoin licensing, putting the payment-stablecoin framework into operation. This is a tailwind for crypto-exposed members such as COIN, HOOD and PYPL (which has its own stablecoin), but a longer-term competitive question for card networks V and MA.",
+   "evidence": "Headline: 'Ramp raises $3bn at $78bn as US opens stablecoin licensing'",
+   "sources": [
+    {
+     "title": "Fintech & Payments Today: Ramp raises $3bn at $78bn as US opens stablecoin licensing - TechBullion",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVRWOU5BSm80R0ZFZmZidUhvOUZISXEyR05ETlp4RXVFRFBWemI3eS1mQUlZel8wMk5ycTRpWDF4M3J4aFZkd19peWZMOHFNaThjeE0wdEo4VWp2TzRVc3dGaU9XTWt4YW13Z2g1b0ZiSUU0bHp0ZVl0aWFRWTBOTUxRVk44YTVkLXhzRlFEWWJVTDQzSWxfRVRXb29mWWM?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-fintech_payments-2026-12-18-1",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "fintech_payments"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Visa rises after earnings beat, positioned for agentic payments",
+   "summary": "Visa, the sub-industry's largest member, beat earnings expectations and its shares moved higher. This signals continued healthy consumer spending and payment volumes, which read across to Mastercard.",
+   "evidence": "IBD: 'Visa Powers Higher After Earnings Beat'",
+   "sources": [
+    {
+     "title": "Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZG5EeXRIR1NWMFhjcnR5TDY3UTl2YXdDVE4zUk5ZZGRfZE10S3R1Zms3eFVCS1RveFdSZGEwSFF0bFA3RGNzRmJoUWU3cDIzM1lUek40Uk56djR2dzBWVmQ0ckU2UV94MUY2T2lEWkk5MWlkYWZnTnFiNjAybEpNcHJR?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-telecom-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "telecom"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Optimum Communications (ex-Altice USA) bankruptcy strips Drahi of control",
+   "summary": "Reuters reported that billionaire Patrick Drahi will lose control of Optimum Communications, the former Altice USA cable operator, through bankruptcy. The restructuring likely wipes out or heavily dilutes existing equity in ATUS and hands control to creditors. It underscores how cord-cutting and fixed-wireless competition are pressuring leveraged cable operators, though the direct hit is confined to one small member.",
+   "evidence": "Reuters: Drahi to lose control of Optimum Communications in bankruptcy; former CEO to collect $15M for steering the company through it",
+   "sources": [
+    {
+     "title": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVBCdFRCZ0xLbTl3ajMzaGxkcG5lbjFrZFAwYldjblp6QXppb0E2WkFEODlGMzRnZ3I2S0lLTWpiSkNrSXhlZ216QTNmalA3blZvMmNUblB5LVVFMzIyMW1oVEE2LU1ORy1FZ1N1bGtiUWJtRHhlRVF6TGc0M0hBZ2tnMkpfZ29qZkRPMW5qTUFqT3k4OWdSd012YmpKU25z?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-autos-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "consumer_discretionary",
+   "subindustries": [
+    "autos"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "policy",
+   "title": "House follows Senate in passing 15-year ban on Chinese cars; bill heads to Trump",
+   "summary": "The House passed the China car ban bill already approved by the Senate, leaving only Trump's signature. The bill would bar Chinese vehicles from the US market for about 15-16 years, shielding Ford, GM and other incumbents from low-cost Chinese EV competition. GM publicly backed the ban despite its China ties; some commentary argues Tesla could lose more than BYD from retaliation.",
+   "evidence": "Congress's 15-year ban on Chinese cars passed both chambers and awaits Trump's signature",
+   "sources": [
+    {
+     "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNelpOakxsN3VGRU1oU0FTX0FPNDRBazB5UGNOLVdHcGQxMkM2UG9jcWd1ZGtmTzBBM3ktc3Z3cFNfdVpmcGxIcXIzNW5nT2oybG50OEdGS3U5UFNNdW9vcW14SFNPMUVFamtfNnpQU1J6TmxJLXBJbHFZMVhPUDYzQ1pJOW1kemJRYk9jZFhPWldlalZKZUxCbUY5WE9kOUVRNFkwYklYT3ZvaEJEcXZhZHdNbi0zRWNycndfN0pYc0tydXhZT1NBakVlV1I3NG1CcE9KRExILUI1UWY4MUhkSnhLd1hNdEU?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-autos-2026-12-21-1",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "consumer_discretionary",
+   "subindustries": [
+    "autos"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Rivian surges on strong profit forecast amid R2 ramp",
+   "summary": "Rivian issued a stronger-than-expected profit forecast, sending shares up about 8% and extending a multi-day rebound. The outlook follows a record R2 ramp, though rising part costs remain a concern.",
+   "evidence": "RIVN moved up 8.35% on Dec 21",
+   "sources": [
+    {
+     "title": "Rivian Stock Surges After Strong Profit Forecast - Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlltUFRnR0d5YVk3S3NTZUhSR2xXR0R3OWZhZ3B0QVpGeUh3eVV5LTRRcjdZVV9hNWJDcnNBNDd2RzlrUkJvV3dmZUxINVRCaHRoRXJVMU5Ma09uUDh3bGNmbGhFd003LU56QUJoUC1Fb21ib3lRdmZhcVlPVmdhbkpLTDg0a2pEWTBhQ3BvT3BiUUVvWF9EakJpR1dvdFdOZjliVEJaaXlETlpoM2c?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-housing-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "consumer_discretionary",
+   "subindustries": [
+    "housing"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "Lennar misses Q4 estimates and guides Q1 weak; CEO says housing market 'continued to materially deteriorate'",
+   "summary": "Lennar, one of the two largest US homebuilders, missed Q4 revenue and earnings estimates and issued a weak Q1 outlook. Its earnings call highlighted demand and margin pressure from incentives. The CEO said the housing market had continued to materially deteriorate, a read-across to other entry-level builders (DHI, PHM, KBH, TMHC, MTH). LEN shares slid and UBS cut its price target to $73.",
+   "evidence": "FY2026 deliveries reached 77,670 homes; Trefis cites a 97% profit drop; UBS PT lowered to $73",
+   "sources": [
+    {
+     "title": "Homebuilder Lennar Misses Q4 Estimates: CEO Says Housing Market 'Continued to Materially Deteriorate' - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWVNZXzZsY1hta0JRRHFOWmFUS0RuSWUyWU4yZWowSE5QbjFxd1VVV1hKNzlyNm8zTVYwTGp2amxUakczOTVtazdjbHFDa0tucnUyZGdzalFVelNWdFNtT05iaURaSTVfMzIwNVh1ejgwbmlFYll1SC1hLVRucy10ZjNXcGl1b016U2pwcU1vdVROVFNIeEstc2FHc09WUVBWakFkOWUyR2loakpIWVUzSnFzaW5lTkxkdmU5UXZ0Z0xxZ20zUkw3YnFONy1mcXduVW9mOXo2ekhoWmVKckg4YVZoamR1d0ZNZlE?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-food_beverage_tobacco-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "consumer_staples",
+   "subindustries": [
+    "food_beverage_tobacco"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "positioning",
+   "title": "Elliott ramps up activist pressure on PepsiCo",
+   "summary": "According to a WSJ exclusive, activist investor Elliott Management is escalating its campaign at PepsiCo. Follow-up coverage points to talk of a CEO change and a strategic review. PEP is one of the sub-industry's largest members. The pressure could lead to restructuring, portfolio pruning or a refranchising push, but nothing has been decided yet.",
+   "evidence": "WSJ exclusive headline: 'Activist Investor Elliott Ramps Up Pressure on PepsiCo'; follow-up coverage cites CEO change talk",
+   "sources": [
+    {
+     "title": "Exclusive | Activist Investor Elliott Ramps Up Pressure on PepsiCo - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGpkeE5BZmVQMV81QWJtZUxDT2NOQkxBRjJaY2JpTWtvLXRTdFI3SXliZ0dzS25ZTzlKNFhQMlEwVkNQc3A5MjhGNjBwaTRNdW5SUHVOZ3ZsdjhKdmZsYnlpNmdjM3NZTkY5a2V0V1A4eUhDR21MNG9ScU9ZTHBnZ21qaldlWUNSVWs5UGlpZWZrRC0tbjNpall5c2xBaVJM?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-integrated-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "integrated"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "BP's new CEO Meg O'Neill unveils strategy reset: 30% cost cuts, buyback restart, oil-and-gas focus",
+   "summary": "At its 2026 strategy update alongside Q3 results, BP set a target of above 10% adjusted EPS CAGR through 2030. It plans about $6 billion of cost cuts, a $16 billion cost base and a resumption of buybacks, and is refocusing on oil and gas. BP also agreed a $3.6 billion sale of its UK North Sea business. Despite this, BP shares sank on the overhaul.",
+   "evidence": "BP plans $6B (30%) cost cuts by 2030 and targets >10% adjusted EPS CAGR",
+   "sources": [
+    {
+     "title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul - Crude Oil Prices Today | OilPrice.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnl3cDFoRk1hbDBtS3Y0cE1mQWRubTNWYlBsQzhKN3B6Y3dndHh5eFBvTW1WVW9oWTEzd2p5UDZoeFF4NzdNT0UyaVc5YXFqTkY3QkZIa2p5eFZfTkZSTHhKYzlZaVI3b1IwcmpfT28yYXFKNkpQeW80NmlWOHpfOEh3Q0ZFYVJVQ2VGWFU2T2c4X3E0aGNnSE9DYXpObFpiNFl2VnJpQXpxQdIBrwFBVV95cUxOb05hNUdTMWs1bDdQUUN0SENBdlJJUTE4d1dlTzY5ZFFLcU9sRGVxbnQ2YnEteGhxWjhUTnB6NllHS1NaRE42N0hMRU1WcklZSGw4ci1DZlBqT0lPVnJBNGNhY0x5akxmcDRBZkRnR1h3VDVXNjdsVFR3NWUzbC15dGVQVnNnb2g5NFA2bUFZX1FHa0FiRk84ZC1LRkxRMFRCbzBicEZyYWpmWTcxNEJZ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-integrated-2026-12-17-1",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "integrated"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "ExxonMobil takes final investment decision on Papua LNG",
+   "summary": "ExxonMobil, the sub-industry's largest member, reached FID on the Papua LNG project. The decision adds long-dated LNG volume to its upstream growth pipeline.",
+   "evidence": "ExxonMobil reaches final investment decision on Papua LNG",
+   "sources": [
+    {
+     "title": "ExxonMobil Reaches Final Investment Decision on Papua LNG - StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmNqVndxdklpcFJnZ29DUlBJeHp0d2NrMWNSQzRnbGZrRVFWV0UxNi1MRHg4NjA5dDBHaEpxYWYyWmtaMWJPdGNpMlBwa1dyWHJqZ1o5T2lOVmRhaDNXZXRVVkphSlNZMTZuS0JCMm9udl82eHJnajJmUFdZM0RhV0hOdVAzY3k1QTI1cGMzaFNvd1pldXZGZ3V4SnppMnJXcmlQdHM1c05MWTNo?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-exploration_production-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "exploration_production"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "geopolitical",
+   "title": "Tanker attacks lift crude prices, reviving supply-risk premium",
+   "summary": "Attacks on oil tankers pushed crude prices higher and brought geopolitical supply risk back into oil. Oil-weighted E&Ps such as EOG, COP, OXY, DVN and FANG gain realized-price leverage, though commentators note a tug-of-war with demand fears. North Dakota operators stayed cautious on drilling despite the price rise.",
+   "evidence": "Yahoo Finance: 'Tanker Attacks Lift Oil Prices But These 3 Funds Diverge'",
+   "sources": [
+    {
+     "title": "Tanker Attacks Lift Oil Prices But These 3 Funds Diverge - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOVdqaS1vQmZmcGY1RFI5eFJEeVFzaVlDeTdkUzNKUnFfbUxXaXpwWjJsUUpkTHc0MElieUpodlFjWmV4TldYYWNzZWI4OTcyaHZwRVhSRnQ5ZjFna3lnaDI1ZHdTT3J4bUZOVjN3VThRQndoa09rVWJKbUVEdkNPZkZWdnR6ZXJrZzQ2MmsyN1I?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-exploration_production-2026-12-17-1",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "exploration_production"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "EQT and Range Resources agree to merge, consolidating Appalachian gas",
+   "summary": "Range Resources agreed to merge with EQT after rejecting it 11 times, creating a larger Appalachian gas producer. The deal extends the E&P consolidation wave into gas names positioned for LNG export demand. It mainly affects EQT and RRC.",
+   "evidence": "Hart Energy: Range told EQT 'No' 11 times before agreeing to merge",
+   "sources": [
+    {
+     "title": "Range Told EQT ‘No’ 11 Times Before Agreeing to Merge—Analysis - Hart Energy",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzhaa1BJQjdsREhHQmdVdHRJT19qYVZZQWJjYnBHZlZJeHp4WnlYNmxYdkZtQ0xUXzZUNVJhRWU1RlJMMXdBLThlS2d4YkE0T2w3WkRDcDNYRVlHcm5QUF9TcE1QRlFpX2VmUlowaW82UEdHVHB2RkhtNzFBb2s2aElfbERBZjVvYUxQeVZjVHVvUQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-refining-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "refining"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Marathon Petroleum and MPLX close sale of Minnesota and North Dakota refineries to CVR",
+   "summary": "Marathon Petroleum and MPLX completed the divestiture of their Minnesota and North Dakota refineries and related midstream assets to CVR, for about $4.1 billion on the refinery sale. The deal reshapes the largest member's footprint toward its core coastal and Midcontinent system. It also roughly scales up CVR Energy's Midcontinent refining exposure. Industry capacity is unchanged; ownership is concentrated differently.",
+   "evidence": "Marathon Petroleum Closes $4.1 Billion Refinery Sale to CVR",
+   "sources": [
+    {
+     "title": "Marathon Petroleum Closes $4.1 Billion Refinery Sale to CVR - StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMU1Ib0d3MFdkWFd4R3NHVzluSUpwUzBGeDZIUUNLbnBXSXRyTklNbmVVcmhWZFpGbkFXNFlTczluaGRPcTU3VUxBTzBpYXVBQWg1X1ZqVDlqN1l1TmxIRWZFb2taR0R6cXZBSndRN3lSRHV2N0thWFlKZHpFeEJhOWhPQWtkc0xJNFFYV2d4TnA0TnV3NUtWMDJsOTdYNEo2WjlwRGFTNmI5eVo0M2tudGRFazhQWkUzWkZR?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-midstream-2026-12-20-0",
+   "date": "2026-12-20",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "midstream"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "tech_cycle",
+   "title": "Oracle/OpenAI Project Jupiter gas pipeline delayed again to May 2027",
+   "summary": "The natural-gas pipeline meant to serve Oracle and OpenAI's Project Jupiter data-center campus has been pushed back again, now to May 2027. The delay is a small setback to the data-center gas-demand narrative that has supported midstream sentiment. It affects only the project sponsors, not the group's existing fee-based volumes.",
+   "evidence": "Pipeline in-service date delayed again, to May 2027",
+   "sources": [
+    {
+     "title": "Oracle and OpenAI’s Project Jupiter Gas Pipeline Is Delayed Again, to May 2027 - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYWdrUkhoa2p0T2l0SElCeEFyY1l2TmZWeDhVRGJzNnctZ3BQZkM2YkNNb1Q5a1ZEWFpzMjFxclVOVUNLbDFsUDRRWU95azhkZDBtRmcxVjloRm92endHTzVNSWNabHpGQkFIVlZ0MktCX1NNV1RNTnpTOTJUZWpNMC0zREwxZ21ZZ2tSM2F6VGFqMDI0ZFhNZ3dBSlRId2hNdWxweGp1Qm9NQmtIWUd0c3RQUzIxQVFJR3pMMA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-oilfield_services-2026-12-18-0",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "oilfield_services"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Baker Hughes closes out oilfield services earnings with lower quarterly profit",
+   "summary": "Baker Hughes reported lower quarterly profit, the last of the big three service providers to report. It confirms a weak earnings round for the group even as the Iran-war oil rally lifts crude prices. Halliburton separately hit a 52-week low this week, consistent with pressure across large-cap services.",
+   "evidence": "Baker Hughes reported lower quarterly profit, rounding out oilfield services earnings",
+   "sources": [
+    {
+     "title": "Baker Hughes Rounds Out Oilfield Services Earnings With Lower Quarterly Profit - EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZXB3WmVoeFp3cGNBSy1RdDZjajFndm9DVDNjbm1XQkxPVXFMS09RbGJRQS1jM3EyNERyR1pacWljMFYwS1V2dEpRVmE4SE40X1JGTTZnSlBwaG1yMDlnX1ZaQnFyelZ1SFZuME52OFN3RlVGSk9acFExbHljNFpELTBRc2NlWmxLM0RrTU1XQjFJQlpPREwxWGtXbEYyWnB4TWdjNk56V3N2bmM4ZGc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-new_energy_power-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "new_energy_power"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "tech_cycle",
+   "title": "Amazon nuclear deals with X-Energy and Vistra spark rally in nuclear power stocks",
+   "summary": "New Amazon agreements involving X-Energy and Vistra lifted nuclear-exposed power stocks, with Vistra surging. The deals extend the pattern of hyperscalers contracting nuclear generation for data centers, which supports independent power producer and SMR valuations.",
+   "evidence": "IBD: 'X-Energy, Vistra Surge As Amazon Deals Spark Nuke Stocks'",
+   "sources": [
+    {
+     "title": "X-Energy, Vistra Surge As Amazon Deals Spark Nuke Stocks - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHc5c012SFdHS1pJOXI1eVhBVlNRelhoS0ZrX2QtU2tMYWhwd3gzWUxSSU1HeGtJQ1BabU9EbmdtTDFGajNsOW96ZFBWNFNBc0x5OGxhcG1aNGR0ai1sT09Fcnp5YkpTOUhuSEFYVnpWaV9jWlRKVElqWGpVaGQ3eWxldm9PVDQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-new_energy_power-2026-12-18-1",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "new_energy_power"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Radiant Kaleidos microreactor reaches criticality as private microreactor funding swells",
+   "summary": "Radiant's Kaleidos microreactor reached criticality on Standard Nuclear fuel, and a separate DOE approval lets a startup run a reactor powering an NVIDIA system. Antares raised $465 million for military-base reactors. These advanced-reactor milestones de-risk the SMR theme for OKLO, SMR and LEU, though the companies involved are private peers.",
+   "evidence": "Antares raises $465 million as Radiant and Valar hit microreactor milestones",
+   "sources": [
+    {
+     "title": "Antares raises $465 million as Radiant and Valar hit microreactor milestones - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iM3VCSnhkYzZMRkVMNHk1V3pOdmRvMFAyMnAxWEpFWm1NNVJCTGpKb2VnNHBMbXRpNmtvZU1VS0lYN2xaOEtJY1ZHMlp2NEhJTHpiV0lHWmFkZ3doaGVjdHBNT1ltSS1SaEZZcWZEZFdYQ2E1SGQwZGczWQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-net_lease_specialty_reits-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "real_estate",
+   "subindustries": [
+    "net_lease_specialty_reits"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Realty Income plans UPREIT reorganization effective January 2027",
+   "summary": "Realty Income (O), the sub-industry's largest member, announced it will reorganize into an UPREIT structure through a holding company reorganization, with the change taking effect in January 2027. An UPREIT lets the company issue operating partnership units, so sellers can contribute property tax-deferred. That widens O's acquisition toolkit but does not change current earnings.",
+   "evidence": "Realty Income plans UPREIT restructuring effective January 2027",
+   "sources": [
+    {
+     "title": "Realty Income (O) Plans UPREIT Restructuring Effective January 2027 - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONGZ1R09IdU44bXpjZURjRFRLN2d5MUplTXozNWJ2UmJQdXZNa292VzJnVndDdDNOSTk3OTItajA1RjVlZUhpTzVkVjFZdkMwSkJ1OG42NHQwU2pTOWVrYVQ5d2t1NHF1RmxhYm1KdGNCS1VfOE9HRTI2WG5GcjVGNzFMdDNXVFJnRmJtUnpIbWhOdW9oV3BfS09TYU8yU0dYdGItOU93aw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-lodging_reits-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "real_estate",
+   "subindustries": [
+    "lodging_reits"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Host Hotels enters two Charlotte hotel joint ventures with White Lodging",
+   "summary": "Host Hotels & Resorts, the largest lodging REIT, expanded into Charlotte through two hotel joint ventures with White Lodging. It is an incremental capital deployment by the sub-industry's bellwether rather than a sector-wide change.",
+   "evidence": "Two Charlotte hotel JVs with White Lodging announced by HST",
+   "sources": [
+    {
+     "title": "Host Hotels Expands Charlotte Presence Through Two Hotel Joint Ventures - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzNaSmJNbEZBem5IUmdxM2pZSGFDSnhVNU94cjVYaE9wUmdCNEJPbzJ6NTVRR1NEZGtFeWx0MnFSc21vd01DLUFXeHp4X0tpdzdBalcxbXAxZVpsOU9mTmFkUDVtS2NIWEcyekdBSmowRUxVeTYtX2lieGJBM05Yb285cUt1ZHZQZ2lIekY3UzV4dzhvS0F6bU9GQ0tDOGtBWkdidHYtN2NHdVF0YUhpTGpweDlPSUNOcWhXUG1QYlNmbmNZa1E?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-lodging_reits-2026-12-18-1",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "real_estate",
+   "subindustries": [
+    "lodging_reits"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Ryman Hospitality keeps Opry Entertainment stake; shares fall 4.8%",
+   "summary": "Ryman Hospitality Properties decided to retain its stake in Opry Entertainment rather than monetize it, and the stock fell 4.8% on the day. The move affects one member's capital allocation and leaves non-core exposure on its books.",
+   "evidence": "RHP stock down 4.8% on the day",
+   "sources": [
+    {
+     "title": "Ryman Hospitality (RHP) Stock Is Down 4.8% Today: Keeps Opry Entertainment Stake - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVIzdUtqNmZ3T0xZZ2NkUGVVeVkzdGlBVmVBOHFocmhEUDI4T0o0TzZoUGlrYmg4YjRIVGFOTWszTzhwMGFOVDEwR3NFdURzM055ZzhOWFk4UDZQSXFXcldJWkczVW9IQUdmV0RSQ21iOVVZX0pTSVRMdEtIaDdVREtJdC1XUFBSSWVoeURvM1E1S3kyVUpwQzlVaE5UWW4wRzBQTTY0VVJvamI1Y0FUU3djNHo?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-mortgage_reits-2026-12-21-0",
+   "date": "2026-12-21",
+   "end_date": null,
+   "sector": "real_estate",
+   "subindustries": [
+    "mortgage_reits"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "earnings",
+   "title": "Starwood Property Trust cuts its dividend by 31%",
+   "summary": "Starwood Property Trust (STWD), one of the largest commercial mortgage REITs, cut its dividend by 31%. It follows Blackstone Mortgage Trust's 36% cut in November and points to continued strain on commercial real estate credit and distributable earnings. Commentary is now questioning whether agency mREIT AGNC's 18% yield is sustainable.",
+   "evidence": "Starwood slashed its dividend by 31%",
+   "sources": [
+    {
+     "title": "Starwood Just Slashed Its Dividend By 31%. Could AGNC's 18%-Yielding Monthly Payout Be Next in 2027? - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEc4MzhlUUtOWjJvcnNTNzN4UVdzZlhkTlVBSExHcm53N05ScW9SQVlDdEYtX0RDTjEzaExVaHdRVDlLRHFNNmh6MmRhcmlwSXR4b1NYcHRIQUVGWTNsZlpVRDJPTEVsME50QnV3M2tEemRycVBidVBvUkdtSXdfenMySDRyRUdJY0k3LWV5eUdFYjQ1TzZpNjdKUzBrMHc4QmJGVGMtSUhtaHF5UTRGdkFzLUdCLTZXc0RrT3RvRnJlOVV5NHd1VGo5YW96dWppSnF1NjJ3?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-banks-2026-12-20-0",
+   "date": "2026-12-20",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "banks"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Trump DOJ debanking report names JPMorgan and Bank of America",
+   "summary": "A Justice Department report on 'debanking' named JPMorgan and Bank of America, the two largest members of the group. Commentary described it as a new regulatory overhang for bank stocks, alongside a separate DOJ probe referenced for BAC.",
+   "evidence": "DOJ debanking report names JPMorgan and Bank of America",
+   "sources": [
+    {
+     "title": "Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang - TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjJhVFh5YkptQWYyWXctTVMyTU02akgzVTJHNG1Xak5pcGVjandxdW02R1RDQXBpaXF6QVBIWGFVaVJtRWZILWl0NkIzUW5BejU0aGVkVS1yRU44WnNESzU1TzktRUp3ZTVRbERETmJ0bHJvWF8zRzgzMTBCUTBRUENGZVo5U2l2LWJZWWZsNTdRNEdWM283VnpyUU9wVnIxT2FXanlOdW51MHRyNGFBWlN4ekpyUlBSNnpYRTBWYUhlUHpmVFF6bA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-banks-2026-12-15-1",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "banks"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Bank of America and seven other banks settle muni bond case for $408M",
+   "summary": "Bank of America and seven other banks agreed to pay $408 million to US cities to settle a municipal bond case. The cost is small relative to large-bank earnings and resolves a legacy litigation item.",
+   "evidence": "$408M settlement paid by eight banks to US cities",
+   "sources": [
+    {
+     "title": "Bank of America, seven other banks to pay $408M to US cities in muni bond case (BAC) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQU1nRWxlRFprdE1hSUdkaFlvaV9Bc0ttQU1hUzdEN0V5cFFrUGFpaEtfZ1hSWThJZzJreXMwXzBwbk1OckQ5OF8xV0ZMMGtjMndabVZhdDZhd0QtMGtsbFJxaGxpSy1pUWRVelFWalA3bEx3NGVQU3NQZ1A0LVRKdXpxbExzVFI5eUhlNWFoQmtpMG5RcmNlVC1jb0h4d3VINUxrdlplUzE3VFJsc2xqWmM0UHc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-capital_markets-2026-12-16-0",
+   "date": "2026-12-16",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "capital_markets"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Retail trading volumes climb as US exchanges move toward 23-hour trading days",
+   "summary": "Retail platforms report rising trading volumes as US exchanges move toward near-round-the-clock, 23-hour sessions. Longer hours would add transaction and market-data revenue for exchange operators such as NDAQ and ICE. Retail brokers such as SCHW and IBKR would also gain trading activity.",
+   "evidence": "US exchanges moving toward 23-hour trading days while retail platform volumes climb",
+   "sources": [
+    {
+     "title": "Trading Volumes Climb at Retail Platforms as U.S. Exchanges Move Toward 23-Hour Days - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOak5WQ2FMNnJrRTRWeHBEcjFWVDJzaS1GREdKYURFRlpFbEJyajZrYlRoWWw1UzRaX2p4NVQ4MGIxcnpHcEZadk1PQlVLOHhxR3pfV25XMDFMY2lGRTFzUVFOMnBBYWdBTkNFci1ZbkVDdjg0UkdMbkxMdHhtZGw5Zm84ckZkMFpEdGhqS2ZtU21KWmdKWU5XMjNFOEpsLW85NDFNOTFR?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-insurance-2026-12-18-0",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "insurance"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Progressive agrees to buy Fetch Pet Insurance for about $1.2 billion",
+   "summary": "Progressive, the largest US auto insurer in the group, agreed to acquire Fetch Pet Insurance for about $1.2 billion in cash, expanding into pet coverage. PGR shares climbed on the news. The deal is small relative to Progressive's size and adds a cross-sell product line rather than changing the sub-industry's economics.",
+   "evidence": "Progressive to acquire Fetch Pet Insurance for about $1.2 billion in cash",
+   "sources": [
+    {
+     "title": "Progressive to acquire Fetch Pet Insurance for ~$1.2B - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVdlU3ZDZ0JVTDktOHAyZ1RMTzk1LXlWd1AwOTl6VG52eWlhcHZPcU55bVkyLUQ5enB6M1NHM0ZNYmxmNnZDLXpQd0tUdjF3MEV5Z085dDJCcjFJLXRfTC1RR3pNVTVhT0ZESFR0MGJlLXIzeXQtNTNXMUtHWHZMRndDUWI1RmtseTBMT1hLR2FSdlh1c21aZDRYb1JoRFgwdjJ6aXFiTl82MmtiQmtYNUtEQUc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-insurance-2026-12-17-1",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "insurance"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Progressive's November earnings decline year over year on rising expenses",
+   "summary": "Progressive reported November monthly results with earnings down year over year on escalating expenses. The print signals margin normalisation in personal auto after peak profitability. Wells Fargo lowered its PGR price target to $193 the following day.",
+   "evidence": "Wells Fargo lowered PGR price target to $193",
+   "sources": [
+    {
+     "title": "Progressive's November Earnings Decline Y/Y on Escalating Expenses - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXh5bUZZUktSRlo3dVRETHZFYTRjX2RqYm53ZTdqTU5COVVzVGwwcHBhZUpQTGpaYk0yVFZBZk1DMHdsRTVaYlU1R2I1bk4zUmZUdTZ3S25WWjBEbV9US0JSUkIzaGdQaVBWcFQ2MUJBeF9YRFJOWXg2ZUlUZ05QNFJINVpPNWFHU1U3NGpNSENwdXdRSk4zSjcwUXZCdzJjZEVyd1pMR2gzdWczY05pSndRSVM1c2QwbnZwNG9uOA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-insurance-2026-12-15-2",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "insurance"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "positioning",
+   "title": "Chubb walks away from over $800 million of business as commercial pricing softens",
+   "summary": "Chubb disclosed it gave up more than $800 million of business rather than write it at inadequate rates, and its shares slipped as softer insurance pricing weighed on the outlook. The move signals the commercial P&C cycle is turning soft, pressuring premium growth across commercial writers such as CB, TRV, WRB, ACGL and HIG.",
+   "evidence": "Chubb gave up over $800 million in business",
+   "sources": [
+    {
+     "title": "Chubb (CB) Gave Up Over $800M in Business. Here’s Why. - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkViU2NNMlhJVElWaDFyWkJXbC01VnJSTnB6UXVKZTR6QlBjX1lKcFF2dG5jQmQyRjAwWGNvYWdEOV83VllRelpseGQ4Mi1PYTJfNXdEaVdObGhvMjNzZ3h0T3JJMXBvSHhVVW9jRDJUTXpIeS10T0RBUVVkQWRUSEE0NU5IdnFSM3gwcDlHZ1hQZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-regulated_utilities-2026-12-19-0",
+   "date": "2026-12-19",
+   "end_date": null,
+   "sector": "utilities",
+   "subindustries": [
+    "regulated_utilities"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "FERC complaint filed against Southern Company",
+   "summary": "Coverage reports a FERC complaint involving Southern Company, the group's second-largest member, and asks whether it weakens the data-center-driven growth case. The outcome is unresolved, so for now it is a regulatory overhang on SO rather than a hit to earnings.",
+   "evidence": "Simply Wall St: 'Does FERC Complaint Change The Bull Case For Southern Stock (SO)?'",
+   "sources": [
+    {
+     "title": "Does FERC Complaint Change The Bull Case For Southern Stock (SO)? - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZEpNanJOSXI1aHNKM1hRTTAwbUMwWk5DV0hKSGRHYjBYRXNIME9LUzJ1T2F5MzF6TExOWmxtbVQ5YkdLTnY4S2xaTnpWOS03bklNV0s2cUR1NEtCclk5azhlMWUxX2Nnem1SZVZ4WmZxMy1Hd1FfRWtnbmxPb18zS1ZsS1c5OWlZdVZVTS1DV2pabmNDU2xMazg0TGJVRWpBbUxKcnRyX1VJYkhHcnRFdm0zYVFfWmV6V2p2U18yUmHSAcYBQVVfeXFMTnM0YkxTN1VMVk8xb0g5QXBDbU95S2d6Y1ZfdHpnOWU0STVRY1k0ZFhjNW9DM3oxQXRLRC11aXNEWGdIMWhUcTc3QUlNY1RZS3dvZVU1SFU4ZjdpR3E1UHQ3ZTVwRHZDdXkzbnFfX1ZUR0NUYUQ2enpZXzdjamhlaUw1VTZwU1NweUttMmtXc2h4VU1VNVh4NWJISTRrRll0V3N0UlFxVnRnbGNQRVRGYnJDUTVRZnlGdXBQZl9kYXNOV3FETEZn?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-regulated_utilities-2026-12-22-1",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "utilities",
+   "subindustries": [
+    "regulated_utilities"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Dominion Energy reaches surcharge deal",
+   "summary": "Dominion Energy reached a surcharge settlement. Coverage questions the stock's valuation after the deal. The settlement adds regulatory clarity on cost recovery for one mid-sized member.",
+   "evidence": "Yahoo Finance: 'Is Dominion Energy (D) Stock Priced Right After The Surcharge Deal?'",
+   "sources": [
+    {
+     "title": "Is Dominion Energy (D) Stock Priced Right After The Surcharge Deal? - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXBzZWZjZzNTUE4waERoWG1TTUkxRER5U2gwSU04NE1ubzJTMExkajNuSVNMY21UOXdsVE0tYkNobm9vWElXLWxJU1lOVzlfRkFobUJtRFVnNnk0M2tBRXd4ekpuanY5MV83b254ek12WEZXWnIyZWw0T0xWcHJSMmdxYk8yY21nbmFVX1FxazhLckhMOS1yU0JxVQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-metals_mining-2026-12-17-0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "sector": "materials",
+   "subindustries": [
+    "metals_mining"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Steel Dynamics and Nucor guide Q4 earnings higher on firmer steel prices",
+   "summary": "Steel Dynamics projected strong fourth-quarter earnings on higher steel prices, and Nucor lifted its earnings guidance in the same window. Both point to a firmer US flat- and long-steel pricing environment that also supports peers such as CMC, RS and CLF.",
+   "evidence": "STLD projects strong fourth-quarter earnings on higher steel prices; Nucor lifts earnings guidance",
+   "sources": [
+    {
+     "title": "STLD Projects Strong Fourth-Quarter Earnings on Higher Steel Prices - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUZRTmRSaHgyeU1JelpXb1pWbEctdHdFSkVFNThRQ2NrMjc4SEV3Qm5KZ1RQQWpjUml3bnpYUW5UQ21YRjZHUXgwVWJieUd6TjdMMzh0dmJ3SjFEQTJWa0lscmx6Y085bk9fRUJ5Z2FFNTdHX2xwMlhCRm5hTk9iV3lpWWxZSEhwY2x2d3FUZ1pDTllCd2VyUHBXaURNM1FrdVhDUEVjN3dCZnJrSTNLX3hWUUFPc1FyVFhmdEs5S2E?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-metals_mining-2026-12-18-1",
+   "date": "2026-12-18",
+   "end_date": null,
+   "sector": "materials",
+   "subindustries": [
+    "metals_mining"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "commodity",
+   "title": "Copper jumps toward $5.48/lb, lifting Freeport and copper miners",
+   "summary": "Copper prices rose toward $5.48 a pound, lifting Freeport-McMoRan, which gained about 5%. The higher copper price supports earnings for FCX, SCCO, TECK, HBM and the diversified majors, against a backdrop of a weakening dollar.",
+   "evidence": "Copper's jump toward 5.48 a pound; FCX up 5.0%",
+   "sources": [
+    {
+     "title": "How Copper's Jump Toward 5.48 a Pound Lifted Freeport-McMoRan (NYSE:FCX) on the S&P 500 - kalkine.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi1xa0FmaU96aFhKbXJ3aE03elFwLXRwTkM2VUpiM09fa0IyeHR4T0VCWTM3UHY5MW5rQmRFTEdBVFRBengwcWdUZGgwYlBTNHlaNW1oenUtYWhkU3FaanE2V0VaU3B0dVJ2c2ZNaWNaR3hTSHcwczNMbmhZYk5CN0p4OHlPMzV5SWszbExmajlRQW1kTlRoY3hjbUJEQThCYnJOVXh6QVBURTBTSWc0dmJEWQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-gold_miners-2026-12-15-0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "materials",
+   "subindustries": [
+    "gold_miners"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "rates",
+   "title": "Gold miners slide as gold retreats on firming Fed-hike bets",
+   "summary": "Gold fell as markets priced in Fed rate hikes and the dollar strengthened, and gold miners dropped with it. Wheaton Precious Metals fell 5% and Agnico Eagle 6%. Separate coverage notes Newmont is 23% below its August high, so the sector's margin tailwind is fading.",
+   "evidence": "Wheaton Precious Metals sank 5% and Agnico Eagle fell 6% as gold miners slid.",
+   "sources": [
+    {
+     "title": "Wheaton Precious Metals Sinks 5%, Agnico Eagle Down 6% as Gold Miners Slide With the Market - TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVQya2lBY3EwU0F5VncySTM4Vy11akNQQjY0YVY4N3MzSEY4UkVQdk93Zk1xamk2MjdXcmIwNTlKLWJTaDMtTXp5M3pnNTBiS2gxR2lKaGUxVms2aDlFOTRSaUVWNkRlYWNYT2dDQlE4ZTRoWmx1OVVtS3FkLXNKTUFTd3ZkRlRMWmlhaDNDTVozWWhUVFdnRjUwdGFES2F0ZlNseVFwdGtxMEl3SEwyaW1VUEk?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-gold_miners-2026-12-15-1",
+   "date": "2026-12-15",
+   "end_date": null,
+   "sector": "materials",
+   "subindustries": [
+    "gold_miners"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "macro",
+   "title": "Reserve Bank of Australia sells almost half its gold reserves",
+   "summary": "Australia's central bank sold nearly half its gold holdings. This dents the central-bank buying narrative that has been a key support for gold prices. The volume is small relative to global official demand.",
+   "evidence": "Australia central bank sells almost half its gold.",
+   "sources": [
+    {
+     "title": "Australia central bank sells almost half its gold - The Northern Miner",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjFVbWd2RlduYTZxbVhpZmd4WTVBWF9QNXhpNlJVRTl5ZkxvM0s3OE5xczk0Sy1SVDBvTWMzWlV2RGg0Y3lYdmxBakRaZEs3Qi1PUzhHNTJvcEx4aHlRSEduT0M3T0JxMlU3eHJ2X1luZUc5OTNoX0RDNVlFV0gya3djbVVDb1Vha29TUEVIQkstOWJSUUhtendfLTE?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-22",
+   "model": "claude-opus-5-5"
   }
  ]
 }

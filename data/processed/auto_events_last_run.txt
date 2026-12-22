@@ -1,129 +1,128 @@
-run 2026-11-12 00:08 model claude-opus-5-5
-defense: 25 headlines, 2 recent known events
-  + defense 2026-11-10 RTX guides to 2027 growth on a $340 billion backlog at the Baird conference -> e=1.0 p=2 b=2 c=3
-commercial_aerospace: 23 headlines, 3 recent known events
-  + commercial_aerospace 2026-11-09 Boeing to cut 5% of its commercial aircraft workforce as 737 MAX delays persist -> e=-0.5 p=2 b=2 c=3
-  + commercial_aerospace 2026-11-10 TransDigm's fiscal 2027 outlook signals a profit squeeze -> e=-1.0 p=1 b=1 c=3
-transportation: 24 headlines, 2 recent known events
-  + transportation 2026-11-11 CSX targets higher prices and more freight in 2027 as trucking capacity tightens -> e=1.0 p=2 b=2 c=2
-  + transportation 2026-11-09 DOJ to review Union Pacific's $72B Norfolk Southern acquisition -> e=0.5 p=3 b=1 c=1
-machinery: 26 headlines, 1 recent known events
-electrical_equipment: 14 headlines, 3 recent known events
-  + electrical_equipment 2026-11-05 Eaton posts record Q3 sales and raises its 2026 outlook again on data-center dem -> e=1.5 p=2 b=2 c=3
-industrial_distribution: 6 headlines, 1 recent known events
-building_products_construction: 1 headlines, 0 recent known events
-professional_services: 13 headlines, 2 recent known events
-  + professional_services 2026-11-08 Strong US jobs report puts payroll and staffing names back in focus -> e=0.5 p=1 b=2 c=3
-waste: 17 headlines, 3 recent known events
-  + waste 2026-11-11 Major waste companies spent $1.2B on Q3 2026 M&A, led by GFL -> e=0.5 p=2 b=2 c=3
-pharma: 24 headlines, 0 recent known events
-  + pharma 2026-11-09 Lilly's oral obesity pill Foundayo wins Phase 3 in obstructive sleep apnea -> e=1.0 p=3 b=2 c=2
-  + pharma 2026-11-06 J&J wins FDA approval for first dual-targeted head and neck cancer therapy -> e=0.5 p=3 b=1 c=3
-biotech_large: 22 headlines, 0 recent known events
-  + biotech_large 2026-11-07 Q3 earnings: Amgen and Vertex raise guidance, Regeneron posts strong quarter -> e=1.0 p=1 b=2 c=3
-  + biotech_large 2026-11-08 Regeneron single-dose CIDEB siRNA cuts liver fat up to 80% in MASLD -> e=1.0 p=3 b=1 c=2
-biotech_smid: 25 headlines, 1 recent known events
-  + biotech_smid 2026-11-09 Ionis falls 27% after cutting Tryngolza revenue forecast, following pelacarsen t -> e=-1.0 p=2 b=1 c=3
-  + biotech_smid 2026-11-05 Ultragenyx secures two FDA approvals -> e=1.0 p=3 b=1 c=3
-life_sciences_tools: 12 headlines, 1 recent known events
-medical_devices: 13 headlines, 2 recent known events
-  + medical_devices 2026-11-11 Boston Scientific issues global recalls across key device lines -> e=-1.0 p=1 b=1 c=3
-managed_care: 8 headlines, 0 recent known events
-  + managed_care 2026-11-05 UnitedHealth sheds $14 billion in a single after-hours session -> e=-1.5 p=1 b=2 c=3
-  + managed_care 2026-11-05 Democrats sweep the 2026 midterms -> e=-0.5 p=2 b=3 c=2
-  + managed_care 2026-11-09 Humana raises 2026 profit forecast as medical costs ease in Q3 -> e=1.0 p=1 b=1 c=3
-healthcare_facilities_services: 2 headlines, 1 recent known events
-healthcare_technology: 27 headlines, 1 recent known events
-  + healthcare_technology 2026-11-06 Hims & Hers signs direct deal with Eli Lilly to offer branded weight-loss drugs -> e=1.5 p=3 b=1 c=3
-  + healthcare_technology 2026-11-09 Hims & Hers Q3 loss, gross-margin decline and full-year guidance cut -> e=-2.0 p=1 b=1 c=3
-semiconductors: 26 headlines, 3 recent known events
-  + semiconductors 2026-11-09 Nvidia falls on probe into CEO Jensen Huang's affair, reported as a possible spy -> e=-1.0 p=1 b=2 c=1
-  + semiconductors 2026-11-05 Semiconductor index sinks 11% in a day as Nvidia and AMD lead the AI chip sellof -> e=-1.0 p=1 b=3 c=2
-semicap: 27 headlines, 0 recent known events
-  + semicap 2026-11-09 Lam Research announces $25 billion buyback amid semicap rebound -> e=0.5 p=2 b=1 c=3
-  + semicap 2026-11-05 Semicap sell-off as investors reprice equipment growth -> e=-0.5 p=1 b=3 c=2
-memory: 28 headlines, 2 recent known events
-  + memory 2026-11-05 Lawmaker's call for an AI pause extends the memory and storage rout -> e=-1.5 p=2 b=3 c=1
-  + memory 2026-11-11 CoreWeave's earnings surprise revives the AI trade; memory stocks surge -> e=1.0 p=2 b=3 c=3
-application_software: 31 headlines, 2 recent known events
-  + application_software 2026-11-10 Anthropic's new AI tools reignite agent-disruption fears; ServiceNow falls 5% -> e=-1.0 p=2 b=2 c=2
-infrastructure_software_cyber: 27 headlines, 2 recent known events
-  + infrastructure_software_cyber 2026-11-05 AI regulation fears trigger a cybersecurity and software rout -> e=-1.0 p=2 b=2 c=1
-  + infrastructure_software_cyber 2026-11-09 Microsoft exits AI cloud deal with Oracle -> e=-2.0 p=2 b=1 c=3
-  + infrastructure_software_cyber 2026-11-11 CoreWeave results lift software and security stocks -> e=0.5 p=1 b=2 c=3
-it_services: 26 headlines, 1 recent known events
-  + it_services 2026-11-10 IBM ends visa and green card sponsorship for most IBM Consulting roles -> e=-1.0 p=2 b=2 c=3
-  + it_services 2026-11-05 EPAM beats Q3 2026 expectations; AI-native services drive growth -> e=1.0 p=2 b=1 c=3
-internet_platforms: 29 headlines, 3 recent known events
-  + internet_platforms 2026-11-05 Google, Meta and TikTok sue to block California youth social media law -> e=-1.0 p=3 b=2 c=2
-hardware: 14 headlines, 3 recent known events
-  + hardware 2026-11-05 Networking rout: Cisco falls 7% on Morgan Stanley downgrade, Arista down 10% -> e=-1.0 p=1 b=2 c=2
-  + hardware 2026-11-09 Arista backs $18.5 billion 2027 outlook with $11.4 billion supplier commitments -> e=1.5 p=2 b=1 c=2
-apple: 40 headlines, 0 recent known events
-  + apple 2026-11-11 UBS data: iPhone 18 Pro wait times near zero -> e=-0.5 p=1 b=3 c=2
-  + apple 2026-11-05 Apple caps internal AI spending under John Ternus -> e=0.5 p=2 b=3 c=2
-  + apple 2026-11-04 Apple jumps 5.3% as Big Tech rallies on midterm results -> e=0.5 p=2 b=3 c=2
-fintech_payments: 24 headlines, 0 recent known events
-  + fintech_payments 2026-11-05 Democratic Congress and bitcoin slide hit crypto-exposed and consumer fintech -> e=-1.5 p=2 b=2 c=2
-telecom: 11 headlines, 1 recent known events
-internet_retail: 2 headlines, 1 recent known events
-autos: 29 headlines, 1 recent known events
-housing: 4 headlines, 2 recent known events
-travel_leisure_restaurants: 2 headlines, 3 recent known events
-apparel_luxury: 9 headlines, 1 recent known events
-  + apparel_luxury 2026-11-05 Ralph Lauren Q2 beats on strong Asia sales and higher margins -> e=1.0 p=1 b=1 c=3
-specialty_retail: 9 headlines, 0 recent known events
-food_beverage_tobacco: 26 headlines, 0 recent known events
-  + food_beverage_tobacco 2026-11-08 Coca-Cola raises its full-year outlook -> e=1.0 p=1 b=1 c=3
-household_personal: 29 headlines, 1 recent known events
-staples_retail: 9 headlines, 1 recent known events
-integrated: 29 headlines, 0 recent known events
-  + integrated 2026-11-09 Seven OPEC+ producers keep December output unchanged; crude opens lower -> e=0.5 p=1 b=3 c=3
-  + integrated 2026-11-08 BP lifts divestment target to $9 billion amid Whiting standoff and softer crude -> e=0.5 p=2 b=1 c=3
-exploration_production: 24 headlines, 0 recent known events
-  + exploration_production 2026-11-05 EOG Q3 2026 beat on record volumes, raises dividend 8% -> e=0.5 p=1 b=1 c=3
-  + exploration_production 2026-11-09 Devon Q3 2026: record production and $2 billion free cash flow -> e=0.5 p=1 b=1 c=3
-refining: 30 headlines, 0 recent known events
-midstream: 20 headlines, 0 recent known events
-  + midstream 2026-11-05 Energy Transfer Q3: earnings miss but full-year guidance raised and distribution -> e=0.5 p=1 b=1 c=3
-oilfield_services: 26 headlines, 1 recent known events
-  + oilfield_services 2026-11-11 NOV cuts earnings guidance as Iran war raises costs and snarls deliveries -> e=-1.0 p=1 b=1 c=3
-  + oilfield_services 2026-11-07 Oil rally from Iran war fails to spur drilling, squeezing services firms -> e=-1.5 p=2 b=2 c=2
-new_energy_power: 13 headlines, 1 recent known events
-  + new_energy_power 2026-11-09 NRG sells $4B of gas plants at 8.0x EBITDA, setting a private-market price check -> e=0.5 p=2 b=2 c=3
-  + new_energy_power 2026-11-11 Constellation pursues hybrid capacity contracts alongside nuclear uprates -> e=1.0 p=3 b=2 c=2
-industrial_logistics_reits: 9 headlines, 0 recent known events
-data_center_tower_reits: 14 headlines, 1 recent known events
-  + data_center_tower_reits 2026-11-11 Iron Mountain raises dividend 15% as data center revenue surges 34% -> e=1.0 p=2 b=1 c=3
-residential_reits: 10 headlines, 0 recent known events
-  + residential_reits 2026-11-06 Q3 apartment REIT guidance splits: Sunbelt MAA cuts, coastal Essex raises -> e=-0.5 p=2 b=2 c=3
-office_reits: 7 headlines, 0 recent known events
-retail_reits: 15 headlines, 1 recent known events
-  + retail_reits 2026-11-06 Simon Property Q3 FFO beats on leasing strength; 2026 FFO guidance and dividend  -> e=1.0 p=1 b=2 c=3
-net_lease_specialty_reits: 13 headlines, 1 recent known events
-  + net_lease_specialty_reits 2026-11-10 Q3 net lease prints: W. P. Carey raises AFFO guidance, NNN core FFO rises -> e=0.5 p=1 b=2 c=3
-healthcare_reits: 27 headlines, 0 recent known events
-  + healthcare_reits 2026-11-06 Q3 2026 prints: Ventas lifts 2026 outlook on senior housing growth; Omega raises -> e=1.5 p=2 b=2 c=3
-self_storage_reits: 8 headlines, 1 recent known events
-lodging_reits: 10 headlines, 1 recent known events
-  + lodging_reits 2026-11-08 Park Hotels Q3 2026: occupancy grows and renovation strategy advances; Hawaii an -> e=0.5 p=1 b=1 c=3
-mortgage_reits: 7 headlines, 0 recent known events
-  + mortgage_reits 2026-11-09 Blackstone Mortgage Trust cuts its dividend by 36% -> e=-1.5 p=2 b=1 c=3
-real_estate_services: 18 headlines, 0 recent known events
-  + real_estate_services 2026-11-11 CRE brokerages cut Q4 capital markets forecasts -> e=-1.0 p=1 b=3 c=2
-  + real_estate_services 2026-11-06 CBRE completes $1 billion senior notes offering to fund Onnec acquisition -> e=0.5 p=3 b=2 c=3
-banks: 27 headlines, 0 recent known events
-capital_markets: 28 headlines, 0 recent known events
-  + capital_markets 2026-11-09 Morgan Stanley buys Vinyl Equity to capture IPO-linked wealth -> e=0.5 p=3 b=1 c=3
-insurance: 26 headlines, 0 recent known events
-  + insurance 2026-11-08 Berkshire Hathaway Q3 profit falls 28% as investment gains shrink; revenue beats -> e=-0.5 p=1 b=2 c=3
-regulated_utilities: 29 headlines, 1 recent known events
-  + regulated_utilities 2026-11-05 Q3 2026 utility earnings: Dominion reaffirms guidance, Duke beats, PPL lifts gro -> e=1.0 p=2 b=2 c=3
-chemicals: 22 headlines, 0 recent known events
-  + chemicals 2026-11-05 Air Products fiscal Q4 beat on volumes, initiates fiscal 2027 guidance -> e=0.5 p=1 b=1 c=3
-metals_mining: 16 headlines, 0 recent known events
-  + metals_mining 2026-11-06 Copper falls to July lows amid US midterm uncertainty -> e=-1.0 p=1 b=2 c=3
-gold_miners: 25 headlines, 0 recent known events
-media_entertainment: 15 headlines, 0 recent known events
-  + media_entertainment 2026-11-06 Fox Corp. completes $22 billion acquisition of Roku -> e=1.0 p=3 b=1 c=3
-done: 62 model calls, 65 events added, tokens in 476142 out 54811
+run 2026-12-22 04:06 model claude-opus-5-5
+defense: 40 headlines, 1 recent known events
+  + defense 2026-12-20 Senate stalls $1.15 trillion defense policy bill -> e=-1.0 p=1 b=3 c=2
+  + defense 2026-12-15 RTX wins NATO and German Patriot awards as Europe scales air defense -> e=1.0 p=2 b=2 c=3
+commercial_aerospace: 40 headlines, 2 recent known events
+  + commercial_aerospace 2026-12-15 GE changes 777X engine seal fix; Boeing 777X slips past 2027 -> e=-1.5 p=2 b=2 c=3
+  + commercial_aerospace 2026-12-16 HEICO posts record Q4 but stock slips on aftermarket-peak worries -> e=0.5 p=1 b=1 c=3
+transportation: 34 headlines, 2 recent known events
+  + transportation 2026-12-21 Incoming Senate Commerce chair raises concerns over Union Pacific-Norfolk Southe -> e=-1.0 p=2 b=2 c=1
+machinery: 40 headlines, 0 recent known events
+electrical_equipment: 8 headlines, 0 recent known events
+industrial_distribution: 1 headlines, 0 recent known events
+building_products_construction: 3 headlines, 0 recent known events
+  + building_products_construction 2026-12-21 Trane Technologies to buy Baltimore Aircoil for $6.75 billion -> e=1.0 p=3 b=1 c=2
+professional_services: 3 headlines, 1 recent known events
+waste: 16 headlines, 1 recent known events
+  + waste 2026-12-16 WM raises 2027 dividend and adds $3 billion buyback authorization -> e=0.5 p=1 b=2 c=3
+pharma: 40 headlines, 1 recent known events
+  + pharma 2026-12-15 Pfizer guides 2027 revenue lower on $5 billion patent-cliff hit -> e=-1.5 p=2 b=1 c=3
+  + pharma 2026-12-18 Lilly wins EU approval for oral obesity pill Foundayo -> e=1.5 p=3 b=2 c=3
+biotech_large: 40 headlines, 2 recent known events
+  + biotech_large 2026-12-21 Gilead makes $7.8B oncology acquisition bet -> e=1.0 p=3 b=1 c=3
+  + biotech_large 2026-12-21 Amgen strikes $7.1B siRNA partnership with Soufflé Therapeutics -> e=0.5 p=3 b=1 c=3
+  + biotech_large 2026-12-17 FDA accepts Gilead's weekly oral HIV pill filings for review -> e=1.0 p=3 b=1 c=2
+biotech_smid: 40 headlines, 1 recent known events
+  + biotech_smid 2026-12-15 AstraZeneca agrees to buy Rhythm Pharmaceuticals for $10.1B upfront -> e=2.0 p=2 b=1 c=3
+life_sciences_tools: 10 headlines, 0 recent known events
+  + life_sciences_tools 2026-12-16 Life sciences tools rally on demand recovery and biotech R&D spending optimism -> e=1.0 p=2 b=3 c=1
+medical_devices: 23 headlines, 1 recent known events
+  + medical_devices 2026-12-18 Stryker wins FDA clearance for its Amplified IVL system -> e=0.5 p=2 b=1 c=3
+managed_care: 13 headlines, 1 recent known events
+  + managed_care 2026-12-15 UnitedHealth investor day: 2027 outlook disappoints on revenue, PBM restructured -> e=-1.0 p=2 b=3 c=3
+  + managed_care 2026-12-15 Medicare lawsuit against UnitedHealth dismissed -> e=0.5 p=2 b=2 c=3
+healthcare_facilities_services: 2 headlines, 0 recent known events
+healthcare_technology: 40 headlines, 1 recent known events
+  + healthcare_technology 2026-12-21 Hims & Hers adds Novo Nordisk's newly approved weight-loss drug Glemway to its p -> e=1.0 p=2 b=1 c=3
+  + healthcare_technology 2026-12-15 Teladoc to repurchase $300 million of 2027 convertible notes -> e=0.5 p=1 b=1 c=3
+semiconductors: 40 headlines, 1 recent known events
+  + semiconductors 2026-12-16 China says Trump vowed to 'cooperate' in chip sector, raising hopes of looser US -> e=1.5 p=2 b=3 c=1
+semicap: 37 headlines, 1 recent known events
+  + semicap 2026-12-21 Senate vote advances curbs on chip-equipment sales to China -> e=-2.5 p=3 b=3 c=2
+  + semicap 2026-12-16 South Korea chip-equipment imports surge 51% year-on-year -> e=1.5 p=2 b=2 c=3
+memory: 40 headlines, 1 recent known events
+  + memory 2026-12-16 Apple commits about $8.5 billion to buy memory chips from Micron -> e=1.0 p=2 b=2 c=3
+  + memory 2026-12-18 Micron posts a record quarter but flags NAND demand concerns; memory stocks sell -> e=-1.5 p=2 b=3 c=3
+application_software: 40 headlines, 1 recent known events
+  + application_software 2026-12-21 Piper Sandler warns 'SaaSpocalypse' is returning as AI spending crowds out softw -> e=-1.0 p=2 b=3 c=1
+infrastructure_software_cyber: 40 headlines, 2 recent known events
+  + infrastructure_software_cyber 2026-12-20 Surge in AI-powered cyberattacks, including the Binance hack, lifts cybersecurit -> e=1.0 p=3 b=2 c=2
+it_services: 37 headlines, 1 recent known events
+  + it_services 2026-12-17 Accenture Q1 FY27 beat: revenue $19.4B, bookings strong, consulting bookings out -> e=1.0 p=1 b=2 c=3
+internet_platforms: 40 headlines, 0 recent known events
+  + internet_platforms 2026-12-15 France fines Meta €275 million for abusing online ad dominance amid a week of fr -> e=-0.5 p=1 b=1 c=3
+hardware: 7 headlines, 1 recent known events
+  + hardware 2026-12-16 Jabil Q1 earnings beat on AI-related demand and supply chain execution -> e=1.0 p=1 b=1 c=3
+  + hardware 2026-12-21 HPE raises outlook and dividend after Juniper integration -> e=1.0 p=2 b=1 c=3
+apple: 40 headlines, 1 recent known events
+  + apple 2026-12-16 Apple signs $8.5 billion US-made memory supply deal with Micron -> e=0.5 p=2 b=3 c=3
+  + apple 2026-12-15 Apple plans over $60B of Texas investment and starts Mac mini assembly in Housto -> e=0.5 p=3 b=2 c=3
+fintech_payments: 19 headlines, 0 recent known events
+  + fintech_payments 2026-12-17 US opens stablecoin licensing regime -> e=1.0 p=3 b=2 c=3
+  + fintech_payments 2026-12-18 Visa rises after earnings beat, positioned for agentic payments -> e=1.0 p=1 b=2 c=3
+telecom: 13 headlines, 0 recent known events
+  + telecom 2026-12-17 Optimum Communications (ex-Altice USA) bankruptcy strips Drahi of control -> e=-1.0 p=2 b=1 c=3
+internet_retail: 4 headlines, 0 recent known events
+autos: 40 headlines, 0 recent known events
+  + autos 2026-12-17 House follows Senate in passing 15-year ban on Chinese cars; bill heads to Trump -> e=1.5 p=3 b=3 c=2
+  + autos 2026-12-21 Rivian surges on strong profit forecast amid R2 ramp -> e=1.0 p=2 b=1 c=3
+housing: 15 headlines, 0 recent known events
+  + housing 2026-12-16 Lennar misses Q4 estimates and guides Q1 weak; CEO says housing market 'continue -> e=-2.0 p=2 b=2 c=3
+travel_leisure_restaurants: 0 headlines, 0 recent known events
+apparel_luxury: 9 headlines, 0 recent known events
+specialty_retail: 10 headlines, 0 recent known events
+food_beverage_tobacco: 18 headlines, 1 recent known events
+  + food_beverage_tobacco 2026-12-17 Elliott ramps up activist pressure on PepsiCo -> e=0.5 p=2 b=1 c=2
+household_personal: 40 headlines, 0 recent known events
+staples_retail: 21 headlines, 0 recent known events
+integrated: 37 headlines, 2 recent known events
+  + integrated 2026-12-15 BP's new CEO Meg O'Neill unveils strategy reset: 30% cost cuts, buyback restart, -> e=1.0 p=3 b=1 c=2
+  + integrated 2026-12-17 ExxonMobil takes final investment decision on Papua LNG -> e=0.5 p=3 b=1 c=3
+exploration_production: 40 headlines, 1 recent known events
+  + exploration_production 2026-12-17 Tanker attacks lift crude prices, reviving supply-risk premium -> e=1.5 p=1 b=3 c=3
+  + exploration_production 2026-12-17 EQT and Range Resources agree to merge, consolidating Appalachian gas -> e=1.0 p=3 b=1 c=3
+refining: 40 headlines, 0 recent known events
+  + refining 2026-12-15 Marathon Petroleum and MPLX close sale of Minnesota and North Dakota refineries  -> e=0.5 p=3 b=2 c=3
+midstream: 28 headlines, 0 recent known events
+  + midstream 2026-12-20 Oracle/OpenAI Project Jupiter gas pipeline delayed again to May 2027 -> e=-0.5 p=1 b=1 c=3
+oilfield_services: 9 headlines, 2 recent known events
+  + oilfield_services 2026-12-18 Baker Hughes closes out oilfield services earnings with lower quarterly profit -> e=-1.0 p=1 b=2 c=3
+new_energy_power: 12 headlines, 2 recent known events
+  + new_energy_power 2026-12-21 Amazon nuclear deals with X-Energy and Vistra spark rally in nuclear power stock -> e=2.0 p=3 b=2 c=3
+  + new_energy_power 2026-12-18 Radiant Kaleidos microreactor reaches criticality as private microreactor fundin -> e=1.0 p=3 b=1 c=3
+industrial_logistics_reits: 7 headlines, 0 recent known events
+data_center_tower_reits: 12 headlines, 1 recent known events
+residential_reits: 12 headlines, 0 recent known events
+office_reits: 1 headlines, 0 recent known events
+retail_reits: 6 headlines, 0 recent known events
+net_lease_specialty_reits: 7 headlines, 1 recent known events
+  + net_lease_specialty_reits 2026-12-15 Realty Income plans UPREIT reorganization effective January 2027 -> e=0.5 p=3 b=1 c=2
+healthcare_reits: 0 headlines, 0 recent known events
+self_storage_reits: 9 headlines, 0 recent known events
+lodging_reits: 9 headlines, 1 recent known events
+  + lodging_reits 2026-12-17 Host Hotels enters two Charlotte hotel joint ventures with White Lodging -> e=0.5 p=3 b=2 c=3
+  + lodging_reits 2026-12-18 Ryman Hospitality keeps Opry Entertainment stake; shares fall 4.8% -> e=-0.5 p=2 b=1 c=3
+mortgage_reits: 7 headlines, 1 recent known events
+  + mortgage_reits 2026-12-21 Starwood Property Trust cuts its dividend by 31% -> e=-1.5 p=2 b=1 c=3
+real_estate_services: 12 headlines, 1 recent known events
+banks: 40 headlines, 0 recent known events
+  + banks 2026-12-20 Trump DOJ debanking report names JPMorgan and Bank of America -> e=-1.0 p=2 b=2 c=2
+  + banks 2026-12-15 Bank of America and seven other banks settle muni bond case for $408M -> e=-0.5 p=1 b=2 c=3
+capital_markets: 40 headlines, 1 recent known events
+  + capital_markets 2026-12-16 Retail trading volumes climb as US exchanges move toward 23-hour trading days -> e=1.0 p=3 b=2 c=2
+insurance: 36 headlines, 1 recent known events
+  + insurance 2026-12-18 Progressive agrees to buy Fetch Pet Insurance for about $1.2 billion -> e=0.5 p=3 b=1 c=2
+  + insurance 2026-12-17 Progressive's November earnings decline year over year on rising expenses -> e=-1.0 p=1 b=1 c=3
+  + insurance 2026-12-15 Chubb walks away from over $800 million of business as commercial pricing soften -> e=-1.0 p=2 b=2 c=2
+regulated_utilities: 34 headlines, 0 recent known events
+  + regulated_utilities 2026-12-19 FERC complaint filed against Southern Company -> e=-0.5 p=2 b=1 c=1
+  + regulated_utilities 2026-12-22 Dominion Energy reaches surcharge deal -> e=0.5 p=2 b=1 c=3
+chemicals: 31 headlines, 0 recent known events
+metals_mining: 19 headlines, 0 recent known events
+  + metals_mining 2026-12-17 Steel Dynamics and Nucor guide Q4 earnings higher on firmer steel prices -> e=1.0 p=1 b=2 c=3
+  + metals_mining 2026-12-18 Copper jumps toward $5.48/lb, lifting Freeport and copper miners -> e=1.5 p=2 b=2 c=3
+gold_miners: 40 headlines, 0 recent known events
+  + gold_miners 2026-12-15 Gold miners slide as gold retreats on firming Fed-hike bets -> e=-1.5 p=2 b=3 c=2
+  + gold_miners 2026-12-15 Reserve Bank of Australia sells almost half its gold reserves -> e=-0.5 p=1 b=3 c=3
+media_entertainment: 10 headlines, 0 recent known events
+done: 60 model calls, 64 events added, tokens in 524033 out 49602
