@@ -3095,6 +3095,1014 @@
    "auto": true,
    "added": "2026-12-22",
    "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-defense-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "defense"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "geopolitical",
+   "title": "US strikes on Cuba give defense stocks a modest lift",
+   "summary": "US military strikes on Cuba sent US defense stocks higher in premarket trading, with Lockheed Martin and RTX among the names in focus. Commentary noted that a single strike does not change the defense budget, so the earnings impact is limited to munitions replenishment and sentiment.",
+   "evidence": "IBD: 'Trump's U.S. Cuba Strikes Give Modest Lift To Defense Stocks'",
+   "sources": [
+    {
+     "title": "Trump's U.S. Cuba Strikes Give Modest Lift To Defense Stocks - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTFWSWY4REdzeVJlVUtJSDlYOHFSRnZ6dFBxWUxycTJjQ2ZPcUJUbWg5a182VDJMenBqNnZudGM1N2lhYXRMOWFUTndMdFg2a0hhOEVyVnBfc1dfNWk3R0JYMmhOOEtKRGROb0x5TFg2blZxeGkwT082ZG9LVl8ya2NydGhQNVdyRjJuRGg5ODB2cnhoQUNucUJyc3BoT2QxejE4c3hyekc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-defense-2026-12-24-1",
+   "date": "2026-12-24",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "defense"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "tech_cycle",
+   "title": "RTX brings GM Defense into Tomahawk missile production",
+   "summary": "RTX is bringing GM Defense into its missile supply chain to help accelerate Tomahawk production. The move targets munitions capacity constraints at the sub-industry's largest member.",
+   "evidence": "Kalkine: 'RTX Brings GM Defense Into Missile Production as Supply Chains Head for Detroit'",
+   "sources": [
+    {
+     "title": "Can RTX's GM Defense Deal Accelerate Tomahawk Production? - The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdzh2OUY2bGI2R0NPVTNwdlZ3Ymxsd1pNal9OOE14UGcxd2ptTXhCckZFM2Z6Q0dnNHVBZkFQemlHdlJDYnBLMDluSUlCRFRXSFVncGp3bFB6QU9ibEttcmR1V1VpTERXakV3TDJ2aVZLNENGRGxjZERtX3BJVFVoTG9LZ1k5SEJDNTF6clZLMHFRQmgxWU14bTlJeVdmMFZIbnZDNWFTUFpWdy12T3djOWlyeUk0NmF5QncxOXNDaVI3ZmxnMGRhTTZSM1FQNG5zN09WYmdR?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-machinery-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "machinery"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "geopolitical",
+   "title": "Trump says China's record US farm order is off",
+   "summary": "President Trump said China's record purchase commitment for US farm goods is off. That threatens farm income and ag-equipment demand. Deere, up 38% in 2026, is most exposed, with AGCO and CNH also hit.",
+   "evidence": "Deere stock up 38% in 2026 before Trump said China's record farm order is off",
+   "sources": [
+    {
+     "title": "Deere Stock Is Up 38% in 2026. Trump Just Said China's Record Farm Order Is Off - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkp5RXhwTHU0OXBGQXBRNTV5akVVU0xwc2RxaGxIVzZRempuTUVpdTVXdnJGX0R5SlhYZDBGVU1vZ1ZNWGJZd3gwYi1id0FSX0tyREFIdDh5UGNDZ01kX0Y5WDB0YWg2cVFrWV82ZC1oNjlSWlctQ1dybm9WSnJpb1Q1aU9lb3JDZWk1U2NZc05lSXhWRGVNMmRkbFpJV0FmZldoN2c0MlZpTG1Gbk5KcS00b3NnUzVGY242SQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-machinery-2026-12-28-1",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "machinery"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "Trump signs farm bill into law",
+   "summary": "The President signed what was described as a historic farm bill. It supports farm income and, through that, equipment purchasing for Deere, AGCO, CNH and peers. It partly offsets the China trade setback.",
+   "evidence": "Trump signs historic farm bill into law",
+   "sources": [
+    {
+     "title": "Agricultural ETFs in Spotlight as Trump Signs Historic Farm Bill Into Law - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1FHWFY0V0thSjVIMmtmMUFjTEpkT2FXcUdFSWY5NFh2ZHpOS1N1VlpPMlByeGdQMHcyMThXWTlwUjhPZU1iU3VzMnhNcmZsRXhUQ0l6MU5xTFgxcXgwU3pheDJjeFdjaTZ4Tmw3WTQ1XzRpeGJtVlIyS1ZaWDVtakVSaU9xUmZSN2xIMVlRcFY3ZEVvSzV6VG5n?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-machinery-2026-12-22-2",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "machinery"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "tech_cycle",
+   "title": "Caterpillar heads for worst year since 2018 on AI data-center spending fears",
+   "summary": "Caterpillar's AI-driven rally nearly evaporated as concerns mounted over data-center capex. Those concerns threaten demand for its gensets and power-generation equipment. Later reports cited an AI project delay and a data-center lawsuit.",
+   "evidence": "CAT on pace for worst year since 2018 as AI trade cools",
+   "sources": [
+    {
+     "title": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears - Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlZZLXZDQ2RjVW80UktxVkxSWDlNQVlCZzVhYS13bGplVXg2ZU9Ddk1yajJiMTk0SWtCQlVGSEUydDZYanhlY1NjUzNFdmVNUlBjNXBWR0E2ajF0YVlZMmFYak5PVkN3OWhocTQxc3N3aHUyR1gzSXkzOVFCZFVyQ2hQbU1DTm9DRFV3alRMb1lJZ0hLX0xnUnFoUk96UExlWThSNmNSbEZpaUZhS2RMTlBFOA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-professional_services-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "industrials",
+   "subindustries": [
+    "professional_services"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Paychex fiscal Q2 beats estimates; revenue up 4.4% y/y, shares gain",
+   "summary": "Paychex reported fiscal Q2 earnings ahead of estimates with revenue up 4.4% year over year. The call highlighted PEO growth and AI adoption, and the stock rose Tuesday. The print is a read-through on small-business employment for payroll processors such as ADP.",
+   "evidence": "Revenues increase 4.4% Y/Y; Q2 earnings beat estimates",
+   "sources": [
+    {
+     "title": "Paychex Q2 Earnings Beat Estimates, Revenues Increase 4.4% Y/Y - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmVJRUZuWmdKcEV1WXMyN09rTVB4YkxEZDhWRlJBUGRrelhta2pzM0RzdkFtSmhZQVpKUjd6SHVWVlh6TjBfMkNKb2UyT01IQTg2NVcwdEhNQUN4RHF2WXRPbmc2S0l3dkxGMzZTOTdYRmxYMjVKdmwxN3N5dHFZZ2U1ZHdCb0ZmRTFJaC1MV1NxWXZSTXRzMi1qMHprTTVFd3NKbmVERnNEZkZHeXBVN29MQ0ozR00?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-pharma-2026-12-23-0",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "pharma"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "FDA grants Merck priority review for intismeran cancer vaccine",
+   "summary": "Merck received FDA priority review for intismeran, a pipeline asset positioned as part of its post-Keytruda story. Keytruda accounts for nearly half of Merck's revenue and faces a 2028 patent cliff. The review supports Merck's replacement pipeline, but approval and commercial uptake remain pending.",
+   "evidence": "Headlines cite FDA priority review for intismeran; the Keytruda patent cliff is in 2028.",
+   "sources": [
+    {
+     "title": "Is Merck (MRK) Undervalued On FDA Priority Review For Intismeran? - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjJZVUdUYVlxUDF6RFo0aW1BX3FjOU5fU0J6TWNTdlZjb2R5NmJLWXQzdFFyVVhFV2hZU1VXRFJEZWZmMG9Zejh3MjlvLXljVXZyRUczQjk2Y29WZXRzRXU4U0Q0QTJmS24yNnBwSVFvQWdtV1EwR0hrNFF5N2dBY2pIYmRYYUdkY2k4YWlEUVlMakk3TERZTGxJVmN3MUNxRldWbnhHYlJ4RlM3WTFETUxJeU84a19PcUVyVEt3VkNxQWtUaUZuaThxclRuUHVLQXfSAdcBQVVfeXFMTTNtdWplRXJjMk5sSVVoVVNFZ2NOcTlFdktCTVJ0Y3RsTDc0WXJCQVl4YVlnS0tQVWhpMEFiUkV5Q3F6dkc3ZF9WZ0V4TGdiUkpjR1hCc01vNE1fTDB3OGtJeU4xS3lOcjhQc24tdVVKT0xVTEFhUmpqS0hvRXVfM0Jud2Noaks4ZFlnMW9FbWRuY1JsNmpWM2lhR0NVcVRVQjNocDVCT1ZhU3hwcEhXWko2NDV2Q2Q3czJHeV8zUndTcklqSEM4NDQtQWwxbV9BVHZrVVd0eDA?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-pharma-2026-12-27-1",
+   "date": "2026-12-27",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "pharma"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "Eli Lilly lifts Lebanon, Indiana manufacturing investment to $18 billion",
+   "summary": "Lilly, the sub-industry's largest member, raised its Lebanon, Indiana investment to $18 billion. The move expands US GLP-1 and API capacity, eases supply constraints and supports onshoring amid pharma tariff pressure.",
+   "evidence": "Lebanon investment lifted to $18 billion",
+   "sources": [
+    {
+     "title": "Eli Lilly (LLY) Lifts Lebanon Investment To $18 Billion - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNktRbkI5NW0wYzg5VFItTkozbjlGc1AtNy11SXp5SzZ2eEEzVEllaEhiTUtQdVlPcURvZGlnNnNVTmRXclh6eWJxM05yR0xKblhlOUF3Mk9peFZzZmRINkdueGZWVHdxYThCWmprVGZST05vc2lJLU5ITXRESHJ0emdpSl9jT1VvUnl3XzMxMDBhUml5dDRianJLX2gta2dnTWFYQl8xSjhLZFlURGJtRksxMHgwXzl4bFlkclljNG4yQXRaYThUMUhHMXc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_large-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_large"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "regulatory",
+   "title": "FDA grants accelerated approval to Gilead's Zenddmya for multiple myeloma",
+   "summary": "The FDA granted accelerated approval to Zenddmya, the CAR-T myeloma therapy at the center of Gilead's $7.8B Arcellx acquisition. GILD rose on the approval. Carvykti partner Legend Biotech fell 11% on the new competition.",
+   "evidence": "Legend Biotech sank 11% as Zenddmya was cleared to challenge Carvykti",
+   "sources": [
+    {
+     "title": "FDA Grants Accelerated Approval To Gilead's (GILD) ZENDDMYA For Multiple Myeloma - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2NVdWRvd0tXcnZRMXFhSmt6UnJDdlMwUm9zT21hSHhoTG9oamg2VlU2di00OS1VcGFHRUlHNnU3RHE5Z1FvWXZiSE9BUUltelRhUEhWdnBJMHU0UU9PdFBCRFNRbXNsRnJHNFR6U2QyWTVJY3NKRkFsUG0yRk1mTF8ydDU3bnB5UnBlTlExWV9jbVFGTmxCaW9tMnljZVg5VU41WQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_large-2026-12-22-1",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_large"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Regeneron's cemdi-poze matches eculizumab in Phase 3 PNH trial",
+   "summary": "Regeneron reported positive Phase 3 data in PNH. Its cemdisiran-pozelimab combination matched eculizumab, putting the therapy near a U.S. filing.",
+   "evidence": "Cemdi-Poze matched eculizumab in the PNH Phase 3 trial",
+   "sources": [
+    {
+     "title": "REGN Cemdi-Poze Matches Eculizumab in PNH Phase 3 Trial - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZS04ZWVpemp3dWMzNVdhTjg4dEQ0Q0VhV3RXMnpVRUFhakcwTVB1bExPNHlsSW00VVdCVENaUjdRSUc5NEw5azBlSFJRUGdOZk9tSFVFN25qaDlvM2QzeV80ZmhXaXZndkQ4ZWplOE9rdGVQOGtoaUFwTk1XV1Zwd2tQQzV4VWlqdU8tMHNwZFB2RUZKV2UtZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-biotech_large-2026-12-23-2",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "healthcare",
+   "subindustries": [
+    "biotech_large"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Vertex posts early DM1 data showing 38.6% splicing correction",
+   "summary": "Vertex released early data from its myotonic dystrophy type 1 (DM1) trial showing splicing correction. The data adds an early-stage asset to its pipeline beyond cystic fibrosis.",
+   "evidence": "38.6% splicing correction in the DM1 trial",
+   "sources": [
+    {
+     "title": "Vertex Pharmaceuticals (VRTX) Posted 38.6% Splicing Correction In DM1 Trial - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONVdlb0xYZmgxdnZaSWJIajh6ZjJ2WjhyVkJBVXM4cHd2eEpHSTJHYm1iekRZalozQmJkY3dmdEwxYWV3djNTMS11OGl3WDdaaFZxUGNuV3BCUW4xX0FVN25rblFTTmhfbWJxZVp3ZFpBdlYtcTd4Ql9RWW9Yby1KRTNRbmlsMzFJNXdpWFZ2TUJkdmV0Sl9Ob0dRZmEtMU1aNUcyY0UwTE43T2VsNjZ3aUZIdk54dF84eXgycEZBQ3RZZV9WaWtiVnpqSl9DUEtKOWN0X2lOYVd6VXFvVzBHMXM4bVRsN1N3MTNhdtIB8gFBVV95cUxPMGVSOXB2Sm93Y216dVN6OFViRlJlV3F5T1JOcEpUZWwyc3ZlczhBUUg3bkdrWUpXYWQzMzZSRlhKT3RCTGR4eC01SUppQ0ZuWjdQdW9sUW9CSTF0bFd1MVprcklWWWdIbjZRd1cxTWN1SmZCdnM0QzVCcjYtdEhTaURQUm00ekR1ZmJOWWZ4cUJYT3hLWEE1cmJNMGNKTGM3SnJaVlYycklidzF5dXFNdGhnaXk2MEJvMGZCeEo2d3dJaWROYkR0WHVsZ2tFZTNGRGhNNXpvRTJwdWVzZ1RVbFJMaXRVdWtkQk12c0NnVVlSZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-semiconductors-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "semiconductors"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "policy",
+   "title": "Congress passes bill tightening AI chip export curbs to China",
+   "summary": "Congress passed a bill tightening AI chip export rules aimed at China, sending it to President Trump. It reverses hopes of looser controls raised after the mid-December Trump-China talks. AI chip names led a semiconductor sell-off: Nvidia fell about 5%, AMD nearly 8% and Broadcom 4%.",
+   "evidence": "Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%",
+   "sources": [
+    {
+     "title": "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2% - Livemint",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQT1NpTm0zdzF5X0FQdG1ISldIbGpzOTZMczQ0QnhFSzUwejRTRE9BT1NDT0pVM2FjWVQ5dUM4SXpkdUNoYlhQNm5HUDRvSmhHQllMUC1tSV9vMWpyNnE5QXJESVhmWk9zcWZoVndQZ3c1OC1lcWs2YkY0anVLREt1dDVXcFF2XzdXc3RPNksxVXZGbWI4bHlSY0xldWliRHNERUlUNFlDNlRqNVZwckJwb0U4a281MVF6cDRzekczUnBuRXI2dldGRm9pMmFfaU1rdzI3U1YxRWdvV1B2TU5wckt2X1ZVdV9fR29ScUlyVVFZUmlWZnNFV3gxeWpsRmlrWUpLbTNNNEVSd9IBjwJBVV95cUxPVEN1Q28tRF90MWo4UTM4OWhRZnZONFRpTFJVRXBtd3JfdjQyWW1XTU1MNWo4ZEFFNGM2SlRENElGY3dRSWZfdzZfRFdIY3ZhTTlNVmhfUFIxbDJYWkJLQXc1eDEzWUh4OU40b0N4bFI3NE5FakYySVIwZF9Bcjk4SUwzc2dxbnJXZVdTc01nNHU4SFdKUWRqMWxlaEZJUk43cGpIeDQxTTZBWXZJNUwtTmJCZ3FERi15VEt2b1I2aHhCN1dVMVNDanR2bE1zdTJaazlGZUJGMy1MQWwwT2xBZHlLX1VsVEJMbU5NUFo1MWxBS2M3RzdVcng5bUtRRGhadzctQzR3cnpaRUp1SlBV?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-semiconductors-2026-12-28-1",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "semiconductors"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "Trump lets China chip export curbs become law",
+   "summary": "President Trump allowed the congressional China chip export restrictions to become law, removing hopes of a veto. Nvidia, AMD, Micron and Intel slid again, extending the sell-off in AI chip stocks.",
+   "evidence": "Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law",
+   "sources": [
+    {
+     "title": "US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law - Kotak Neo",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkZUaVBOUFlnT25TNzQ2aTEyWW9ycGsxQ1UzN0EzOFBtdmxzdTU2bmpNc18teUxzVUk2Z3dXVzV2STFQMmlnQm9LSFU1MXZTYjNzdlBLVUFTM2NxYk9FcmdpdWZWVjBIaG5lck5wU2l0aXRXbmcxel9oejJadGRlVGF2ZEFCMDFISi1ZTGdjYThRdkU5YXcxQTJfVlZvZXc3NjNSczVldnN6ZjdBWlhZQTh4bDhWby02VlA1ck8zdERaWDFLZkVOVVFPTmpqQjhUZkY4UVphMEJicDNaTU9LV0tR?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-semicap-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "semicap"
+   ],
+   "direction": "out",
+   "magnitude": "major",
+   "driver_type": "policy",
+   "title": "House passes MATCH Act, sending China chip-equipment curbs to Trump",
+   "summary": "The House passed the MATCH Act, which tightens export controls and is reported to restrict sales and servicing of lithography and other chip tools to China. Having cleared both chambers, the bill now goes to the President. Equipment makers sold off broadly: Lam fell 7.3%, KLA 6.5%, Applied Materials about 7% and ASML 3–5%. ASML warned the curbs could disrupt supply chains and launched a lobbying push against the bill.",
+   "evidence": "Lam Research fell 7.31% and KLA fell 6.52% on Dec 22; the Philadelphia Semiconductor Index fell more than 5%.",
+   "sources": [
+    {
+     "title": "'We Need More Info,' Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2ZFd2xuSHN5bzB4M1dMNndKN3NLNlRDZzFiUUtuOTRkTnRuaTFoTVc3NWJ6cXdGMl8xVjE2cTg0UWlIVE9jc21SbjduM2s5MUpOMy1DRnNvYS02RW8xbG5hY240aGpCa3FQcS1oVGtpam12UnhQRGZ3R2ppUVF3MWR6Qk5iSU1FZnNVLXA3MXVmMEN1TVFVNm5EXzlYRTIyZHE5TURDQlhvdllzS2dTSWlKeFFObUlWMTktak9ucVRfLWxYUmRBakUxeUlpa0lBOW5jTXUwVnpTOG95UWswTkt6UnhXcFhuYnlUYjgzSlVfT2c?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-memory-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "memory"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "policy",
+   "title": "Congress sends China AI chip export curbs to Trump; memory stocks sell off",
+   "summary": "The House passed new AI chip export controls, sending China chip curbs to the President's desk. Memory names joined the chip sell-off: SanDisk fell about 7%, and Micron and Western Digital came under export-control pressure.",
+   "evidence": "SNDK dropped 7.5% to $84.95 as memory names joined the chip export sell-off",
+   "sources": [
+    {
+     "title": "SNDK Stock Drops 7.5% to $84.95 as Memory Names Join the Chip Export Sell-Off - FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNzB5ancycG1VNXk3dGg4cnFkckRLaVNvVWRSUTlrbTBtQVc1blI5bXE5ZzhJbWozZ1JzX01ub1VPTW02ZWFJeVo3bVRvdEtIQmNZenRFQVBTVm12UXhBUURiSkt4d0JjVHJ0a1k1eGE0eEZCUGtvdnRJWkp3cjNERnQ5Tm8wQjlJTW5ldHU5SFg2WFZRUEJ4V0NUTDc0Njh5RWJB"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-memory-2026-12-27-1",
+   "date": "2026-12-27",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "memory"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Micron recasts customer prepayments as financing in long-term supply deals",
+   "summary": "Micron said customer prepayments under long-term supply agreements are being treated as financing, locking in customer funding for memory supply. This signals customers are pre-funding capacity amid AI-driven tightness, with HBM reportedly sold out for 2027.",
+   "evidence": "Micron recasts customer prepayments as financing in long-term supply deals",
+   "sources": [
+    {
+     "title": "Micron Technology (MU) Recasts Customer Prepayments As Financing In Long Term Supply Deals - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXEtTEpseDdoZEhrQVgwS1AybTBiZTNoOUY3OVpDTnFoUkhOME90Z3pjaTBQWXlLcEg5UHdhWk1rOXctVDZSSDRFXzhUQ1pGRFFya3dpWUtDcFlnLWZDRmpRY01nZVpaN1BweFBpQmwtYlBLZFNicGFLTGphdkFxOUE3TkxocXBCSzBXQUlVcnlSTzV5WEpPczZhVUlQbHc0VFN4R0NYT0dnRnhSMjVRNWItd2dkRjRMUXhpcjhKOXBvZV9GeXFpZU1QYVo1ZDI3ekFFc0s1TdIB3AFBVV95cUxNSE5lN2tGWWFnNFVabE9GWkcxQXpQc0d1TVpFMzYtTkdWcm9maGI1anFQSHg3MWpQRG9ySk5ySGtsb1Jqd3JZUE82N1BfUzRHVnllUlF3VWpBYTNfVmQxcFNlM3ZSUWdTUTVPTUgyT2IwRkxkdU1mZVB1UExoZ0hGTlV0ZzFVSWhxNWJzS0xNLXUtNGxLaE1VNTBjSlNwUVc3UU1sWkdJdk1fWVF3d2FYVFZJekFHWHhzdDNMVXlCNVExV3RudF9QSXA4aUtCdDM1Q1Q1Z0sycTgwbXVn"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-application_software-2026-12-27-0",
+   "date": "2026-12-27",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "application_software"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Salesforce agrees to buy Braze in $5.66 billion deal",
+   "summary": "Salesforce, the sub-industry's largest member, agreed to acquire customer-engagement software maker Braze for $5.66 billion. Analysts downgraded BRZE to neutral after the deal, calling it a shareholder win, and suggested it could support beaten-down software valuations. The deal comes as CRM sits about 40% lower year-to-date amid SaaSpocalypse fears.",
+   "evidence": "$5.66B Salesforce deal for Braze",
+   "sources": [
+    {
+     "title": "BRZE Stock Gets Multiple Downgrades After $5.66B Salesforce Deal — Analysts See Shareholder Win, Potential Boost For Software Valuations - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTklkLVRYRWROdnVnTVRJWGtOWDVQQlhiMHBrVzdFN1RkVG9VM3YyMHBCVFJ2SHVvb05ONExfakM3UkREVFRnVWV1YVA3Qld4VU5xNUJwR3ZXazJNc0xQMURXTFZFa0J1MF9jaWtYNzBreXRpRGFrdHpwUVlwZldxaXBlSS1tVFV1dlFYbDRNOVZpTDBURlhxM0hubnhpUTN2Q2xrOUQ3SHJvWUdZV1g1X1NteFFjVTBLWmNKUUEwX0cybjc3WmYxQkpfbnhMdmJPVjBxdHpwUTNQcTF1VnVUSTlzNVk3elI2aTdncjlmYWtBV0VRU1E3UGZoWmJhZGxmMHZFSjJuSzFuejlDcFM1S09ERDdqVFkzb1ZPZllRaUUtQlU?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-infrastructure_software_cyber-2026-12-23-0",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "infrastructure_software_cyber"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
+   "summary": "Palo Alto Networks announced a deal to acquire Terra Security, adding agentic AI offensive-security (automated penetration testing) capability to its platform. It is a small tuck-in that continues PANW's platform-consolidation strategy. PANW and FTNT hit record highs the same week amid a broader cybersecurity rally.",
+   "evidence": "Palo Alto Networks press release: 'Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders'",
+   "sources": [
+    {
+     "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-it_services-2026-12-23-0",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "it_services"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "IBM ends visa sponsorship in its largest division, sets Dec. 31 relocate-or-leave deadline",
+   "summary": "Reports say IBM cut visa and green-card sponsorship in November for its biggest division. H-1B holders in US consulting roles face a year-end deadline to relocate or resign. The move ties into the H-1B and offshoring driver for labor-based IT services, but it is a single-company staffing decision with limited direct earnings effect.",
+   "evidence": "Workers given until Dec. 31 to relocate or leave after sponsorship was cut in November",
+   "sources": [
+    {
+     "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec. 31 to Relocate or Leave - Law Commentary",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnYwNXR3YmZoenZUT0tpbnB5UDgzU0E2R0o0cERxdHNrNzVDT0NiQ0ROdmpoc0t0NFYxVWxjR0k0OC1tNjQ5UVhFd0o5d1pYOE53d3UwcVFRdzhjdXh2SlRMd3dxY0ZpTkJ6VDZiMktQaWF5SzVnVVJjSVhFd1E2NmJ2enItT3RGWERTNHNwczhRNXRlUWc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-internet_platforms-2026-12-24-0",
+   "date": "2026-12-24",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "internet_platforms"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "regulatory",
+   "title": "UK announces social media ban for children 16 and under as India moves to curb kids' use",
+   "summary": "The British prime minister announced a social media ban for children aged 16 and under, a day after reports that India, one of the world's largest digital markets, is moving to curb social media and AI use by children. Together they extend the global child-safety regulatory wave hitting META, SNAP, PINS, GOOGL (YouTube) and RDDT.",
+   "evidence": "UK ban covers kids 16 and under",
+   "sources": [
+    {
+     "title": "British prime minister announces social media ban for kids 16 and under - ABC News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnZtZkZycTJSQmJrbUVjRkdqOU8xZzNjdWUxb3lHQXVKR1p5aUZfa2lCRU1TTmxHUEMxYmQzRk9VY2ZMQ0VDRnlqVGgwdFEyODFfOHc3ZEplTTFFT3RKN3hQeUxrZ0ZBYmpxNlUyME5iUkZ1RjY1YXZjdHVJLS1fYndmcWl4NDE4T0tkdzNCcnNBQkdiUk1DNjBNREVvVVluUlhORE5QUE9lZ9IBrwFBVV95cUxQdHhQUURVdFFnMWs2MDFkY0xKT2EzWGlCb25DMGhac1JTUXBFa3RlVFF4X2ZZanZfY1djb3RCczZhaEtuRWNOWjFjX0tGMWk0TDJ1VE1hTU9YWXpJOF9KbzI2bHR0Qk5JWXMzT2hUcWExSzFUczBfeWhGbXJMbzMtRGtSREtuLXV6SXFHMVF4Y3ZiMVVoSzl3dzVjV0ZMeTRaS2hNcjYyS1JPWTRfZ0x3?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-internet_platforms-2026-12-24-1",
+   "date": "2026-12-24",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "internet_platforms"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "tech_cycle",
+   "title": "Meta launches consumer AI agent Muse with rapid adoption",
+   "summary": "Meta shares jumped after the launch of its consumer AI agent Muse, with reports of rapid adoption and another AI monetization move. The stock had a 12% run in seven sessions into Christmas and its best December since 2013, easing concerns over AI capex returns for the sub-industry's second-largest member.",
+   "evidence": "Meta up 12% in seven sessions into Christmas",
+   "sources": [
+    {
+     "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-apple-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "apple"
+   ],
+   "direction": "out",
+   "magnitude": "moderate",
+   "driver_type": "commodity",
+   "title": "Apple passes AI-driven memory and chip costs on to consumers; stock drops 6%",
+   "summary": "Apple moved to pass rising AI-driven chip and memory costs through to device buyers. The news hit AAPL, which fell 6%. Higher prices protect gross margin but risk iPhone and Mac unit demand heading into 2027.",
+   "evidence": "AAPL stock drops 6% after Apple passes AI-driven chip costs to consumers",
+   "sources": [
+    {
+     "title": "AAPL Stock Drops 6% After Apple Passes AI-Driven Chip Costs to Consumers - BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-fintech_payments-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "fintech_payments"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "macro",
+   "title": "Holiday sales data show strongest season since 2022",
+   "summary": "Separate data released alongside reports of Michael Burry adding to retail consumer and fintech positions showed the best holiday sales since 2022. Strong holiday spending supports purchase volumes for the card networks (V, MA) and checkout and BNPL players (PYPL, AFRM, XYZ). Follow-up commentary pointed to stronger online spending as a tailwind for Visa into 2027.",
+   "evidence": "Data shows best holiday sales since 2022",
+   "sources": [
+    {
+     "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022 - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPakJ2YllMM280Mnc3UU1QNkhQNlZya2lSNG1YZ2NvOEpDcGRhQ1RFNUZLcUppSE16VzFKakJRZE5xcUpEVm5sOGlUdGRVOWllOVpKX0NqZy00R0dRd2ppT0VyMnBRbF82Y3lrRHJBN0pZc3hCcThoMU9rdmhoWEpMMnYzTFNlaGRvUjVqUHRGeWtFT2R1VEdoaGZPREhYd1U1UlpXQ2Z2RUNyek9BMmtsdkRUcWRRaUVJVGpTc2RjMjlUbWdMSXFadEtqYmhiajNHSmZ4eXVOZnBMV2o5ZXpTVnJJR0h5UGFkUHJkN0UySTdGWVlMcnJyZEtGenRnLVhIUWJIVmFrU0ZRbXpCZEhoanJB?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-telecom-2026-12-23-0",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "technology",
+   "subindustries": [
+    "telecom"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "positioning",
+   "title": "Cable One delisted from NYSE on low share price as possible bankruptcy looms",
+   "summary": "Cable One (CABO), a regional cable operator serving nearly 1 million customers across 24 states, was delisted from the NYSE because of its low share price, and reports say a bankruptcy filing is possible. Coming days after the Optimum (ex-Altice USA) bankruptcy, it shows the balance-sheet stress among smaller, leveraged cable operators losing broadband share to fiber and fixed wireless. The direct market-cap impact on the sub-industry is small.",
+   "evidence": "Cable One serves nearly 1M customers across 24 states and was delisted from NYSE due to low share price (Bloomberg, NY Post)",
+   "sources": [
+    {
+     "title": "Cable One Delisted From NYSE Due to Low Share Price - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHoxNGF2TlJ4OFdwdllLTlBIRTY5cjhXSTBjUlRFLTlYTi1BT3hRSlF5aEZrQjBCU25mY2UxSXZoUklvcUktS0QxZGpiWGRKVE9GQjVqTnA3RUhBdmpCbV9JYU5DOWZvOGlFVEV0VHdXV3FPVHFpQ1owQlRCQzh2ZDYxcEpoLWZ2Y2RJYnZJQmJpaTRSd0t1N2xhajltcVVVcDVsVw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-internet_retail-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "consumer_discretionary",
+   "subindustries": [
+    "internet_retail"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "GameStop plans to sell up to 600 million new shares to fund an eBay takeover bid",
+   "summary": "GameStop is pursuing a takeover bid for eBay and plans to issue up to 600 million new shares to finance it. GameStop stock slipped as investors questioned the dilution and the deal's feasibility. The bid touches only eBay, a small slice of the sub-industry's market cap, and its completion is uncertain.",
+   "evidence": "Plan to sell up to 600 million new GameStop shares for the eBay bid",
+   "sources": [
+    {
+     "title": "GameStop Stock Slips as Plan to Sell Up to 600 Million New Shares for eBay Takeover Bid Keeps Investors Uneasy - International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXVsWDZRc1UwVnctUDd6dWhrVDN2T1RWQTh1R1lFZ1h0RUdxZmNvaVRBRkc3aVktSy1pWFplUzBqVF9GSWdrVXVHNzdWQnlwNndXRUw0SkF2cG0tdVVtZ0JiUTgtT2g3dDMzeTJObzdva05pTGJ0b1lRX29mYUZaag?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-autos-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "consumer_discretionary",
+   "subindustries": [
+    "autos"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Honda ends all existing joint projects with GM",
+   "summary": "Honda is reported to have ended all of its existing joint projects with General Motors, unwinding a partnership that has spanned EVs, batteries and autonomous technology. The split removes shared development and cost-sharing for GM, though the direct earnings effect looks small relative to GM's scale.",
+   "evidence": "Automotive News report: Honda ends all existing joint projects with GM",
+   "sources": [
+    {
+     "title": "Automotive News: Honda ends all existing joint projects with GM - AutoRacing1.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3hKVzVBeUFIcndDUllrZnNkcGY3VjhfejJ2Wm1Lc2V0R1lMT25Dd3hhT3R3c3cyOTdYdVZwV2V1WGhoQzQtZEE3ZlB6ME1hWkFIVkpxdmcwaENmVERxWmpfODNWcjFmbTdQbnFzcXM0U3ZKREJRLXpNWUI2RGZOYV9XeC00MzJYMEJqVkNIWURTNUJCY29rbHQ3bTZCMTRuYnA4?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-integrated-2026-12-24-0",
+   "date": "2026-12-24",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "integrated"
+   ],
+   "direction": "in",
+   "magnitude": "moderate",
+   "driver_type": "geopolitical",
+   "title": "Venezuela reopens to Western majors: Shell and BP win gas licenses",
+   "summary": "Shell secured a Venezuela license that expands its Caribbean gas footprint and could feed its LNG business. BP entered offshore gas exploration in Venezuela on 2026-12-26. Coverage highlights Chevron and two other majors as tied to Venezuela's return, a new upstream resource opening for the group.",
+   "evidence": "Shell Expands Caribbean Gas Footprint With Venezuela License; BP enters offshore gas exploration in Venezuela",
+   "sources": [
+    {
+     "title": "Shell Expands Caribbean Gas Footprint With Venezuela License - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDlmRVhQYVRfZHdGYTBTeC05U0FyUGhfNFExMTJ2eGI2a25DNGFOUS1TWko3c3hjdzZMWC1FQWxMQVVUa3JwYm5nWjRZcGMzNXN2ZnA4REN6cFhsYklGajd2WlYybEdRRjR4RkpjSWg0RW40SWlpdlFjcnJjLUl0SnVOYkJDZ0EzRWFkU01UTHlwNDZ2R2d5TlNGeTBVQVpyRmp2SU9iQXhSQ1ZIX1FnWVNoQ3FFa00?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-integrated-2026-12-27-1",
+   "date": "2026-12-27",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "integrated"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Chevron finalizes Iraq West Qurna 2 deal",
+   "summary": "Chevron finalized its deal for Iraq's West Qurna 2 field, which targets 800,000 barrels per day of capacity. This adds a large long-life upstream asset to one of the sub-industry's largest members.",
+   "evidence": "West Qurna 2 capacity target of 800,000 barrels per day",
+   "sources": [
+    {
+     "title": "Chevron (CVX) Finalizes Iraq West Qurna 2 Deal With 800,000 Barrel Capacity Target - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzRxRW5jTGtBTHpPVXdqUF8zd0JENHFhLTdudlVNTE1hMkhCNzRJaHZYczhnZ3BhNXdEdy1oa19fQVBKWWFHUEJkMVJmdWtfdGU4S3BmWUx6UHltdUVBZlJHbC1qcTJJdkd6elJNaTRkSy03TzU2bW9jLXNnbkRjM0JnS1JrcFhGV0VxWEN5VU40X0xzSS1sYUhUQS1BVDdLVVBVUFd2cVVJeXZnR3RmSElqTkF6SVNzWHR5UUZ30gHDAUFVX3lxTE1fME9uaEhLbjF6VVg3TnpEd2s4SjUyU0FUNjZNLUZ4bUM2a0gtcjFpYVRmRW5TMWt2dURPNjZ4c2dZdE9SVm9nQXl4VlJEU1RmOVZGdF93M2xpcmdEdTE0cnVXVHZfR3I0eVh4U3VlWGlTN0JZTTlqU0ZOZm05SUN0TFAwY3NBVkxkcWNBM29HZkd1OXhfeEdzbkt6M3I2Sm1XQUhtQzlXSHhlRjBtUk8tYk1qRkFsczVnaEp1UlNvMlVmYw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-exploration_production-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "exploration_production"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "ConocoPhillips agrees to sell its Norway business and Teesside asset to Vår Energi",
+   "summary": "ConocoPhillips, the sub-industry's largest member, agreed to sell its Norwegian upstream business and the Teesside asset to Vår Energi. The deal continues portfolio high-grading toward core US shale and LNG assets, alongside the ongoing E&P M&A wave. It mainly affects COP rather than the wider group.",
+   "evidence": "COP announced an agreement to sell its Norway business and Teesside asset to Vår Energi (no price in the headline).",
+   "sources": [
+    {
+     "title": "ConocoPhillips Announces Agreement to Sell Norway Business and Teesside Asset to Vår Energi - EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWNadzN2dkVDOW8xSG1RMUVsMWJNRmZfdUNBa1o0U2JYYU1uaFN6WlFXWGEtSmxiWUo1cUx3TXpZUEY4YVRJNTNuRVFBLWFneHNWeXdnQVZiNHQtdFBzVTgwT3RLRnRWejdlcmRBRVZOakJ2YllnR3gtSUMwbXJSZmRMRWdFQVFXeUZaWFlmc2JjQ3h0TnNSS01qYmxrekMybFRwempVWE9zRHM5ekxVOEkxTld2dFlKeGlpTThacw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-refining-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "refining"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "Delek US receives Defense Production Act grant for four refineries",
+   "summary": "Delek US Holdings received a federal Defense Production Act grant covering its four refineries, a direct government subsidy to the refining asset base. The award signals federal support for domestic refining capacity, but the headlines give no detail on size or any wider programme. Only DK, a small member, is named.",
+   "evidence": "Delek US Gets Defense Production Act Grant for 4 Refineries",
+   "sources": [
+    {
+     "title": "Delek US Gets Defense Production Act Grant for 4 Refineries - StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN3hvdlBBY1ZTTElWbGxNNlJkUFp6N3ZFWGk4N05EUi11TUVOV2NWTE05OHAxcmZ4elBPQmxJVG95dEt5dEFTbWpKaUJzMlFWNTRUcmF1NnFDVUtWSWswVkZEY3dCUWdMa2JJRjY0cm5FYmdUdGRxak44VlF3S1h2UHY0cDJ3dXRxYUphRjdjQWxNZXdPNnZYNDYtT19TVXRxd1RpaXc1QURsM2JzYzh0V0tLMExuTDVCVG8tZQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-midstream-2026-12-25-0",
+   "date": "2026-12-25",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "midstream"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Energy Transfer agrees to buy Vaquero Midstream for $2.63 billion",
+   "summary": "Energy Transfer agreed to acquire Vaquero Midstream for $2.63 billion in cash and stock. The bolt-on adds gathering and processing assets to one of the sub-industry's largest members. It continues midstream consolidation but is small relative to ET's size.",
+   "evidence": "Deal value of $2.63 billion in cash and stock",
+   "sources": [
+    {
+     "title": "ENERGY DEAL: Energy Transfer to Buy Vaquero Midstream for $2.63 Billion in Cash and Stock - EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS1BISkNiNFlRSEJBVnJZMHpqZkZJblNjRVc2WTRBdFd6cWI2S0VIYUx0Uk9yVXZtMVkyTHdLUFVZaUNneGthZzNZclV5WVFqZ1Q4a3Z4RE5WUFYwNnZJZGFlQ1huRF9TS0Y3ZGZUSDZGMjh2NUdNNGtqR3hpbmNiYndHU1NBZ2lVQXhIUnNyaFU1UnIyTHF2aktTZ0lxQmpudVl3Z0RZdVBiZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-oilfield_services-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "oilfield_services"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "geopolitical",
+   "title": "NOV cuts earnings guidance as Iran war raises costs and snarls deliveries",
+   "summary": "Oil-gear maker NOV lowered its earnings guidance, citing higher costs and delivery disruptions linked to the Iran war. The cut points to supply-chain and input-cost pressure on equipment makers, though only NOV reported it.",
+   "evidence": "NOV cut earnings guidance, citing Iran war cost increases and delivery snarls",
+   "sources": [
+    {
+     "title": "Oil-Gear Maker NOV Cuts Earnings Guidance as Iran War Hikes Costs and Snarls Deliveries - EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkc4VE5VcFJuNzNERXo0bDRSdWJkMnQzcGJNUjdRdzM3bDdZYy1lRFppVWhNT0tsSnhmbnZGM2FXaEJtbzV5MlpwYUlqRFNVWnl0RE1lM1FGcEZCYlJ0WFJteS1ZZVM4SWkzY21tX09XOXBSWTNwMlhUWkhIZGdaM3lNZHVtNUhsbWxMcUdwdW5xblFoYXRWX0pSblZxbkVhVE4zVzBGRzhBUTRFaHVfNG1Wbk9UbG1zVUE?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-oilfield_services-2026-12-23-1",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "oilfield_services"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "geopolitical",
+   "title": "SLB starts three-year well intervention program in Venezuela",
+   "summary": "SLB, the sub-industry's largest member, began a three-year well intervention program in Venezuelan oilfields. Shell also expanded into Venezuela with a gas license. Together these signal Venezuela reopening as a new service market.",
+   "evidence": "SLB program in Venezuela runs three years",
+   "sources": [
+    {
+     "title": "SLB Starts Three-Year Well Intervention Program in Venezuela Oilfields - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNV9iQkFQeFFMVEkyY181S2t4N0J2UGQySldnZnY1aWZZZnBlaWpVbG1Ydi1sOWhBTDBpdGkyWGhYRS1Qci1aODNNSXVGZmFieHR4ZXA3U3M4LXVOMVI5VXlNeVF6cjVyRHR3c3RSb1owdlJibHo5ZU1rUEtndnhBOFhmeEp3VUFWcHN4cTk0VEttQnRUVjJUaWJBYUV0cXlz?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-oilfield_services-2026-12-22-2",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "oilfield_services"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Baker Hughes moves to sell a $3.5 billion oilfield business while retaining a stake",
+   "summary": "Baker Hughes is selling a $3.5 billion oilfield business but keeping exposure to it. The move continues its portfolio shift toward LNG and energy technology, underlined by a long-term LNG service deal announced the same day.",
+   "evidence": "$3.5 billion oilfield business sale",
+   "sources": [
+    {
+     "title": "Baker Hughes Is Selling a $3.5 Billion Oilfield Business Without Walking Away - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONnVKNW5vc09QZ2JwOXQ1RjBIN0hFc3FtanlOSHNzUFNhM1Fmb05xQzV3X0E2Vm56NnhZYmd2ZVZqa0dfVGVtT21kSmhoOUZjQVVJYTVpQTNtUUFhdkI0ZkNnU294WkNYNkY5Tm1uXzFWNjk3WmROaDZORG5KTnVFV0kzdGtyOFNVZnRFY1h3UndLRHdOemNiRlBfalR3RnRUWF9IdjRTTGc1ejdEUGtLMEhWb2htRVk1OHJ6eHI1YW9JQXNKOUt6WDRPbFdSV3Q4cURR?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-new_energy_power-2026-12-28-0",
+   "date": "2026-12-28",
+   "end_date": null,
+   "sector": "energy",
+   "subindustries": [
+    "new_energy_power"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "policy",
+   "title": "India lays groundwork for 100 GW nuclear expansion",
+   "summary": "India is taking policy steps toward a 100 GW nuclear power target, a long-dated demand signal for uranium and fuel-cycle suppliers. The beneficiaries in this group are mainly uranium and enrichment names (CCJ, LEU, UEC). US independent power producers are not directly affected.",
+   "evidence": "Economic Times: '100 GW nuclear leap: India lays groundwork for new power play'",
+   "sources": [
+    {
+     "title": "100 GW nuclear leap: India lays groundwork for new power play - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbHNHMnVZc2ViTXpjWm4wLW1VTWRXNDZqWWMwRTRuQXpwd2t6Z2sxVXpIOWp1TUxpXzlLYTAxUHF0S2FPa3ljZ2ZZZy1FUnpwVDlMakc5NTFYMU1TYUlmZGlqSGhPYkFfeTVhSkROa2plM1U4YUxvUzkwWk9qMzJtWlhLZjNLQzczWmhUcDFwY19oVXhBUUFQb0tEZWk0dS1wbUl4dldqREhPYl90M01pME5mbzcxMnF1RGZaRDB3MUJBZFY0b1A0ODU5aHpCSGVDb3lwSGRFcmVIZmlVQ2JnUmFmNWxvSDdTYlMwaGZNQlZua1piQUR4MTRoZ1JEZW_SAYQCQVVfeXFMUEhvdGNfMmc4Tm1sblJEM2NkQ0JlVkV1VU02SGNaVHRXNEV2SEZ1Z1doQVBwejcwUnJTckRKQkw1eVdGcEZDSXZteldLQ2dWRnBGdVotUkkyQlFzMml5NWZQVDV1eEw5RTByYUZ6UVR4NjE0dE04akxKSHkxWG9VQzFxcUluclk2UG5XdmtYVlktQWoxMVBUaEx2djFMVklZaDJpS2Q0QkhXUjFISkFFWmhEU28xOVhDWVktUmJKR0NzbDk0QkRkS1ZZa21UWXVyUWhPZUR6ZGVzSjhXcW9vRG5MTlpvT3h1ZWlGcnQ1Z25DZ3YxSW1yVHdVN2loU3E5SXB5Qlg?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-industrial_logistics_reits-2026-12-23-0",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "real_estate",
+   "subindustries": [
+    "industrial_logistics_reits"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Prologis buys Broward County warehouses for $352.2M",
+   "summary": "Prologis, the sub-industry's largest member, acquired a portfolio of warehouses in Broward County, Florida, for $352.2 million. The deal adds infill South Florida logistics exposure. It is small relative to Prologis's balance sheet and signals continued acquisition appetite.",
+   "evidence": "Purchase price of $352.2M for Broward warehouses",
+   "sources": [
+    {
+     "title": "PLD: Prologis Buys Broward Warehouses for $352.2M - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1llVm5yZU1EV1JGTnFWeGlfOWR6YW51NFJCa0ZUSzZkNFFrdE0tZ05hOGc0T0ZhWWszdnB5OTVDVThsN0hCN2JnUERuaWFTQ3ZDbEFKRy1VNmVvOWZZU2k5SmRSc05oYWExSEJnYTV6TlI5bXVmR1NkM2l3T2hlTzlyYTkxeVU5LXpDVEJn?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-data_center_tower_reits-2026-12-25-0",
+   "date": "2026-12-25",
+   "end_date": null,
+   "sector": "real_estate",
+   "subindustries": [
+    "data_center_tower_reits"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "American Tower reaches proposed settlement of a tenant lease dispute",
+   "summary": "American Tower, one of the sub-industry's largest members, reached a proposed settlement of a lease dispute. The headlines give no terms or counterparty. The news coincided with a 10-session winning streak in AMT shares, which tied its longest ever. A settlement cuts revenue-collection uncertainty for one tower REIT, but its scale cannot be judged from the headlines.",
+   "evidence": "Simply Wall St reports AMT 'Reached A Proposed Lease Dispute Settlement'; separately, AMT was up 10 days in a row, tying its longest streak.",
+   "sources": [
+    {
+     "title": "American Tower (AMT) Reached A Proposed Lease Dispute Settlement - Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWkU5Z2FSRXhvOXJOTXZvZFNnVlVKa0Q5b280OFNxVjJqRWVOUHUtSUFIcWVocE1wTmFTb2Z4bndiRmlxV2tjNFVZemh6aXlPZ0p3aUFBcGwxLWhtLW1iYjBTbnJSdUlMcVBlZTE4X21DYTlCdVNSNF9WLXdHUzc4aHN6RWhNeGFRRFlnSXJaZzZTOUJhU1BPLWVRR01NdjdZTjdCbEdNSm1zSVk3N3VBMHRGbS1hM3V1UDZaWXg1ZmhEQ2p0c3BvUFBiMnAzd9IB0wFBVV95cUxPQTNDcUNUOUk0c20tRmlQRG5uelJ5Yl9na01LOTlWVWtleXVQX3lUZXZhV1h5TEkwdGhVUVNqbEc1QW5HUDhsZFRNczV5aEJVRVh1UnBsa0hoTE9QME4wODFNQkphbEZEeDJobGRTamF1bkg1T3NhTWdUTUhBSUM4UnR4TDZjTWpOc3VzdERseVZ1OGpmMy1TRUdyanBfNTFhTmV5dTZWZHowc2d5Z1V0RVdhR2Z1N21LWjVqeGFEN21pZmZiY3loTjloN0E4UkdLNWJZ?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-banks-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "banks"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "regulatory",
+   "title": "Fed holds 2027 GSIB surcharges for JPMorgan and BofA at 2026 levels",
+   "summary": "The Federal Reserve kept the 2027 GSIB capital surcharges for JPMorgan and Bank of America at their 2026 levels instead of raising them. Coverage framed this as capital relief that could support larger buybacks and dividends at the two largest members. Regional banks are not directly affected.",
+   "evidence": "Fed maintains 2027 GSIB surcharges for JPMorgan, BofA at 2026 levels",
+   "sources": [
+    {
+     "title": "Fed maintains 2027 GSIB surcharges for JPMorgan, BofA at 2026 levels (JPM) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0FkamFBOUNMdTJ1QkVnaHdqTXFGU2t0RmF0RXNxMC0xeGs1djVRbVBGVEVyYlpXYkVaOUt0Zk1MSkdNUC0tRElwWkJqRTRuTGRwY0JHMlhRc3Zzcm11N3dWQ1ZPZWtSM3VWZUU0T00wTXRCQjJQd1B5c2ZmNHpnX01ERTR3TEkwSXNYQktUbkxfOHc5SzVseXFrV1hOZ203NHJBOTVJdmY?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-capital_markets-2026-12-23-0",
+   "date": "2026-12-23",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "capital_markets"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Goldman Sachs agrees to acquire KraneShares thematic ETF series",
+   "summary": "Goldman Sachs announced it will acquire KraneShares' thematic ETF series, extending its asset-management and ETF push. This is a bolt-on deal for one member and does not change the group's earnings outlook.",
+   "evidence": "GuruFocus: 'Goldman Sachs to Acquire KraneShares Thematic ETF Series'",
+   "sources": [
+    {
+     "title": "GS: Goldman Sachs to Acquire KraneShares Thematic ETF Series - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVLQ242WjFvcEhxUTBIUjN4Y2VSY0tmSUtsbDlNdUhNR2Z3OThqT2cxMV9UcGZ5b2tKN1E2WFN2dS1pd0FHcUhWYzU3aFBRa0NwRkRWRjRpTlljTTVrSUd0X0tLNGdoeHhVdnpESmIxZTRnWGR0UW5TSzFpdG1YcV8zQjRERWIyMkdhOFhyRjk4NmxkaWE2a1h2YVcxR3M?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-insurance-2026-12-22-0",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "financials",
+   "subindustries": [
+    "insurance"
+   ],
+   "direction": "mixed",
+   "magnitude": "minor",
+   "driver_type": "ma",
+   "title": "Chubb agrees to acquire ASSA's insurance arm for $1.2 billion",
+   "summary": "Chubb agreed to buy the insurance business of Central American group ASSA for about $1.2 billion, expanding its overseas general insurance footprint in Latin America. The deal is small relative to Chubb's size and leaves the broader P&C group untouched. It does extend the pattern of large carriers seeking growth through acquisitions as commercial pricing softens.",
+   "evidence": "Chubb (CB) to Acquire ASSA Insurance Arm for $1.2B",
+   "sources": [
+    {
+     "title": "Chubb (CB) to Acquire ASSA Insurance Arm for $1.2B - GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbWliQjdQLUQwam9rcE45N25wNTJNYUlsZVlESUlXUmFuanVsRnZ5c1VxRTFJM2RGYnYwRnVPNTFfajAtSlZrSkc2dWJSQ0tkSGVBcFh3LUhESzJjd1VzNzVjVnZrbHplUm42VFRFME4yQk82NXVMSDZYVUd1MHp3V3ZZdXlkMkxQb3pRYWVn?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-metals_mining-2026-12-24-0",
+   "date": "2026-12-24",
+   "end_date": null,
+   "sector": "materials",
+   "subindustries": [
+    "metals_mining"
+   ],
+   "direction": "out",
+   "magnitude": "minor",
+   "driver_type": "geopolitical",
+   "title": "US and China extend trade truce to July 2027; rare-earth names fall",
+   "summary": "The US and China extended their trade truce to July 2027, easing the Chinese rare-earth supply threat that had supported domestic producers. MP Materials and USA Rare Earth shares fell on the reduced urgency for non-China critical-mineral supply. Effects on copper and steel names were limited.",
+   "evidence": "Truce extended to July 2027; MP Materials shares fell",
+   "sources": [
+    {
+     "title": "MP Materials and USA Rare Earth shares fall after US and China extend truce to July 2027 - Mugglehead Investment Magazine",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jNDlPRTF6Vjk3c19RakllMzZoQjRIZURqeHU1cXJPaEV3YWFsVmx3dmt4UzlGZldRMFNHZmtrNFBvVkRKWDZKeTFjekhwazNIV2QzemZHWWRES2xhcXFYQXRxUk5hYm8wNFZFSElCTzZHVEg1OFFELWd0Z0s?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "auto-metals_mining-2026-12-22-1",
+   "date": "2026-12-22",
+   "end_date": null,
+   "sector": "materials",
+   "subindustries": [
+    "metals_mining"
+   ],
+   "direction": "in",
+   "magnitude": "minor",
+   "driver_type": "earnings",
+   "title": "Cleveland-Cliffs ratifies USW labor deals and extends $4.3 billion credit facility",
+   "summary": "United Steelworkers members fully ratified new labor agreements with Cleveland-Cliffs, removing strike risk. Cliffs also extended a $4.3 billion credit facility, and the stock gained.",
+   "evidence": "$4.3 billion credit extension alongside full USW ratification",
+   "sources": [
+    {
+     "title": "Cleveland-Cliffs Stock Gains After Labor Deal and $4.3 Billion Credit Extension — What’s Next? - Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmFUY29jWE90ckItelVreWVPY0pRZVpoaWloNTJBd2FZYzlfQ0N5anBsTmRJVGRvNGZoZDJvUXhaZ1Y0WG5TNEFzUTFPaXdXdVJ2TmYtd3RsMVpXaXJlTTNqMi1ZMjhSY18xaVNoUmhVOFozMlR6WmZyOUtma1pPMDFld0dSY3BWOHVkb3Q3SGJOR05uSWNyczZmcHd5V3ZUOUo1ZnlnV1UwajlWZF9rMGhpekNuU0l0VHp5OHliZUJiWmJZUWF6eFlUUnlpczJ1ZWNhV01KS0dvbFpycWc?oc=5"
+    }
+   ],
+   "auto": true,
+   "added": "2026-12-29",
+   "model": "claude-opus-5-5"
   }
  ]
 }
