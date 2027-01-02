@@ -3933,6 +3933,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-28,CARZ,87.64,449983.0,39436511.0,-3795.84,firsttrust_pricehistory_xlsx
 2026-12-29,CARZ,87.34,450003.0,39303245.0,1728.9,firsttrust_pricehistory_xlsx
 2026-12-30,CARZ,86.58,400022.0,34633929.0,-4327313.87,firsttrust_pricehistory_xlsx
+2026-12-31,CARZ,86.25,399996.0,34499693.0,-2228.65,firsttrust_pricehistory_xlsx
 2015-07-07,CIBR,19.78,99993.0,1977857.0,,firsttrust_pricehistory_xlsx
 2015-07-08,CIBR,19.57,100024.0,1957475.0,616.48,firsttrust_pricehistory_xlsx
 2015-07-09,CIBR,19.94,450001.0,8973024.0,6978540.02,firsttrust_pricehistory_xlsx
@@ -6822,6 +6823,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-28,CIBR,118.97,189847902.0,22586204863.0,77262993.53,firsttrust_pricehistory_xlsx
 2026-12-29,CIBR,120.57,189999672.0,22908260455.0,18298949.31,firsttrust_pricehistory_xlsx
 2026-12-30,CIBR,124.08,189646110.0,23531289288.0,-43870015.78,firsttrust_pricehistory_xlsx
+2026-12-31,CIBR,122.59,190250375.0,23322793432.0,74076847.41,firsttrust_pricehistory_xlsx
 2015-08-18,CRAK,19.7471,100000.0,1974712.45,,vaneck_fundhistoprices_xlsx
 2015-08-19,CRAK,19.6019,100000.0,1960193.9,1.47,vaneck_fundhistoprices_xlsx
 2015-08-20,CRAK,19.2417,100000.0,1924167.22,-6.61,vaneck_fundhistoprices_xlsx
@@ -20155,6 +20157,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-28,FDN,284.5,21650105.0,6159454918.0,-1367.16,firsttrust_pricehistory_xlsx
 2026-12-29,FDN,283.76,21600381.0,6129324066.0,-14109774.18,firsttrust_pricehistory_xlsx
 2026-12-30,FDN,282.24,21600352.0,6096483417.0,-8070.13,firsttrust_pricehistory_xlsx
+2026-12-31,FDN,280.35,21850126.0,6125682792.0,70024040.74,firsttrust_pricehistory_xlsx
 2006-05-22,GDX,37.2224,1352502.0,50343359.01,,vaneck_fundhistoprices_xlsx
 2006-05-23,GDX,37.9934,1402501.0,53285770.62,1899632.8,vaneck_fundhistoprices_xlsx
 2006-05-24,GDX,36.4966,1402500.0,51186483.87,-23.68,vaneck_fundhistoprices_xlsx
@@ -29839,6 +29842,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-28,GRID,160.64,60599572.0,9734715214.0,155429.02,firsttrust_pricehistory_xlsx
 2026-12-29,GRID,160.91,60601816.0,9751438238.0,361139.61,firsttrust_pricehistory_xlsx
 2026-12-30,GRID,159.87,60401452.0,9656380118.0,-32032231.2,firsttrust_pricehistory_xlsx
+2026-12-31,GRID,157.84,60400629.0,9533635304.0,-129866.61,firsttrust_pricehistory_xlsx
 2006-05-01,IAI,48.41,500000.0,24205000.0,,ishares_fund_document_historical
 2006-05-02,IAI,49.07,500000.0,24535000.0,0.0,ishares_fund_document_historical
 2006-05-03,IAI,48.93,500000.0,24465000.0,0.0,ishares_fund_document_historical
@@ -167790,6 +167794,7 @@ date,ticker,nav,shares_outstanding,aum_usd,flow_usd,source
 2026-12-28,SKYY,161.99,21250136.0,3442309488.0,-33415.22,firsttrust_pricehistory_xlsx
 2026-12-29,SKYY,162.5,21250410.0,3453191570.0,44512.77,firsttrust_pricehistory_xlsx
 2026-12-30,SKYY,164.17,21099710.0,3463939413.0,-24740341.13,firsttrust_pricehistory_xlsx
+2026-12-31,SKYY,162.35,21449776.0,3482371177.0,56833236.45,firsttrust_pricehistory_xlsx
 2011-12-20,SMH,14.9765,28641862.0,428954848.74,,vaneck_fundhistoprices_xlsx
 2011-12-21,SMH,14.8229,28641917.0,424556276.07,817.36,vaneck_fundhistoprices_xlsx
 2011-12-22,SMH,15.2272,28641870.0,436135479.56,-723.68,vaneck_fundhistoprices_xlsx
